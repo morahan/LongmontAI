@@ -741,6 +741,45 @@
       "reason": "Cognition's upgrade over SWE-2, released with SWE-2.1 Ultrafast and SWE-2.1 Cyber. Benchmark claims are Cognition-reported."
     },
     {
+      "id": "mellum2-1-instruct",
+      "phrase": "Mellum2.1 Instruct",
+      "provider": "JetBrains",
+      "releaseDate": "2026-11-25",
+      "sourceUrl": "https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/",
+      "category": "base",
+      "priorities": [],
+      "availability": "Open weights on Hugging Face under Apache 2.0",
+      "disposition": "include",
+      "reviewedAt": "2026-12-01",
+      "reason": "Open 12B mixture-of-experts coding model that answers without a chain of thought, the faster sibling of Mellum2.1 Thinking for sub-agents and tool loops."
+    },
+    {
+      "id": "granite-vision-5-0-4b",
+      "phrase": "Granite Vision 5.0 4B",
+      "provider": "IBM",
+      "releaseDate": "2026-11-30",
+      "sourceUrl": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+      "category": "base",
+      "priorities": [],
+      "availability": "Open weights on Hugging Face under Apache 2.0",
+      "disposition": "include",
+      "reviewedAt": "2026-12-01",
+      "reason": "Small vision model that extracts chart data, table structure and form fields as JSON against a supplied schema. Accuracy claims are IBM-reported."
+    },
+    {
+      "id": "granite-docling-v2",
+      "phrase": "Granite Docling V2",
+      "provider": "IBM",
+      "releaseDate": "2026-11-30",
+      "sourceUrl": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+      "category": "base",
+      "priorities": [],
+      "availability": "Open weights on Hugging Face under Apache 2.0, in 500M and 2B sizes",
+      "disposition": "include",
+      "reviewedAt": "2026-12-01",
+      "reason": "Document conversion model that turns a page image into DocLang markup with element types, positions and reading order in one pass. Accuracy claims are IBM-reported."
+    },
+    {
       "id": "jev",
       "phrase": "Jev",
       "provider": "TypeSafe",
@@ -858,6 +897,19 @@
       "reason": "Decision model built on Gemma 4 with a 128k context and image input, released with the smaller groundhog-1. Ranking claims are Baseten-reported."
     },
     {
+      "id": "alibaba-decision-model",
+      "phrase": "decision-model",
+      "provider": "Alibaba Cloud",
+      "releaseDate": "2026-11-25",
+      "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "category": "decision",
+      "priorities": [],
+      "availability": "Alibaba Cloud Model Studio API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-01",
+      "reason": "Structured decision model for high-frequency business decisions. It classifies, answers yes-or-no questions and scores from text or images, and returns probability distributions and confidence scores."
+    },
+    {
       "id": "dots",
       "phrase": "Dots",
       "provider": "OpenAI",
@@ -926,6 +978,20 @@
       "supersedes": "pi-1-6-0"
     },
     {
+      "id": "pi-1-7-0",
+      "phrase": "Pi 1.7.0",
+      "provider": "Pi",
+      "releaseDate": "2026-11-27",
+      "sourceUrl": "https://pi.dev/changelog",
+      "category": "tools",
+      "priorities": [],
+      "availability": "Versioned coding harness release",
+      "disposition": "include",
+      "reviewedAt": "2026-12-01",
+      "reason": "Current versioned release in the Pi changelog. Adds terminal session resume and image generation in codemode, and removes install telemetry.",
+      "supersedes": "pi-1-6-1"
+    },
+    {
       "id": "hermes-agent-0-21-6",
       "phrase": "Hermes Agent 0.21.6",
       "provider": "Nous Research",
@@ -979,6 +1045,20 @@
       "reviewedAt": "2026-11-25",
       "reason": "Current stable patch release on GitHub.",
       "supersedes": "hermes-agent-0-23-2"
+    },
+    {
+      "id": "hermes-agent-0-23-5",
+      "phrase": "Hermes Agent 0.23.5",
+      "provider": "Nous Research",
+      "releaseDate": "2026-11-27",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5",
+      "category": "tools",
+      "priorities": [],
+      "availability": "Versioned agent harness release",
+      "disposition": "include",
+      "reviewedAt": "2026-12-01",
+      "reason": "Current stable patch release on GitHub.",
+      "supersedes": "hermes-agent-0-23-4"
     },
     {
       "id": "genie-3",
@@ -1138,6 +1218,45 @@
       "reason": "Real-time voice model that keeps talking with the user while an application or background model finishes a task."
     },
     {
+      "id": "gpt-live-1-1",
+      "phrase": "GPT-Live-1.1",
+      "provider": "OpenAI",
+      "releaseDate": "2026-11-19",
+      "sourceUrl": "https://developers.openai.com/api/docs/changelog",
+      "category": "audio",
+      "priorities": [],
+      "availability": "OpenAI API Live sessions",
+      "disposition": "include",
+      "reviewedAt": "2026-12-01",
+      "reason": "Voice model update that improves pronunciation, accent consistency and transcription in multilingual conversations."
+    },
+    {
+      "id": "amazon-transcribe-turbo",
+      "phrase": "Amazon Transcribe Turbo",
+      "provider": "Amazon Web Services",
+      "releaseDate": "2026-11-25",
+      "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/",
+      "category": "audio",
+      "priorities": [],
+      "availability": "Public preview in US East (Ohio) for batch and streaming; English batch generally available in most AWS Regions",
+      "disposition": "include",
+      "reviewedAt": "2026-12-01",
+      "reason": "Next-generation speech-to-text model with custom vocabulary and locale-aware formatting. Error-rate claims are AWS-reported."
+    },
+    {
+      "id": "seed-audio-1-5",
+      "phrase": "Seed Audio 1.5",
+      "provider": "ByteDance Seed",
+      "releaseDate": "2026-11-30",
+      "sourceUrl": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+      "category": "audio",
+      "priorities": [],
+      "availability": "Dreamina and other platforms",
+      "disposition": "include",
+      "reviewedAt": "2026-12-01",
+      "reason": "Audio creation model that takes text, audio and video references, outputs separate tracks and generates up to six minutes per run."
+    },
+    {
       "id": "gpt-image-2-6-sunburst",
       "phrase": "GPT-Image-2.6 Sunburst",
       "provider": "OpenAI",
@@ -1188,6 +1307,19 @@
       "disposition": "include",
       "reviewedAt": "2026-11-25",
       "reason": "Image model with native 8K output, up to 2,000 characters of in-image text and sets of up to 10 coordinated images."
+    },
+    {
+      "id": "sensenova-u1-6",
+      "phrase": "SenseNova U1.6",
+      "provider": "SenseTime",
+      "releaseDate": "2026-11-24",
+      "sourceUrl": "https://www.sensetime.com/cn/news/sensenova-u1-6-open-source-20261124-1152",
+      "category": "image",
+      "priorities": [],
+      "availability": "Open weights; SenseTime apps, SenseNova Token Plan, SenseNova Studio and ComfyUI",
+      "disposition": "include",
+      "reviewedAt": "2026-12-01",
+      "reason": "Unified understanding and generation model whose 8B open model can check its own image against the prompt and redraw text errors."
     },
     {
       "id": "gemini-omni-1-2-flash",

@@ -1950,6 +1950,15 @@
           "publishedAt": "2026-11-13T20:40:01.000Z"
         },
         {
+          "id": "1efac5216c65d7eaf115d44deb2d5ec1e59b5d8d847adfd23f9b2dbca5927971",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.333",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+          "publishedAt": "2026-11-30T22:30:49.000Z"
+        },
+        {
           "id": "25e792280f66639843460dc9aa1f5d2c6624328773d264fb0c2d1c0cf7782124",
           "sourceId": "anthropic-claude-code",
           "category": "tool",
@@ -2915,6 +2924,7 @@
         "1af5908ec932c149f40bc2116fce5efb635d839a9c8d03df3c19518659e3e1f6",
         "1c7fafc0b312ac0a176009bb2b6fcd17169ebd9e5c036eb31562d923d8cea083",
         "1ecdaf1cca1aeda0c5a9262231d6f606750c0e35c4b2ca5f55b935b92924a8f2",
+        "1efac5216c65d7eaf115d44deb2d5ec1e59b5d8d847adfd23f9b2dbca5927971",
         "1fb3957ccf3883b9a1850df960a29ca27f054d3e27d6d0ab2b6a8a60ff6c4664",
         "2006a387f23028ea9a50037ee0f1b198f946a072b69575a85e339d3783b21591",
         "25e792280f66639843460dc9aa1f5d2c6624328773d264fb0c2d1c0cf7782124",
