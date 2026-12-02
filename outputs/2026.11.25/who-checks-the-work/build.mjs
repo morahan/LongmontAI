@@ -4,14 +4,15 @@
 // Writes who-checks-the-work-NN-*.jpg, who-checks-the-work.pdf and chatbot-to-teammate-briefing.pdf
 // into <assets dir>, and prints the article gallery Markdown.
 import { execFileSync } from 'node:child_process';
-import { mkdtempSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, readdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const brand = path.resolve(here, '../../../public/brand');
-const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+const MAC_CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+const CHROME = process.env.CHROME || (existsSync(MAC_CHROME) ? MAC_CHROME : 'google-chrome');
 const DECK = 'who-checks-the-work';
 const DATE = '2026.11.25';
 let cropDir; // the edition's asset folder; slide images are read from there
@@ -44,6 +45,10 @@ const slides = [
 ];
 
 function size(file) {
+  if (process.platform !== 'darwin') {
+    const [w, h] = execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0:s=x', file], { encoding: 'utf8' }).trim().split('x');
+    return [Number(w), Number(h)];
+  }
   const out = execFileSync('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', file], { encoding: 'utf8' });
   return [Number(/pixelWidth: (\d+)/.exec(out)[1]), Number(/pixelHeight: (\d+)/.exec(out)[1])];
 }
@@ -89,12 +94,13 @@ em,h1 span{font-style:normal;background:linear-gradient(90deg,#FF9E64,#FF0080);-
 .poster li b{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:22px;letter-spacing:.2em;width:110px;flex:none}
 .poster li:nth-child(1) b{color:#FF9E64}.poster li:nth-child(2) b{color:#FF0080}.poster li:nth-child(3) b{color:#00F0FF}
 .poster .parrot{position:absolute;left:1050px;top:150px;width:780px;height:780px;border-radius:40px;padding:29px}
-.poster .parrot img{width:100%;height:100%;object-fit:cover;border-radius:22px}
+.poster .parrot img{width:100%;height:100%;object-fit:contain;border-radius:22px}
 `;
 
 const url = (file) => pathToFileURL(file).href;
 const foot = '<footer class="mono"><span>longmontai.com</span><span>Curated by intelligence.</span></footer>';
-const parrot = `<div class="frame parrot"><img src="${url(path.join(brand, 'source/logo-master-2048.png'))}" alt=""></div>`;
+// Glass AI logo, the site mark since Nov 12 (was the cubist parrot master).
+const parrot = `<div class="frame parrot"><img src="${url(path.join(brand, 'logo/logo-2048.png'))}" alt=""></div>`;
 
 function cropFile(name) {
   return path.join(cropDir, readdirSync(cropDir).find((entry) => entry.startsWith(`${name}.`)));
@@ -142,7 +148,7 @@ function page(sections) {
 }
 
 function chrome(...args) {
-  execFileSync(CHROME, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--virtual-time-budget=8000', ...args], { stdio: 'ignore' });
+  execFileSync(CHROME, ['--headless=new', ...(process.platform === 'darwin' ? [] : ['--no-sandbox']), '--disable-gpu', '--hide-scrollbars', '--virtual-time-budget=8000', ...args], { stdio: 'ignore' });
 }
 
 // The PDF is built from exported slide images so both always show the same pixels.

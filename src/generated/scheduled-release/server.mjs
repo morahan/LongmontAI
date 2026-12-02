@@ -4,7 +4,7 @@ const release = Object.freeze({
   "editionId": "edition-2026-11-25-chatbot-to-teammate",
   "publishAt": "2026-11-25T11:30:00-07:00",
   "publishAtMs": 1795631400000,
-  "releaseRevision": "d89eebc80036097e502e81d5",
+  "releaseRevision": "ffa9d34eecea6969692a05f4",
   "source": {
     "manifest": "src/articles/drafts/2026.11.25-chatbot-to-teammate.release.json",
     "article": "src/articles/drafts/2026.11.25-chatbot-to-teammate.md",
@@ -66,7 +66,7 @@ const release = Object.freeze({
       "file": "media/chatbot-to-teammate-briefing.pdf",
       "sourceUrl": "/documents/2026.11.25/chatbot-to-teammate-briefing.pdf",
       "contentType": "application/pdf",
-      "sha256": "1daacf5b5efd30d6e02fa6a79d4c8a07c84fbfef43b99b0a6439169c346b7e64"
+      "sha256": "7dd27cb555ee08f1bdf9e3385736f3910d302533796f41954f8fcfdf20338e51"
     },
     "claude-artifacts-desktop-apps.png": {
       "file": "media/claude-artifacts-desktop-apps.png",
@@ -132,61 +132,61 @@ const release = Object.freeze({
       "file": "media/slide-01-teammate-cover.png",
       "sourceUrl": "/weekly-screenshots/2026.11.25/slide-01-teammate-cover.png",
       "contentType": "image/png",
-      "sha256": "7692abbd6677d24ccee748ee470cc4285b95b6de3f8964e567234a169eb75ddd"
+      "sha256": "dc526e349c7781ace45e9b1aff9f40b528be2387e33e5530452741dec24054aa"
     },
     "slide-02-chatbot-to-teammate.png": {
       "file": "media/slide-02-chatbot-to-teammate.png",
       "sourceUrl": "/weekly-screenshots/2026.11.25/slide-02-chatbot-to-teammate.png",
       "contentType": "image/png",
-      "sha256": "c0699a5313f86bb588e8b1c870ac044dac86f1fdb09fca4dce22fe58a0fcff41"
+      "sha256": "9f3751c4ddacf5fea5baa357f37ab9e8528b8524f35c00da95faeb0e8d665815"
     },
     "slide-03-gemini-neon.png": {
       "file": "media/slide-03-gemini-neon.png",
       "sourceUrl": "/weekly-screenshots/2026.11.25/slide-03-gemini-neon.png",
       "contentType": "image/png",
-      "sha256": "ccec602eb71bd8aba172d32e2687f989ab143a7c6ba09d1a2f073a148ab93e6f"
+      "sha256": "321a935e8ee04861bf3191f2627c04f497590875e65c1cdf7f7617a069ebc09e"
     },
     "slide-04-medchembench.png": {
       "file": "media/slide-04-medchembench.png",
       "sourceUrl": "/weekly-screenshots/2026.11.25/slide-04-medchembench.png",
       "contentType": "image/png",
-      "sha256": "255959d54a1920fc016385515699140b3c95b793675d92c7db1a628fb5571939"
+      "sha256": "326058b3ac7db176df5ce37a27320aa33e188583512cd2e14f7e4c11fe121867"
     },
     "slide-05-max-effort.png": {
       "file": "media/slide-05-max-effort.png",
       "sourceUrl": "/weekly-screenshots/2026.11.25/slide-05-max-effort.png",
       "contentType": "image/png",
-      "sha256": "dc6ecb4bd621651a7b953e370021ce5ab437a209ebd694b93fb11877428bbbdf"
+      "sha256": "a5a8b1f5fb95d7a03da8148010ec76562d93867782b2d0a04ebfc8437a14cdcf"
     },
     "slide-06-zero-days.png": {
       "file": "media/slide-06-zero-days.png",
       "sourceUrl": "/weekly-screenshots/2026.11.25/slide-06-zero-days.png",
       "contentType": "image/png",
-      "sha256": "d18cda9db8a3e5859138a9ef2e62d4ac2d8d41c861a3c8e1c1ac2649288bff8b"
+      "sha256": "6270fc01912f10048a581830ae5140d6c3b8ae30b12f8e3eb4582825c5a5dfd6"
     },
     "slide-07-optimism.png": {
       "file": "media/slide-07-optimism.png",
       "sourceUrl": "/weekly-screenshots/2026.11.25/slide-07-optimism.png",
       "contentType": "image/png",
-      "sha256": "65f976a17210113df1fa60bc3428f32506635bc0af5ae1b753655e902895e12c"
+      "sha256": "4641d9ffabedfa1896eba5abb59d1283e69136a3b6d7fb2113d0fb4e5f3f234c"
     },
     "slide-08-starship-catch.png": {
       "file": "media/slide-08-starship-catch.png",
       "sourceUrl": "/weekly-screenshots/2026.11.25/slide-08-starship-catch.png",
       "contentType": "image/png",
-      "sha256": "e4a82d079e359bbb4890b20326ce254c88bf50ac7120fd7bfda659cc189905ff"
+      "sha256": "b7cfed7270c9940ef546475da4af698989b53e3620609bb67561c24c422103ef"
     },
     "slide-09-billionaires-poverty.png": {
       "file": "media/slide-09-billionaires-poverty.png",
       "sourceUrl": "/weekly-screenshots/2026.11.25/slide-09-billionaires-poverty.png",
       "contentType": "image/png",
-      "sha256": "612bf7d0aab8be1cf5355cf5faab2a7f46d55af864cee746f140a7516a2eaf02"
+      "sha256": "acfc5e32a9227a214e2ca4bb725d6d9ed4587de0850dde5ed02905e26045a738"
     },
     "slide-10-close.png": {
       "file": "media/slide-10-close.png",
       "sourceUrl": null,
       "contentType": "image/png",
-      "sha256": "b9fc8088e8e42be172217b9eed3550ba13cfc946ce6a05cf4630a9cce03d1698"
+      "sha256": "659f346a07b1a725b4ec64006d5c2927f0018bbec2a118bb9564e9221fd1cd5d"
     },
     "tesla-fsd-v15-in-car.png": {
       "file": "media/tesla-fsd-v15-in-car.png",
@@ -204,7 +204,7 @@ const release = Object.freeze({
       "file": "media/who-checks-the-work-01-cover.jpg",
       "sourceUrl": "/weekly-screenshots/2026.11.25/who-checks-the-work-01-cover.jpg",
       "contentType": "image/jpeg",
-      "sha256": "916aa24982a53b338c835f8a55141285f8de561c7a8ec1827106c07c2a27f898"
+      "sha256": "29eec792ece93e81b05f14f53b0c67ef8ad1e6011f279e8315abd24ce9a99b5a"
     },
     "who-checks-the-work-02-neon-intelligence-vs-cost-per-task.jpg": {
       "file": "media/who-checks-the-work-02-neon-intelligence-vs-cost-per-task.jpg",
@@ -258,13 +258,13 @@ const release = Object.freeze({
       "file": "media/who-checks-the-work-10-three-questions.jpg",
       "sourceUrl": "/weekly-screenshots/2026.11.25/who-checks-the-work-10-three-questions.jpg",
       "contentType": "image/jpeg",
-      "sha256": "9b3e711ef9368814e48083631b31b98c2d8223f203f564acfc58dc7af59dd471"
+      "sha256": "f81ebb553a699d05d503cd189411ef7ce2a1c9e2baac85a0c52c8ad33f90e8d1"
     },
     "who-checks-the-work.pdf": {
       "file": "media/who-checks-the-work.pdf",
       "sourceUrl": "/documents/2026.11.25/who-checks-the-work.pdf",
       "contentType": "application/pdf",
-      "sha256": "ce8cb7f84e74898d68646834267089fbde2b23f50ecff38de126739ae6626d05"
+      "sha256": "e5a555f1f082994d77cfbb08cf550b07f4bc8044413ec81f69b7c982304db05e"
     }
   }
 });
