@@ -311,7 +311,7 @@ The more telling chart is about habit. Of people who let an agent buy something 
 
 **Learning to use it.** Two images make the same point from different directions. Creator Riley Brown's video ["How Smart People Use AI in 2027"](https://www.youtube.com/watch?v=bkPkPmwCaU0) walks through nine uses, such as giving agents their own computer and having one AI check another's work. A separate graphic shows a rough sketch and a detailed drawing of the same building, captioned "AI is a tool, you must develop the skill." Both are opinion, and both are fair: the tools reward practice.
 
-**A hedge fund's shrinking filing.** A widely shared post told the story of Situational Awareness, an AI-focused fund run by former OpenAI researcher Leopold Aschenbrenner. The verifiable part is in SEC filings. Large funds must report their U.S. stock holdings each quarter on a form called a 13F. The fund reported $20.2 billion at the end of June and **$1.58 billion** at the end of September. Reuters [reported](https://finance.yahoo.com/markets/stocks/articles/citadel-buys-most-situationals-stock-180422112.html) in July that the fund sold most of its stock portfolio to Citadel. A 13F shows only certain holdings on one day, so the drop is not the fund's investment return. The post's other claims, including a $45 billion peak, are not confirmed, and we have left out its personal details.
+**A hedge fund's shrinking filing.** A widely shared post told the story of Situational Awareness, an AI-focused fund run by former OpenAI researcher Leopold Aschenbrenner. The verifiable part is in SEC filings. Large funds must report their U.S. stock holdings each quarter on a form called a 13F. The fund reported $20.2 billion at the end of June and **$1.58 billion** at the end of September. Reuters [reported](https://finance.yahoo.com/markets/stocks/articles/citadel-buys-most-situationals-stock-180422112.html) in July that the fund sold most of its stock portfolio to Citadel. A 13F shows only certain holdings on one day, so the drop is not the fund's investment return. The post's own timeline is in the slides, labeled as unverified: its other claims, including a $45 billion peak, are not confirmed, and we have left out its personal details.
 
 ## Robotaxis and Tesla: a new service, a freeway pause, and a company's own numbers
 
@@ -439,15 +439,16 @@ Every image readers sent this fortnight, one idea per slide, with its evidence l
 ![Where phone agents are being tried. Video slide listing four moments where voice AI is used.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-45-voice-ai-four-moments.jpg)
 ![One popular guide: nine ways to use agents. Thumbnail of the video How Smart People Use AI in 2027.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-46-how-smart-people-use-ai-2027.jpg)
 ![AI is a tool. Using it well is a skill.. Graphic saying AI is a tool and using it is a skill.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-47-ai-is-a-tool-skill.jpg)
-![An AI hedge fund reports $1.6 billion. Table of Situational Awareness LP's nine largest reported positions.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-48-situational-awareness-13f-top-positions.jpg)
-![Tesla's FSD numbers are Tesla's own. Tesla slide: 19 countries, 7x safer, more than 18 billion miles.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-49-tesla-fsd-countries-safety-miles.jpg)
-![What the car shows you: 2020 and 2026. Social post comparing Tesla driving visualizations from 2020 and 2026.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-50-tesla-fsd-2020-vs-2026.jpg)
-![Who lifts the world's mass to orbit. Flight Atlas chart of payload mass launched to orbit by provider.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-51-spacex-payload-to-orbit.jpg)
-![Claude helps find a dwarf-planet candidate. Anthropic card about a dwarf-planet candidate found in public telescope data.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-52-claude-dwarf-planet-candidate.jpg)
-![Extreme poverty: the long decline. Chart of extreme poverty falling as world GDP rises.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-53-extreme-poverty-gdp.jpg)
-![Electric cars: the adoption curve. Chart of electric vehicle adoption over time.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-54-ev-adoption.jpg)
-![Reading a genome keeps getting cheaper. Chart of the falling cost of sequencing a human genome.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-55-genome-sequencing-cost.jpg)
-![A joke package, not a product. Satirical cigarette-style pack with a Claude logo and a warning label.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-56-claude-warning-pack-art.jpg)
-![Closing slide: three questions for any big number.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-57-three-questions.jpg)
+![One fund's rise and fall, as a viral post tells it. Social post timeline of Leopold Aschenbrenner and the Situational Awareness fund, from a $225 million launch to a 92 percent drop in its reported book.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-48-situational-awareness-timeline-post.jpg)
+![An AI hedge fund reports $1.6 billion. Table of Situational Awareness LP's nine largest reported positions.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-49-situational-awareness-13f-top-positions.jpg)
+![Tesla's FSD numbers are Tesla's own. Tesla slide: 19 countries, 7x safer, more than 18 billion miles.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-50-tesla-fsd-countries-safety-miles.jpg)
+![What the car shows you: 2020 and 2026. Social post comparing Tesla driving visualizations from 2020 and 2026.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-51-tesla-fsd-2020-vs-2026.jpg)
+![Who lifts the world's mass to orbit. Flight Atlas chart of payload mass launched to orbit by provider.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-52-spacex-payload-to-orbit.jpg)
+![Claude helps find a dwarf-planet candidate. Anthropic card about a dwarf-planet candidate found in public telescope data.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-53-claude-dwarf-planet-candidate.jpg)
+![Extreme poverty: the long decline. Chart of extreme poverty falling as world GDP rises.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-54-extreme-poverty-gdp.jpg)
+![Electric cars: the adoption curve. Chart of electric vehicle adoption over time.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-55-ev-adoption.jpg)
+![Reading a genome keeps getting cheaper. Chart of the falling cost of sequencing a human genome.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-56-genome-sequencing-cost.jpg)
+![A joke package, not a product. Satirical cigarette-style pack with a Claude logo and a warning label.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-57-claude-warning-pack-art.jpg)
+![Closing slide: three questions for any big number.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-58-three-questions.jpg)
 
 _Next meetup: Wednesday, December 23, at noon._

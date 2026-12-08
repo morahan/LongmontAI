@@ -70,6 +70,7 @@ const slides = [
   ['Adoption', 'Sponsored video slide', 'Not independently verified', 'voice-ai-four-moments', 'Where <em>phone agents</em> are being tried', 'Video slide listing four moments where voice AI is used.'],
   ['Adoption', 'YouTube video', 'Riley Brown, Dec 2', 'how-smart-people-use-ai-2027', 'One popular guide: <em>nine ways to use agents</em>', 'Thumbnail of the video How Smart People Use AI in 2027.'],
   ['Adoption', 'Social post', 'Unattributed', 'ai-is-a-tool-skill', 'AI is a tool. <em>Using it well is a skill.</em>', 'Graphic saying AI is a tool and using it is a skill.'],
+  ['Money', 'Social post', 'X post · timeline not verified', 'situational-awareness-timeline-post', 'One fund\'s rise and fall, <em>as a viral post tells it</em>', 'Social post timeline of Leopold Aschenbrenner and the Situational Awareness fund, from a $225 million launch to a 92 percent drop in its reported book.'],
   ['Money', 'Public filing', 'SEC Form 13F, as of Sep 30', 'situational-awareness-13f-top-positions', 'An AI hedge fund reports <em>$1.6 billion</em>', 'Table of Situational Awareness LP\'s nine largest reported positions.'],
   // Driving and space
   ['Driving', 'Company claims', 'Tesla', 'tesla-fsd-countries-safety-miles', 'Tesla\'s FSD numbers are <em>Tesla\'s own</em>', 'Tesla slide: 19 countries, 7x safer, more than 18 billion miles.'],
