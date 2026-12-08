@@ -1,0 +1,123 @@
+{
+  "editionId": "edition-2026-12-09-slowing-down-shipping-on",
+  "meetingDate": "2026-12-09",
+  "timezone": "America/Denver",
+  "meetupStartsAt": "2026-12-09T12:00:00-07:00",
+  "publishAt": "2026-12-09T11:30:00-07:00",
+  "status": "scheduled",
+  "emailDigest": {
+    "intro": "This fortnight's thread: restraint and motion at once. Labs slowed some work and routed security findings through governments, while open models, proactive assistants, and a new robotaxi service kept shipping.",
+    "modelReleases": [
+      {
+        "name": "Amazon Ergo (Amazon, Dec 1)",
+        "detail": "Open weights under Amazon's own free license. On Amazon's page it ranks second of the models shown on DeepSWE and AutomationBench-AA, and fourth of 11 on Terminal-Bench Science. FMR-Bench scores are in the article."
+      },
+      {
+        "name": "Dots, wider rollout (OpenAI, Dec 2)",
+        "detail": "Proactive assistants that take on ongoing tasks, now on ChatGPT Plus worldwide and in the European Economic Area (EEA), UK, and Switzerland; on by default for Enterprise."
+      },
+      {
+        "name": "Gemini 4 Live and Live Translate (Google, Dec 2)",
+        "detail": "Real-time voice models. Google says first audio arrives in 0.39 seconds, over three times faster than Gemini 3.8 Live; Live Translate covers 70+ languages. Live is in preview in Antigravity."
+      },
+      {
+        "name": "Molmo 3 (Ai2, Dec 3)",
+        "detail": "Two open models, about 4 billion and 8 billion parameters, with weights, data, and code. Ai2 says they beat Gemini 4 Argon and GPT-6 Astra on depth and surface-direction prediction from a pointed spot."
+      },
+      {
+        "name": "Qwen4-35B-A3B (Alibaba, Dec 4)",
+        "detail": "An open multimodal model under the Apache-2.0 license: about 35 billion parameters, about 3.8 billion active per token, one-million-token context. Not Qwen4-Max, which is hosted only."
+      },
+      {
+        "name": "Multiplayer cloud agents (Cursor, Dec 7)",
+        "detail": "Mention @Build in Slack, Teams, GitHub, Linear, or Jira and teammates can steer the same agent. It runs under a team-owned account and uses the steering teammate's auth, attribution, and billing."
+      },
+      {
+        "name": "Robotaxi service in Las Vegas (Motional, Dec 2)",
+        "detail": "Rides on Uber in all-electric IONIQ 5 vehicles, at no extra cost when matched. Motional says the rides run with no human driver. Fleet size and hours were not published."
+      }
+    ],
+    "keyNews": [
+      {
+        "headline": "The week AI found cracks in cryptography",
+        "detail": "Anthropic's lattice papers (Nov 30) drew statements from the NSA, NIST and the UK's NCSC. NIST remains confident in its post-quantum standards and will soon release a more aggressive deprecation timeline; NCSC advice is unchanged."
+      },
+      {
+        "headline": "Anthropic delays a training run",
+        "detail": "Anthropic says it pushed the pretraining of its next model back at least six weeks, from November to January, for security and alignment. It also began a 14-day wait before a new frontier model is used to improve future models."
+      },
+      {
+        "headline": "OpenAI proposes limits on superintelligence",
+        "detail": "Sam Altman and Greg Brockman call for evolving limits and for proof of safeguards before each capability threshold. OpenAI says it paused training and evaluation of its most capable models in September."
+      },
+      {
+        "headline": "Open weights: shipped and promised",
+        "detail": "Ergo, Molmo 3, and Qwen4-35B-A3B published weights. Z.ai's GLM-5.4 (announced Nov 23, before this window), Mistral's Crash Dynamics, and NVIDIA's Nemotron 4 Super have promised weights for later."
+      },
+      {
+        "headline": "Waymo's freeway rides stay paused",
+        "detail": "California restricted Waymo on freeways in mid-November, before this window. Waymo paused freeway rides nationwide, and Dec 1 reporting says the pause continues."
+      },
+      {
+        "headline": "Colorado's AI law and a federal order",
+        "detail": "SB 26-189 takes effect Jan 1, 2027. Per a law firm's Nov 30 update, a stipulated federal order bars the state from initiating enforcement for conduct on or before 14 days after the court rules on xAI's injunction request."
+      }
+    ]
+  },
+  "articlePath": "src/articles/drafts/2026.12.09-slowing-down-shipping-on.md",
+  "article": "src/articles/drafts/2026.12.09-slowing-down-shipping-on.md",
+  "slideshowId": "slowing-down-shipping-on",
+  "assetFolder": "2026.12.09",
+  "assetRoot": "src/articles/drafts/assets/2026.12.09",
+  "slideshow": {
+    "id": "slowing-down-shipping-on",
+    "title": "Slowing down, shipping on",
+    "description": "Eleven minimal slides for November 26–December 9, 2026, starting with a list of the eight topics: the week AI found cracks in cryptography and why post-quantum standards still hold, labs that chose to slow down, open weights shipped and promised, Amazon Ergo's ranks on its own page (second among the models Amazon shows on two agent tests, fourth of 11 on a third), agents with identities, a new robotaxi service and a freeway pause, and Gemini 4 Live. Vendor-reported figures are labeled on each slide and in the article.",
+    "slides": [
+      {
+        "title": "Slowing down, shipping on",
+        "path": "slide-01-slowing-down-cover.png"
+      },
+      {
+        "title": "In this edition",
+        "path": "slide-02-in-this-edition.png"
+      },
+      {
+        "title": "The week AI found cracks in cryptography",
+        "path": "slide-03-crypto-cracks.png"
+      },
+      {
+        "title": "Today's post-quantum standards still hold",
+        "path": "slide-04-pqc-still-holds.png"
+      },
+      {
+        "title": "Labs say slow down",
+        "path": "slide-05-labs-slow-down.png"
+      },
+      {
+        "title": "Open weights: shipped and promised",
+        "path": "slide-06-open-weights.png"
+      },
+      {
+        "title": "Amazon's open model: second on two agent tests, fourth on a third",
+        "path": "slide-07-amazon-ergo.png"
+      },
+      {
+        "title": "Agents get a calendar and a team",
+        "path": "slide-08-agents-calendar-team.png"
+      },
+      {
+        "title": "A new robotaxi service, and a freeway pause",
+        "path": "slide-09-robotaxis.png"
+      },
+      {
+        "title": "Gemini 4 Live: voice, faster",
+        "path": "slide-10-gemini-live.png"
+      },
+      {
+        "title": "Thank you",
+        "path": "slide-11-close.png"
+      }
+    ]
+  }
+}

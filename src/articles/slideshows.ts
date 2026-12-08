@@ -25,6 +25,53 @@ function createSlides(basePath: string, titles: string[]): SlideshowSlide[] {
 }
 
 export const slideshowDecks: Record<string, SlideshowDeck> = {
+    "chatbot-to-teammate": {
+        "id": "chatbot-to-teammate",
+        "title": "From chatbot to teammate",
+        "description": "Ten minimal slides for November 11–25, 2026: AI moving from chatbots to teammates, Gemini 4 Neon's scores, OpenAI's MedChemBench, why Xhigh effort beat max effort, August's spike in exploited zero-days, Gallup's AI optimism survey, Starship's first upper-stage catch, launch costs drawn to scale, and where the \"$2/kg\" figure comes from, and a chart on billionaires and poverty. Vendor-reported figures are labeled on each slide and in the article.",
+        "slides": [
+            {
+                "title": "From chatbot to teammate",
+                "src": "/weekly-screenshots/2026.11.25/slide-01-teammate-cover.png"
+            },
+            {
+                "title": "AI is moving from answers to ownership",
+                "src": "/weekly-screenshots/2026.11.25/slide-02-chatbot-to-teammate.png"
+            },
+            {
+                "title": "Google's middle model scores near the top: Gemini 4 Neon",
+                "src": "/weekly-screenshots/2026.11.25/slide-03-gemini-neon.png"
+            },
+            {
+                "title": "Models are learning to read molecules: MedChemBench",
+                "src": "/weekly-screenshots/2026.11.25/slide-04-medchembench.png"
+            },
+            {
+                "title": "Xhigh effort beat max effort",
+                "src": "/weekly-screenshots/2026.11.25/slide-05-max-effort.png"
+            },
+            {
+                "title": "Zero-day exploits spiked in August",
+                "src": "/weekly-screenshots/2026.11.25/slide-06-zero-days.png"
+            },
+            {
+                "title": "Americans are among the least hopeful about AI",
+                "src": "/weekly-screenshots/2026.11.25/slide-07-optimism.png"
+            },
+            {
+                "title": "Starship came home",
+                "src": "/weekly-screenshots/2026.11.25/slide-08-starship-catch.png"
+            },
+            {
+                "title": "More billionaires, less poverty?",
+                "src": "/weekly-screenshots/2026.11.25/slide-09-billionaires-poverty.png"
+            },
+            {
+                "title": "Thank you",
+                "src": "/slideshows/2026.11.25/chatbot-to-teammate/slide-10-close.png"
+            }
+        ]
+    },
     "promised-weights-gated-agents": {
         "id": "promised-weights-gated-agents",
         "title": "Promised weights, gated agents",
