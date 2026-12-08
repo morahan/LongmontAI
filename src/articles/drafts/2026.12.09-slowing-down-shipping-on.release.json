@@ -61,6 +61,14 @@
       {
         "headline": "Colorado's AI law and a federal order",
         "detail": "SB 26-189 takes effect Jan 1, 2027. Per a law firm's Nov 30 update, a stipulated federal order bars the state from initiating enforcement for conduct on or before 14 days after the court rules on xAI's injunction request."
+      },
+      {
+        "headline": "Two labs, two yardsticks",
+        "detail": "OpenAI proposed tracking AI progress with one training score. Anthropic replied that the score alone does not show what a model can do. Outside reviewer METR estimates progress at Anthropic sped up about 1.9 times."
+      },
+      {
+        "headline": "The Riemann Hypothesis proof was checked",
+        "detail": "The team behind the Lean proof checker says it has full confidence in the computer-checked proof announced November 20. The Clay Institute called it historic but has not awarded the prize."
       }
     ]
   },

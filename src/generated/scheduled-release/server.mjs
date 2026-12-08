@@ -4,7 +4,7 @@ const release = Object.freeze({
   "editionId": "edition-2026-12-09-slowing-down-shipping-on",
   "publishAt": "2026-12-09T11:30:00-07:00",
   "publishAtMs": 1796841000000,
-  "releaseRevision": "0bf659ab597c843c996f6196",
+  "releaseRevision": "a6ca86200273529dc6c3b9f8",
   "source": {
     "manifest": "src/articles/drafts/2026.12.09-slowing-down-shipping-on.release.json",
     "article": "src/articles/drafts/2026.12.09-slowing-down-shipping-on.md",
@@ -12,7 +12,7 @@ const release = Object.freeze({
   },
   "article": {
     "file": "article.md",
-    "sha256": "d1c45ea68d06f1ee40e27c9d64ebf6a4c6efc2826bced57f65b03fc426744db1"
+    "sha256": "82df9ffe60398ba0597a88475bfd003049355a611e1d4fbdeb566d0ccb3ce273"
   },
   "slideshow": {
     "id": "slowing-down-shipping-on",
@@ -66,6 +66,414 @@ const release = Object.freeze({
     ]
   },
   "media": {
+    "aa-coding-agent-index.png": {
+      "file": "media/aa-coding-agent-index.png",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/aa-coding-agent-index.png",
+      "contentType": "image/png",
+      "sha256": "fefe71ea6a3542359792ef51cbd4e58ae6d473dd1b164cff09c7f28cbc06642d"
+    },
+    "anthropic-eci-vs-pretraining-loss.png": {
+      "file": "media/anthropic-eci-vs-pretraining-loss.png",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/anthropic-eci-vs-pretraining-loss.png",
+      "contentType": "image/png",
+      "sha256": "40f71b31f09bcd14b5ff2a685ece0c7932f2f8ea494ecaf668acfde848b17c7d"
+    },
+    "claude-dwarf-planet-candidate.png": {
+      "file": "media/claude-dwarf-planet-candidate.png",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/claude-dwarf-planet-candidate.png",
+      "contentType": "image/png",
+      "sha256": "abd2300837f16a887810514b94d0f6ee5289b441f63841bae7093e4f7f00a2ec"
+    },
+    "colossus-2-largest-data-center.png": {
+      "file": "media/colossus-2-largest-data-center.png",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/colossus-2-largest-data-center.png",
+      "contentType": "image/png",
+      "sha256": "24c0b1968cbee94feb39d653c169f8f19143ce56bbdac8fbb295081d1113cf0c"
+    },
+    "fermat-last-theorem-formalized.png": {
+      "file": "media/fermat-last-theorem-formalized.png",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/fermat-last-theorem-formalized.png",
+      "contentType": "image/png",
+      "sha256": "371223fbdff21ba8a3b0c42833958233950b2a8f66a61e020f5eef0f17c3b517"
+    },
+    "gemini-4-live-reasoning-vs-speed.png": {
+      "file": "media/gemini-4-live-reasoning-vs-speed.png",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/gemini-4-live-reasoning-vs-speed.png",
+      "contentType": "image/png",
+      "sha256": "07fd4bd71a35d903d8e439f9ed9376e5ba92c5790db27e24fd97c4c7138669b3"
+    },
+    "gemini-4-live-translate-table.png": {
+      "file": "media/gemini-4-live-translate-table.png",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/gemini-4-live-translate-table.png",
+      "contentType": "image/png",
+      "sha256": "1e8c57e1c6dbd5a33a1fc17f6d672f91ea7bd9dca00e75d5d2c1bc4134c8b5e2"
+    },
+    "how-fast-is-this-going-01-cover.jpg": {
+      "file": "media/how-fast-is-this-going-01-cover.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-01-cover.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "4891d4a0db4aaab234098e5aebe3e33ebaadced46fb23850c06e55c4c404f5ca"
+    },
+    "how-fast-is-this-going-02-gemini-4-live-reasoning-vs-speed.jpg": {
+      "file": "media/how-fast-is-this-going-02-gemini-4-live-reasoning-vs-speed.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-02-gemini-4-live-reasoning-vs-speed.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "81372752f0e76c5deafdbb4a7adbb82d95525d8e8cba81b878ab6d6bb74ce378"
+    },
+    "how-fast-is-this-going-03-aa-speech-to-speech-index.jpg": {
+      "file": "media/how-fast-is-this-going-03-aa-speech-to-speech-index.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-03-aa-speech-to-speech-index.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "449fb9ba96724e6928653a54e9e9c6521c19f8aee58b0c1d59f30a5ed088ad6a"
+    },
+    "how-fast-is-this-going-04-gemini-4-live-translate-table.jpg": {
+      "file": "media/how-fast-is-this-going-04-gemini-4-live-translate-table.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-04-gemini-4-live-translate-table.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "9979e5afaa794f39e36082af15dd81f74798376fa4908a1c1d898e8bc537e585"
+    },
+    "how-fast-is-this-going-05-gemini-4-live-translate-quality-vs-wait.jpg": {
+      "file": "media/how-fast-is-this-going-05-gemini-4-live-translate-quality-vs-wait.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-05-gemini-4-live-translate-quality-vs-wait.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "761895da83822d05daa32edd41d05f8fca157945a955174edcfe0c7dfdafd546"
+    },
+    "how-fast-is-this-going-06-livebench-2-leaderboard.jpg": {
+      "file": "media/how-fast-is-this-going-06-livebench-2-leaderboard.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-06-livebench-2-leaderboard.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "a272efaf29296bfeec23fba5aa1bd96253fd5730d18022e08f036ec7fec3cd69"
+    },
+    "how-fast-is-this-going-07-gemini-4-neon-benchmark-table.jpg": {
+      "file": "media/how-fast-is-this-going-07-gemini-4-neon-benchmark-table.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-07-gemini-4-neon-benchmark-table.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "c1fa145131377259c50f2542122fc53b92278367131ee6c3a5051a89f096e77d"
+    },
+    "how-fast-is-this-going-08-neon-intelligence-vs-cost-per-task.jpg": {
+      "file": "media/how-fast-is-this-going-08-neon-intelligence-vs-cost-per-task.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-08-neon-intelligence-vs-cost-per-task.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "a52ddae258f8b1b78a103d8069c5e8f1f94ce500f0c73df96df8530a902e6edb"
+    },
+    "how-fast-is-this-going-09-aa-coding-agent-index.jpg": {
+      "file": "media/how-fast-is-this-going-09-aa-coding-agent-index.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-09-aa-coding-agent-index.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "1673c71a028f57f2c6a97bacc0f64d212e60d351e8b2d599ecccc35c43aa8200"
+    },
+    "how-fast-is-this-going-10-aa-safety-index-api-refusals.jpg": {
+      "file": "media/how-fast-is-this-going-10-aa-safety-index-api-refusals.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-10-aa-safety-index-api-refusals.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "82833dd6e0505607ee42befcf5ebe049ff80a11104b95786a407ded8c938f8e9"
+    },
+    "how-fast-is-this-going-11-hermes-agent-1-0.jpg": {
+      "file": "media/how-fast-is-this-going-11-hermes-agent-1-0.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-11-hermes-agent-1-0.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "15d211db16d3bb7ba797096d4d01a3ccfed26a25c1ae656e486713266c11f7f6"
+    },
+    "how-fast-is-this-going-12-chatgpt-for-real-estate.jpg": {
+      "file": "media/how-fast-is-this-going-12-chatgpt-for-real-estate.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-12-chatgpt-for-real-estate.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "2b5953a196e8b3583337fbfb536b3539a72bfa72cb37c227502258db9960ffd2"
+    },
+    "how-fast-is-this-going-13-claude-code-auto-compact-tip.jpg": {
+      "file": "media/how-fast-is-this-going-13-claude-code-auto-compact-tip.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-13-claude-code-auto-compact-tip.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "7cd46c9597a34db021540fe0279b760dfc029502071cf7282930bd4fad088216"
+    },
+    "how-fast-is-this-going-14-perplexity-definition-chart.jpg": {
+      "file": "media/how-fast-is-this-going-14-perplexity-definition-chart.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-14-perplexity-definition-chart.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "86a41aa87a30736516801f693f2e79bf4a144a0018ff4c235d99cf7b3a570b32"
+    },
+    "how-fast-is-this-going-15-pretraining-loss-over-time.jpg": {
+      "file": "media/how-fast-is-this-going-15-pretraining-loss-over-time.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-15-pretraining-loss-over-time.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "9218190c21834d09028bff38cff2594dbe3f1e5a4c4a166dc9975a359b8599e5"
+    },
+    "how-fast-is-this-going-16-anthropic-openai-eci-over-time.jpg": {
+      "file": "media/how-fast-is-this-going-16-anthropic-openai-eci-over-time.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-16-anthropic-openai-eci-over-time.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "7f35be62c31791dc9b5d817cb157d2ecff9210b335e0bf6c94dfd23d94022e06"
+    },
+    "how-fast-is-this-going-17-anthropic-eci-vs-pretraining-loss.jpg": {
+      "file": "media/how-fast-is-this-going-17-anthropic-eci-vs-pretraining-loss.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-17-anthropic-eci-vs-pretraining-loss.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "91e765242a446048667771925d0eecd5de6e0bdb31d9e550c29d57dffdad4edd"
+    },
+    "how-fast-is-this-going-18-anthropic-rate-of-ai-progress.jpg": {
+      "file": "media/how-fast-is-this-going-18-anthropic-rate-of-ai-progress.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-18-anthropic-rate-of-ai-progress.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "25f0c2c89bd1c8d388079aaa159be15f20181c6b3956d246553415505685e417"
+    },
+    "how-fast-is-this-going-19-claude-share-anthropic-rd.jpg": {
+      "file": "media/how-fast-is-this-going-19-claude-share-anthropic-rd.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-19-claude-share-anthropic-rd.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "e00be09aa239cc64e24eac60a5beb254ce678029690f053c63e5ec77829c58ca"
+    },
+    "how-fast-is-this-going-20-openai-coding-agent-spend.jpg": {
+      "file": "media/how-fast-is-this-going-20-openai-coding-agent-spend.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-20-openai-coding-agent-spend.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "34453e43759cac81286564799178340f5f310fb9662175c0b05f46d58fa3fb29"
+    },
+    "how-fast-is-this-going-21-superintelligence-within-a-year-quote.jpg": {
+      "file": "media/how-fast-is-this-going-21-superintelligence-within-a-year-quote.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-21-superintelligence-within-a-year-quote.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "91e7468c0bd02199affea3a553cc3b12a2663ab343d64a1ca076ffedd3905aa5"
+    },
+    "how-fast-is-this-going-22-gpt-4-arithmetic-error.jpg": {
+      "file": "media/how-fast-is-this-going-22-gpt-4-arithmetic-error.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-22-gpt-4-arithmetic-error.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "98565ae0fa208fdbd5be1331ee7b744b266196cb11e7f54058a66616abb1390c"
+    },
+    "how-fast-is-this-going-23-gpt-4o-aime.jpg": {
+      "file": "media/how-fast-is-this-going-23-gpt-4o-aime.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-23-gpt-4o-aime.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "b7f649030a9f1f606af2ef3d782f882fb62ad618e9f7939be1104d92601f9a78"
+    },
+    "how-fast-is-this-going-24-gemini-imo-gold.jpg": {
+      "file": "media/how-fast-is-this-going-24-gemini-imo-gold.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-24-gemini-imo-gold.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "8950e3cbcfae4f8345c2e181c058c8204962e749be61262876dbbfc1c89227c1"
+    },
+    "how-fast-is-this-going-25-erdos-problems-solved-by-ai.jpg": {
+      "file": "media/how-fast-is-this-going-25-erdos-problems-solved-by-ai.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-25-erdos-problems-solved-by-ai.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "405365430c5a0a64960af0c37ad0a1377ae82779b4a9469b96c416f48bf89050"
+    },
+    "how-fast-is-this-going-26-fermat-last-theorem-formalized.jpg": {
+      "file": "media/how-fast-is-this-going-26-fermat-last-theorem-formalized.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-26-fermat-last-theorem-formalized.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "f617dcc5298a874e4390b4bd379294b8c2faf08974264326d08cb812e54a8151"
+    },
+    "how-fast-is-this-going-27-openai-navier-stokes.jpg": {
+      "file": "media/how-fast-is-this-going-27-openai-navier-stokes.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-27-openai-navier-stokes.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "cd36cecfaef402965de72005300b245ba2cc2a02d72c19c0d678d03ae21c24f1"
+    },
+    "how-fast-is-this-going-28-open-math-problems-solved.jpg": {
+      "file": "media/how-fast-is-this-going-28-open-math-problems-solved.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-28-open-math-problems-solved.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "843d154227ffcefddcdb1499c5570cbce230a4073f8581ed1fa300e327133e19"
+    },
+    "how-fast-is-this-going-29-mollick-riemann-predictions.jpg": {
+      "file": "media/how-fast-is-this-going-29-mollick-riemann-predictions.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-29-mollick-riemann-predictions.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "07076dcc84ef76265ecc10f6b7bb2dd8dbc230071fce9e9e21412ebcdf6c84b7"
+    },
+    "how-fast-is-this-going-30-automation-of-proof-quote.jpg": {
+      "file": "media/how-fast-is-this-going-30-automation-of-proof-quote.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-30-automation-of-proof-quote.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "8f4cb1ec0c503157750330c286a664478e7ccb5f47194236e8c61daa1ee0270f"
+    },
+    "how-fast-is-this-going-31-ai-security-doom-loop.jpg": {
+      "file": "media/how-fast-is-this-going-31-ai-security-doom-loop.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-31-ai-security-doom-loop.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "d45ad84127a500dc424d3a2f72d6722457d4303fe39ea7da736152aa83dc86b6"
+    },
+    "how-fast-is-this-going-32-roon-cryptography-post.jpg": {
+      "file": "media/how-fast-is-this-going-32-roon-cryptography-post.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-32-roon-cryptography-post.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "022fbea9f7276435a120d2a7a92c5290c22bde8918aec95c8c21a770574ffeb9"
+    },
+    "how-fast-is-this-going-33-x-money-post-quantum.jpg": {
+      "file": "media/how-fast-is-this-going-33-x-money-post-quantum.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-33-x-money-post-quantum.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "0f2a5c54118877b5c67b0cc8faae723c004fcb52ba9a93c02f1a0f0be7603724"
+    },
+    "how-fast-is-this-going-34-quantum-safe-bitcoin-abstract.jpg": {
+      "file": "media/how-fast-is-this-going-34-quantum-safe-bitcoin-abstract.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-34-quantum-safe-bitcoin-abstract.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "9d5b09449ae73f9e8ba5617bd9bd2a93d438ee4bc4369a72f3d5c30b532d393f"
+    },
+    "how-fast-is-this-going-35-colossus-2-largest-data-center.jpg": {
+      "file": "media/how-fast-is-this-going-35-colossus-2-largest-data-center.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-35-colossus-2-largest-data-center.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "f0332c37f6c6ed2cb7e6432d5664c8cc56ab90ebbaf8d76b92f98cffe78cbac6"
+    },
+    "how-fast-is-this-going-36-colossus-2-vs-eu-capacity.jpg": {
+      "file": "media/how-fast-is-this-going-36-colossus-2-vs-eu-capacity.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-36-colossus-2-vs-eu-capacity.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "71c7631f883e6463df24010403ed85b0c1733d5eb204560d81c286afa411a3a0"
+    },
+    "how-fast-is-this-going-37-china-us-solar-capacity.jpg": {
+      "file": "media/how-fast-is-this-going-37-china-us-solar-capacity.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-37-china-us-solar-capacity.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "dd1ab39818f9a664304f3af4cde699015335aa93330a06f18b3e36179cccaf01"
+    },
+    "how-fast-is-this-going-38-cost-of-computation.jpg": {
+      "file": "media/how-fast-is-this-going-38-cost-of-computation.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-38-cost-of-computation.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "7851a48731a03e5bd5fa3aa2b292ec1fe423c4892776c9176745ca420ea10eaf"
+    },
+    "how-fast-is-this-going-39-shift-is-real-users.jpg": {
+      "file": "media/how-fast-is-this-going-39-shift-is-real-users.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-39-shift-is-real-users.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "f4f171a1013db7827aba7e2340ffd336d802951e57173be2cd74f9409bdd2f9a"
+    },
+    "how-fast-is-this-going-40-shift-is-real-agents.jpg": {
+      "file": "media/how-fast-is-this-going-40-shift-is-real-agents.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-40-shift-is-real-agents.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "afa2f35daccaf6ac666ea7f7bc75f45524d8d158595bc611498a6d83c8d0126f"
+    },
+    "how-fast-is-this-going-41-stripe-agentic-commerce-growth.jpg": {
+      "file": "media/how-fast-is-this-going-41-stripe-agentic-commerce-growth.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-41-stripe-agentic-commerce-growth.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "7d0a1e3ad4f373fc202cc67bc59bca805681574608369296e085773f74896fed"
+    },
+    "how-fast-is-this-going-42-stripe-agentic-repeat-purchases.jpg": {
+      "file": "media/how-fast-is-this-going-42-stripe-agentic-repeat-purchases.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-42-stripe-agentic-repeat-purchases.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "813faf109e77e85b98fb16e91e281d71a04a74be5a46dac5a39010c8136a5ed6"
+    },
+    "how-fast-is-this-going-43-steam-games-per-month.jpg": {
+      "file": "media/how-fast-is-this-going-43-steam-games-per-month.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-43-steam-games-per-month.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "40812265c9cc5824f5ded28dd296b8c81c9d1058f426be74fad21f728da14620"
+    },
+    "how-fast-is-this-going-44-business-calls-unanswered.jpg": {
+      "file": "media/how-fast-is-this-going-44-business-calls-unanswered.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-44-business-calls-unanswered.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "38896f2a2d5b87d5ec77c62e02bfb25588ebc6253d5ebe41445fa428a43c24c4"
+    },
+    "how-fast-is-this-going-45-voice-ai-four-moments.jpg": {
+      "file": "media/how-fast-is-this-going-45-voice-ai-four-moments.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-45-voice-ai-four-moments.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "2c4c03fb8c38d2cbd4324047f5f6f5864779c13bf21f18a07fa4703b6bb3bd5b"
+    },
+    "how-fast-is-this-going-46-how-smart-people-use-ai-2027.jpg": {
+      "file": "media/how-fast-is-this-going-46-how-smart-people-use-ai-2027.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-46-how-smart-people-use-ai-2027.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "a7d71d72dda68732e438bfe9c2768ca31139e905f354cda4dbccf72ce20d1c99"
+    },
+    "how-fast-is-this-going-47-ai-is-a-tool-skill.jpg": {
+      "file": "media/how-fast-is-this-going-47-ai-is-a-tool-skill.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-47-ai-is-a-tool-skill.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "a73d6b360555ec5d5bff13c8736529b2505d7515845d909e2749086cdedcc0c2"
+    },
+    "how-fast-is-this-going-48-situational-awareness-13f-top-positions.jpg": {
+      "file": "media/how-fast-is-this-going-48-situational-awareness-13f-top-positions.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-48-situational-awareness-13f-top-positions.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "ca7d670fe38f453e4dc25e6950897c62d10e62674ead5d2ec0307369ad0d0715"
+    },
+    "how-fast-is-this-going-49-tesla-fsd-countries-safety-miles.jpg": {
+      "file": "media/how-fast-is-this-going-49-tesla-fsd-countries-safety-miles.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-49-tesla-fsd-countries-safety-miles.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "4742fca43053699c6d5589bf8dec85cdb2c5345eba62d9e5627c00b02595358f"
+    },
+    "how-fast-is-this-going-50-tesla-fsd-2020-vs-2026.jpg": {
+      "file": "media/how-fast-is-this-going-50-tesla-fsd-2020-vs-2026.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-50-tesla-fsd-2020-vs-2026.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "5c39199d7e2b9dd3fa2b692517d6220cd92621eb0b83eb6271e35914b2b8e3f6"
+    },
+    "how-fast-is-this-going-51-spacex-payload-to-orbit.jpg": {
+      "file": "media/how-fast-is-this-going-51-spacex-payload-to-orbit.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-51-spacex-payload-to-orbit.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "a5276188f81e072c4bf9771eb6ea0c9aece849f91be8cb31e5f1be8d6d047c4f"
+    },
+    "how-fast-is-this-going-52-claude-dwarf-planet-candidate.jpg": {
+      "file": "media/how-fast-is-this-going-52-claude-dwarf-planet-candidate.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-52-claude-dwarf-planet-candidate.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "1f2af3140eabb9f1a33183d122ebb9a45ba41f1adf659e5db052c9e86290b5da"
+    },
+    "how-fast-is-this-going-53-extreme-poverty-gdp.jpg": {
+      "file": "media/how-fast-is-this-going-53-extreme-poverty-gdp.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-53-extreme-poverty-gdp.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "8f40d6db77b86f1d3d9c2f042d294e081dd2076530c1c390134bffa013ff1953"
+    },
+    "how-fast-is-this-going-54-ev-adoption.jpg": {
+      "file": "media/how-fast-is-this-going-54-ev-adoption.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-54-ev-adoption.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "bc394f10b06956151333fb37362def18aebe658408abbc5dc64b571c4f534687"
+    },
+    "how-fast-is-this-going-55-genome-sequencing-cost.jpg": {
+      "file": "media/how-fast-is-this-going-55-genome-sequencing-cost.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-55-genome-sequencing-cost.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "d077d3e641187cd34b6021bfebf4c0222fcbbf019452602aec93c4b5b57ee596"
+    },
+    "how-fast-is-this-going-56-claude-warning-pack-art.jpg": {
+      "file": "media/how-fast-is-this-going-56-claude-warning-pack-art.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-56-claude-warning-pack-art.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "9747b6dc50761f351cb4a2397904a5583897d913e9a16bcf57d387fc4d0df7c9"
+    },
+    "how-fast-is-this-going-57-three-questions.jpg": {
+      "file": "media/how-fast-is-this-going-57-three-questions.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/how-fast-is-this-going-57-three-questions.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "48a6ff860944a912392e00910bd3d71ca88bf64fb404159ce1a0b9a83006983d"
+    },
+    "how-fast-is-this-going.pdf": {
+      "file": "media/how-fast-is-this-going.pdf",
+      "sourceUrl": "/documents/2026.12.09/how-fast-is-this-going.pdf",
+      "contentType": "application/pdf",
+      "sha256": "09fadaa259013617cb54f82721b49ec9ab1a89a3f005ab5f860b05f04d9ed94c"
+    },
+    "open-math-problems-solved.png": {
+      "file": "media/open-math-problems-solved.png",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/open-math-problems-solved.png",
+      "contentType": "image/png",
+      "sha256": "990a70da8551401e0a51e883beadbda63922fbc8e11eebc5539ecc1fb909ad7b"
+    },
+    "openai-coding-agent-spend.png": {
+      "file": "media/openai-coding-agent-spend.png",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/openai-coding-agent-spend.png",
+      "contentType": "image/png",
+      "sha256": "4920218e02ab3d2d264b65b59b717fc84473d2e5ce2b9b9c3d11668768a7307d"
+    },
+    "perplexity-definition-chart.png": {
+      "file": "media/perplexity-definition-chart.png",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/perplexity-definition-chart.png",
+      "contentType": "image/png",
+      "sha256": "835f0b017692cfd213e15668deddeaddd3750268eef32d2bfc91a9521efc3371"
+    },
     "slide-01-slowing-down-cover.png": {
       "file": "media/slide-01-slowing-down-cover.png",
       "sourceUrl": "/weekly-screenshots/2026.12.09/slide-01-slowing-down-cover.png",
@@ -131,6 +539,18 @@ const release = Object.freeze({
       "sourceUrl": null,
       "contentType": "image/png",
       "sha256": "b0ce507d8cb1b3d8dfeaba22e99976e758652f51a818acc61fe811431610980c"
+    },
+    "steam-games-per-month.png": {
+      "file": "media/steam-games-per-month.png",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/steam-games-per-month.png",
+      "contentType": "image/png",
+      "sha256": "7c600f48e0cc9312582fbc94019e542fa8463bfd6159174b6ce62b054e368845"
+    },
+    "stripe-agentic-repeat-purchases.png": {
+      "file": "media/stripe-agentic-repeat-purchases.png",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/stripe-agentic-repeat-purchases.png",
+      "contentType": "image/png",
+      "sha256": "e45db28c7b4636b0aeeab2629306d1d9090400893eb428c97fe8b3aa7afb4d1f"
     }
   }
 });
