@@ -780,6 +780,79 @@
       "reason": "Document conversion model that turns a page image into DocLang markup with element types, positions and reading order in one pass. Accuracy claims are IBM-reported."
     },
     {
+      "id": "amazon-ergo",
+      "phrase": "Amazon Ergo",
+      "provider": "Amazon Web Services",
+      "releaseDate": "2026-12-01",
+      "sourceUrl": "https://www.aboutamazon.com/amazon-ergo",
+      "category": "base",
+      "priorities": [],
+      "availability": "Amazon Bedrock and Kiro; open weights under the Amazon Ergo Open-Weights License",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "Amazon agentic reasoning model for software engineering and enterprise agents, released with open weights. Benchmark claims are Amazon-reported.",
+      "benchmarks": {
+        "inputCost": {
+          "value": 1,
+          "sourceUrl": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        "outputCost": {
+          "value": 3,
+          "sourceUrl": "https://www.aboutamazon.com/amazon-ergo"
+        }
+      }
+    },
+    {
+      "id": "subq-savant",
+      "phrase": "SubQ Savant",
+      "provider": "Subquadratic",
+      "releaseDate": "2026-12-02",
+      "sourceUrl": "https://subq.ai/introducing-subq-savant",
+      "category": "base",
+      "priorities": [],
+      "availability": "Self-serve, pay-as-you-go API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "Reasoning model for data-intensive tasks with a 4M-token context window. Benchmark claims are Subquadratic-reported.",
+      "benchmarks": {
+        "gpqaDiamond": {
+          "value": 92.4,
+          "sourceUrl": "https://subq.ai/introducing-subq-savant"
+        },
+        "inputCost": {
+          "value": 0.1,
+          "sourceUrl": "https://subq.ai/introducing-subq-savant"
+        },
+        "outputCost": {
+          "value": 0.5,
+          "sourceUrl": "https://subq.ai/introducing-subq-savant"
+        }
+      }
+    },
+    {
+      "id": "minimax-m4",
+      "phrase": "MiniMax M4",
+      "provider": "MiniMax",
+      "releaseDate": "2026-12-03",
+      "sourceUrl": "https://www.minimax.io/blog/m4",
+      "category": "base",
+      "priorities": [],
+      "availability": "MiniMax API, M Plan and MiniMax Code; weights promised",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "MiniMax flagship with a 1M-token context window. Weights were promised but not yet published when reviewed.",
+      "benchmarks": {
+        "inputCost": {
+          "value": 0.8,
+          "sourceUrl": "https://www.minimax.io/blog/m4"
+        },
+        "outputCost": {
+          "value": 3.1,
+          "sourceUrl": "https://www.minimax.io/blog/m4"
+        }
+      }
+    },
+    {
       "id": "jev",
       "phrase": "Jev",
       "provider": "TypeSafe",
@@ -882,6 +955,20 @@
       "disposition": "include",
       "reviewedAt": "2026-11-25",
       "reason": "Long-context decision model; existing Snap users are upgraded automatically. Benchmark claims are Subquadratic-reported."
+    },
+    {
+      "id": "subq-snap-1-3",
+      "phrase": "SubQ Snap 1.3",
+      "provider": "Subquadratic",
+      "releaseDate": "2026-12-07",
+      "sourceUrl": "https://subq.ai/subq-snap-1-3",
+      "category": "decision",
+      "priorities": [],
+      "availability": "All users; earlier Snap versions upgrade automatically",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "Decision model update that takes more options, questions and images per call. Speed and index claims are Subquadratic-reported.",
+      "supersedes": "subq-snap-1-2"
     },
     {
       "id": "bison-1",
@@ -992,6 +1079,20 @@
       "supersedes": "pi-1-6-1"
     },
     {
+      "id": "pi-1-8-0",
+      "phrase": "Pi 1.8.0",
+      "provider": "Pi",
+      "releaseDate": "2026-12-03",
+      "sourceUrl": "https://pi.dev/changelog",
+      "category": "tools",
+      "priorities": [],
+      "availability": "Versioned coding harness release",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "Current versioned release in the Pi changelog. Adds support for the stateless MCP 2026-07-28 revision and a schema for mcp.json.",
+      "supersedes": "pi-1-7-0"
+    },
+    {
       "id": "hermes-agent-0-21-6",
       "phrase": "Hermes Agent 0.21.6",
       "provider": "Nous Research",
@@ -1061,6 +1162,34 @@
       "supersedes": "hermes-agent-0-23-4"
     },
     {
+      "id": "hermes-agent-0-23-6",
+      "phrase": "Hermes Agent 0.23.6",
+      "provider": "Nous Research",
+      "releaseDate": "2026-12-01",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6",
+      "category": "tools",
+      "priorities": [],
+      "availability": "Versioned agent harness release",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "Stable patch release on GitHub that moves several messaging channels into plugins.",
+      "supersedes": "hermes-agent-0-23-5"
+    },
+    {
+      "id": "hermes-agent-1-0-0",
+      "phrase": "Hermes Agent 1.0.0",
+      "provider": "Nous Research",
+      "releaseDate": "2026-12-08",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "category": "tools",
+      "priorities": [],
+      "availability": "Versioned agent harness release",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "First 1.0 release on GitHub, with a redesigned Desktop and Webapp on by default.",
+      "supersedes": "hermes-agent-0-23-6"
+    },
+    {
       "id": "genie-3",
       "phrase": "Genie 3",
       "provider": "Google DeepMind",
@@ -1112,6 +1241,32 @@
       "disposition": "include",
       "reviewedAt": "2026-11-25",
       "reason": "Genomics model that predicts how DNA variants act in specific cell types; results are DeepMind-reported and not validated for clinical use."
+    },
+    {
+      "id": "cellgemma",
+      "phrase": "CellGemma",
+      "provider": "Google DeepMind",
+      "releaseDate": "2026-12-01",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "category": "science",
+      "priorities": [],
+      "availability": "Open weights on Hugging Face under Apache 2.0",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "Open model that predicts how human cells respond to candidate treatments. Results are DeepMind-reported."
+    },
+    {
+      "id": "mistral-crash-dynamics",
+      "phrase": "Mistral Crash Dynamics",
+      "provider": "Mistral",
+      "releaseDate": "2026-12-03",
+      "sourceUrl": "https://mistral.ai/news/mistral-crash-dynamics",
+      "category": "science",
+      "priorities": [],
+      "availability": "Early preview; open weights promised for January 2027",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "Physics foundation model that predicts how a vehicle structure deforms in a frontal impact. Accuracy claims are Mistral-reported."
     },
     {
       "id": "suno-v6",
@@ -1257,6 +1412,84 @@
       "reason": "Audio creation model that takes text, audio and video references, outputs separate tracks and generates up to six minutes per run."
     },
     {
+      "id": "gemini-4-live",
+      "phrase": "Gemini 4 Live",
+      "provider": "Google",
+      "releaseDate": "2026-12-02",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "category": "audio",
+      "priorities": [],
+      "availability": "Gemini app and Search Live; preview in Google AI Studio, Antigravity and the Gemini Live API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "Real-time voice model with an optional high thinking level, proactive video and custom voice replication. Latency claims are Google-reported."
+    },
+    {
+      "id": "gemini-4-live-translate",
+      "phrase": "Gemini 4 Live Translate",
+      "provider": "Google",
+      "releaseDate": "2026-12-02",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "category": "audio",
+      "priorities": [],
+      "availability": "Google Translate app and Google Meet; Google AI Studio and the Gemini Live API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "Real-time speech-to-speech translation model for more than 70 languages. Latency claims are Google-reported."
+    },
+    {
+      "id": "fish-audio-s3-pro",
+      "phrase": "Fish Audio S3 Pro",
+      "provider": "Fish Audio",
+      "releaseDate": "2026-12-02",
+      "sourceUrl": "https://fish.audio/blog/fish-audio-s3-pro/",
+      "category": "audio",
+      "priorities": [],
+      "availability": "fish.audio Text to Speech, the Fish Audio app and API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "Fish Audio flagship text-to-speech model built for voice agents and live calls. Not open-weight."
+    },
+    {
+      "id": "fish-audio-transcribe-stream-2",
+      "phrase": "Fish Audio Transcribe Stream 2",
+      "provider": "Fish Audio",
+      "releaseDate": "2026-12-02",
+      "sourceUrl": "https://fish.audio/blog/fish-audio-transcribe-2/",
+      "category": "audio",
+      "priorities": [],
+      "availability": "Fish Audio API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "Streaming speech-to-text model for voice agents, released with Transcribe 2 Pro for files."
+    },
+    {
+      "id": "mai-transcribe-2-5",
+      "phrase": "MAI Transcribe 2.5",
+      "provider": "Microsoft",
+      "releaseDate": "2026-12-03",
+      "sourceUrl": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "category": "audio",
+      "priorities": [],
+      "availability": "Microsoft Foundry, OpenRouter, Microsoft Labs and Vercel",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "Microsoft AI speech recognition model. Accuracy claims against MAI Transcribe 2 are Microsoft-reported."
+    },
+    {
+      "id": "cohere-transcribe-2",
+      "phrase": "Cohere Transcribe 2",
+      "provider": "Cohere",
+      "releaseDate": "2026-12-07",
+      "sourceUrl": "https://cohere.com/blog/transcribe-2",
+      "category": "audio",
+      "priorities": [],
+      "availability": "Open weights on Hugging Face under Apache 2.0; Cohere API and Model Vault",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "Open-weight transcription model released with the smaller Transcribe 2 Nano. Accuracy claims are Cohere-reported."
+    },
+    {
       "id": "gpt-image-2-6-sunburst",
       "phrase": "GPT-Image-2.6 Sunburst",
       "provider": "OpenAI",
@@ -1322,6 +1555,19 @@
       "reason": "Unified understanding and generation model whose 8B open model can check its own image against the prompt and redraw text errors."
     },
     {
+      "id": "flux-3-1-image",
+      "phrase": "FLUX 3.1 Image",
+      "provider": "Black Forest Labs",
+      "releaseDate": "2026-12-03",
+      "sourceUrl": "https://bfl.ai/blog/flux-3-1",
+      "category": "image",
+      "priorities": [],
+      "availability": "Image Studio and the BFL API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "Image generation and editing model that returns a 1 MP image in about 3 seconds. Speed and quality claims are BFL-reported."
+    },
+    {
       "id": "gemini-omni-1-2-flash",
       "phrase": "Gemini Omni 1.2 Flash",
       "provider": "Google",
@@ -1334,6 +1580,19 @@
       "reviewedAt": "2026-11-25",
       "reason": "Short-clip video model with 15-second generation and lower pricing.",
       "supersedes": "gemini-omni-1-1-flash"
+    },
+    {
+      "id": "happywan",
+      "phrase": "HappyWan",
+      "provider": "Alibaba Cloud",
+      "releaseDate": "2026-12-08",
+      "sourceUrl": "https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855",
+      "category": "video",
+      "priorities": [],
+      "availability": "Alibaba Cloud Model Studio, Qwen Cloud and happywan.com",
+      "disposition": "include",
+      "reviewedAt": "2026-12-08",
+      "reason": "Alibaba video model that generates 45-second clips guided by up to 70 reference inputs."
     },
     {
       "id": "muse",

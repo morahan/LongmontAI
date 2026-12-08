@@ -1878,6 +1878,24 @@
           "publishedAt": "2026-08-25T05:13:24.000Z"
         },
         {
+          "id": "052b44e464bca372f98692289d6a80eb65437afb0dc6c0b60e1857207bf3ebe8",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.334",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+          "publishedAt": "2026-12-01T22:12:28.000Z"
+        },
+        {
+          "id": "0557dd5dd223a6e033bf3064a769ddc7ea53f6e01a0b53eaf0d91895f7bf6919",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.335",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+          "publishedAt": "2026-12-03T00:17:36.000Z"
+        },
+        {
           "id": "05ad74a7e9e6a6d32389c91ee0348419cb3159fc5cac0c09b0d3f232001060e3",
           "sourceId": "anthropic-claude-code",
           "category": "tool",
@@ -1977,6 +1995,15 @@
           "publishedAt": "2026-11-25T01:32:14.000Z"
         },
         {
+          "id": "2d238799d8e6aae9179f57177d37b7653c217c8427dc6b836fd9ff285b2a4531",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.339",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+          "publishedAt": "2026-12-07T21:23:46.000Z"
+        },
+        {
           "id": "31524257ed6a85e90d9b3860511003576dfbde652b79859ef3a2b203af9e7703",
           "sourceId": "anthropic-claude-code",
           "category": "tool",
@@ -2074,6 +2101,15 @@
           "name": "v2.1.248",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.248",
           "publishedAt": "2026-08-27T22:12:20.000Z"
+        },
+        {
+          "id": "55c8399a75e6b8b7a1e76d36adf0ba52ce0130fd5bff4e4a3b628256d528f069",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.336",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+          "publishedAt": "2026-12-03T20:16:11.000Z"
         },
         {
           "id": "585442b90aca2aa1dd824c733ccd664f2f0b4a9e62f62f1c79ab77912ee97c2e",
@@ -2191,6 +2227,15 @@
           "name": "v2.1.237",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.237",
           "publishedAt": "2026-08-20T00:54:41.000Z"
+        },
+        {
+          "id": "854e141c266a3c7afbbaf1fbae91e500fba1b15349bd06bfb72d136d7f7ed7a5",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.337",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+          "publishedAt": "2026-12-04T19:25:32.000Z"
         },
         {
           "id": "8db1024440459ce95588a1c4bf94673112f17993087d9c8047274e14effaa6bb",
@@ -2898,6 +2943,8 @@
         "04a963981303ea5767f339c78d9f02e86b8d17bdbdcd342b355bdb8c18dd6baa",
         "05037a119948dda15ab26de4d913293b92e7d6c7477e0558c2384915758046d2",
         "0521a495b5734f86b876d8a48d9ed7591683edf196f1d83ac256f1bfd7294e9f",
+        "052b44e464bca372f98692289d6a80eb65437afb0dc6c0b60e1857207bf3ebe8",
+        "0557dd5dd223a6e033bf3064a769ddc7ea53f6e01a0b53eaf0d91895f7bf6919",
         "05ad74a7e9e6a6d32389c91ee0348419cb3159fc5cac0c09b0d3f232001060e3",
         "0616a2fba70904f93bce85edb45916abbb41b61d2fc6038d468a9d6e86ddb305",
         "0800f858078a933e7aaaf67b912a1d9ac2e87b277f4810f7559d3e6c6de9fb30",
@@ -2937,6 +2984,7 @@
         "297e0bb48c79436594433e0c2e882d65c335f93f65983487d8f8ab540e82b194",
         "2c2dc47f8fe15c18632b23785992ab282761221c131c1013f9503d379aef561b",
         "2c580a9c667738bb68660e46c5c88dac4b08e77b186c6d3d889f9f2d4d9ffc97",
+        "2d238799d8e6aae9179f57177d37b7653c217c8427dc6b836fd9ff285b2a4531",
         "2e8b86a3af48a8c8fbf467e692f66531f3f4b35d6a964564f1b48d42d3cb6c25",
         "2ece05587a0f40f5e6f50b41c6c5c94386854dd24ac613bf0f5fcf6c8d2c9a9e",
         "2ff93beeda010c6ba63371645790369a8cdb1f442d8be8765e7f16364d811bdd",
@@ -2974,6 +3022,7 @@
         "4fe80f32d6870853da3f173d3d9e4e29d92f101b7c85f446b8ee6facd65ed387",
         "4ffde8cd76c0e940673a6c2d21b2d70b4d140cf67b53e5fd7f26cda68d23c8b2",
         "505262ebb609d3ccf84ac471aa99eedfdfd82e8134cebb650c53151a11ae5ccc",
+        "55c8399a75e6b8b7a1e76d36adf0ba52ce0130fd5bff4e4a3b628256d528f069",
         "561b647187d5b618052c4e83443e1aa5ca4a4a29e79c2c72f5c61e04879cbb7e",
         "56760c0d6d4afa4cea93f5c5bc1da7e74240019efb1ca63d6c4d2c0343111fb8",
         "56c752fae431040170ccda1a5ca36ab41e4b781fa92bea8b0042c782badf1383",
@@ -3031,6 +3080,7 @@
         "843439a9381a53fdb47a43af595c43d8a982c407c5616fc453cb4bd41f55f0cc",
         "845e1d5090c88f0f238eddbbbac7126e699a2749c9922cbdaeeebe8f83b87b2f",
         "84d200cb1487c1a7397bd8d38efab2fa2d8b211be6131dba3969050d45639be7",
+        "854e141c266a3c7afbbaf1fbae91e500fba1b15349bd06bfb72d136d7f7ed7a5",
         "8565397e67af9e4464a5152c115a7c64c90a806861c3d13ecd7048bc87bb8233",
         "867bed0c0350a78290dec666f25bad785f1de8e58f5c5b3666b3e97a4ca18a71",
         "8850ba1e0399291c93625f01c8d950b463e0d8b81c87cbfe10ca88daf0229daa",
