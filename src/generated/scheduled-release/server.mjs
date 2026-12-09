@@ -4,7 +4,7 @@ const release = Object.freeze({
   "editionId": "edition-2026-12-09-slowing-down-shipping-on",
   "publishAt": "2026-12-09T11:30:00-07:00",
   "publishAtMs": 1796841000000,
-  "releaseRevision": "df0fe31e778e28d9f9046ca6",
+  "releaseRevision": "3e43ce8b4a0d44fcafda6233",
   "source": {
     "manifest": "src/articles/drafts/2026.12.09-slowing-down-shipping-on.release.json",
     "article": "src/articles/drafts/2026.12.09-slowing-down-shipping-on.md",
@@ -12,7 +12,7 @@ const release = Object.freeze({
   },
   "article": {
     "file": "article.md",
-    "sha256": "2b977f694ff4ea3e76c1d77d1b0a3e407089d4c314e01c8601869e1dc7eedaa7"
+    "sha256": "34b7904582206aac66a47c2b2eb54723cf3ff08e1ea1be3640a8c2a0e534b6ab"
   },
   "slideshow": {
     "id": "slowing-down-shipping-on",
@@ -77,6 +77,198 @@ const release = Object.freeze({
       "sourceUrl": "/weekly-screenshots/2026.12.09/anthropic-eci-vs-pretraining-loss.png",
       "contentType": "image/png",
       "sha256": "40f71b31f09bcd14b5ff2a685ece0c7932f2f8ea494ecaf668acfde848b17c7d"
+    },
+    "bonus-slides-01-cover.jpg": {
+      "file": "media/bonus-slides-01-cover.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-01-cover.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "e3070b0f2bf143b8c3c523f7832560b3756093bf41173d7e5ac574ae45371b92"
+    },
+    "bonus-slides-02-muse-ember-1-1-intelligence-vs-cost.jpg": {
+      "file": "media/bonus-slides-02-muse-ember-1-1-intelligence-vs-cost.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-02-muse-ember-1-1-intelligence-vs-cost.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "5ac3af50a82a053930cf20d372c11d0b66a9b284cb8dfad61dfc912f0220203c"
+    },
+    "bonus-slides-03-muse-ember-1-1-benchmark-table.jpg": {
+      "file": "media/bonus-slides-03-muse-ember-1-1-benchmark-table.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-03-muse-ember-1-1-benchmark-table.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "dba718dc065813378de5ca5a011177de7925f4298fc382c4f181d67f9690998f"
+    },
+    "bonus-slides-04-qwen4-beats-opus-4-8.jpg": {
+      "file": "media/bonus-slides-04-qwen4-beats-opus-4-8.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-04-qwen4-beats-opus-4-8.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "a616b97bf121582697baaaf381cc49258c21c4fbf948b399d7883d377886bca3"
+    },
+    "bonus-slides-05-qwen4-top-under-150b.jpg": {
+      "file": "media/bonus-slides-05-qwen4-top-under-150b.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-05-qwen4-top-under-150b.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "3ce509401cdce337911f546309be44f1fdc2d1f266f48a848cf33b11233d9add"
+    },
+    "bonus-slides-06-qwen4-benchmark-grid.jpg": {
+      "file": "media/bonus-slides-06-qwen4-benchmark-grid.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-06-qwen4-benchmark-grid.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "52954fd832efa5935ffaed4c7b0120464f5768d763e6e0d8b03322c13234f41a"
+    },
+    "bonus-slides-07-qwen4-obliterated.jpg": {
+      "file": "media/bonus-slides-07-qwen4-obliterated.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-07-qwen4-obliterated.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "4202097432f6f483a7c55dcb6eb0ab10dfa05168bede4fc967d48c7c8e098ffe"
+    },
+    "bonus-slides-08-nano-banana-3.jpg": {
+      "file": "media/bonus-slides-08-nano-banana-3.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-08-nano-banana-3.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "354d8d0731710847ee4fb7a98b0e003d6b112055f16d7a172c674bdf28032bcb"
+    },
+    "bonus-slides-09-gemini-neon-plan-bundle.jpg": {
+      "file": "media/bonus-slides-09-gemini-neon-plan-bundle.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-09-gemini-neon-plan-bundle.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "45464b7381401eafc4779f2fbfa033accacea84d6e4604ebb0086c0bfe535e9e"
+    },
+    "bonus-slides-10-aa-music-vocal-arena.jpg": {
+      "file": "media/bonus-slides-10-aa-music-vocal-arena.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-10-aa-music-vocal-arena.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "d18497dd05fd2f9b6bfbeb8aee948e2dd1d0c1c31d4592607d344b9bb50008bf"
+    },
+    "bonus-slides-11-claude-code-memory-cpu.jpg": {
+      "file": "media/bonus-slides-11-claude-code-memory-cpu.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-11-claude-code-memory-cpu.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "0a9aaf0358012ea95d5419d60e991e9c09890a89dc00479187021679d587564b"
+    },
+    "bonus-slides-12-grok-bot-whats-new-nov.jpg": {
+      "file": "media/bonus-slides-12-grok-bot-whats-new-nov.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-12-grok-bot-whats-new-nov.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "b1790d577fea86fbbbe1befae3d629b8f2ad1b6f03c111a6fb1bbb3ec8a109a3"
+    },
+    "bonus-slides-13-grok-bot-whats-new-dec.jpg": {
+      "file": "media/bonus-slides-13-grok-bot-whats-new-dec.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-13-grok-bot-whats-new-dec.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "ea4bb2fa72571e13f8825083af96b743c820a1ec8eb7cd934e89bd62487c540e"
+    },
+    "bonus-slides-14-perplexity-cybersecurity-turns.jpg": {
+      "file": "media/bonus-slides-14-perplexity-cybersecurity-turns.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-14-perplexity-cybersecurity-turns.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "599e22dd626c1ab9889c0d33728afeba4c23df5fa6250175a39a185aa18bd1aa"
+    },
+    "bonus-slides-15-lexifina-federal-law-in-lean.jpg": {
+      "file": "media/bonus-slides-15-lexifina-federal-law-in-lean.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-15-lexifina-federal-law-in-lean.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "ccff8befc114856ef527c48a0fff6258b4165a76b8dca8e64197d739b631cf12"
+    },
+    "bonus-slides-16-lexifina-impossible-condition.jpg": {
+      "file": "media/bonus-slides-16-lexifina-impossible-condition.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-16-lexifina-impossible-condition.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "39bf1d319e5fe619ab5f4171dd00a58a7134c46d94e4ec19f6f2d181e0a3d77c"
+    },
+    "bonus-slides-17-lexifina-circular-paragraph.jpg": {
+      "file": "media/bonus-slides-17-lexifina-circular-paragraph.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-17-lexifina-circular-paragraph.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "43d3f811038198449a897a2dadc7faa58077eddafb70da594645e9ca4da5ad6c"
+    },
+    "bonus-slides-18-lexifina-conflicting-definition.jpg": {
+      "file": "media/bonus-slides-18-lexifina-conflicting-definition.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-18-lexifina-conflicting-definition.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "17190419a21e1b2b8007fce79e02c722fb7f80aa2cebfd132f6f93a9082dbcb4"
+    },
+    "bonus-slides-19-lexifina-pig-drug-contradiction.jpg": {
+      "file": "media/bonus-slides-19-lexifina-pig-drug-contradiction.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-19-lexifina-pig-drug-contradiction.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "b2b8418d91abb155eeb141ca18b15a5b5b0f5fb49d77a0c8a99d93be6f17890c"
+    },
+    "bonus-slides-20-lexifina-broken-later.jpg": {
+      "file": "media/bonus-slides-20-lexifina-broken-later.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-20-lexifina-broken-later.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "66cd868f0ffb1119299268a450e76c3d0fba54a02b8f5b78ca4e8d71bcc4e050"
+    },
+    "bonus-slides-21-lexifina-logic-errors-youngest.jpg": {
+      "file": "media/bonus-slides-21-lexifina-logic-errors-youngest.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-21-lexifina-logic-errors-youngest.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "87c7c82ee6827171b0ef5650eaad9eca80bcab88cab11b537567e56334352d50"
+    },
+    "bonus-slides-22-lexifina-bigger-laws-more-errors.jpg": {
+      "file": "media/bonus-slides-22-lexifina-bigger-laws-more-errors.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-22-lexifina-bigger-laws-more-errors.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "abd1850272fc9295578ca946d3a840f31aad096786105da3d349afb1e6dad265"
+    },
+    "bonus-slides-23-lexifina-federal-rules-by-agency.jpg": {
+      "file": "media/bonus-slides-23-lexifina-federal-rules-by-agency.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-23-lexifina-federal-rules-by-agency.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "a685aaafb2db0237061b83bc40e478e6b10f4d849e153757b7abe099d745c732"
+    },
+    "bonus-slides-24-ipsos-ai-sentiment.jpg": {
+      "file": "media/bonus-slides-24-ipsos-ai-sentiment.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-24-ipsos-ai-sentiment.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "f728c3bdd6b34f3e4e7fc1c8891fff2551775562ca3f5c2675b0fa10d67c72c1"
+    },
+    "bonus-slides-25-india-chatgpt-top-country.jpg": {
+      "file": "media/bonus-slides-25-india-chatgpt-top-country.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-25-india-chatgpt-top-country.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "bea72e87fdac0f7ef1f0984b2d05ef88012ab9739f814ac8f8806bb9291e0934"
+    },
+    "bonus-slides-26-engineering-roles-change.jpg": {
+      "file": "media/bonus-slides-26-engineering-roles-change.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-26-engineering-roles-change.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "d7752940cc34b11dbf0a4cf9f8ac1850ab571d985c26a466071072738b2306be"
+    },
+    "bonus-slides-27-who-owns-ai-compute.jpg": {
+      "file": "media/bonus-slides-27-who-owns-ai-compute.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-27-who-owns-ai-compute.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "78790dea12a04c3eca91db1f441409c4f4fea7b9c3dff5dad437b3200fa963e7"
+    },
+    "bonus-slides-28-price-performance-of-computation.jpg": {
+      "file": "media/bonus-slides-28-price-performance-of-computation.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-28-price-performance-of-computation.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "ab7fc7f705f98bea27962c7f848262220eecfedb7fde1d8ac3d0ca4cf9f1e1f3"
+    },
+    "bonus-slides-29-cloudflare-outage-reports.jpg": {
+      "file": "media/bonus-slides-29-cloudflare-outage-reports.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-29-cloudflare-outage-reports.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "7d17fe7444efe5cbb8e9fb7f678de70d3cc03f0ee094f9eeb4f6d04e66156823"
+    },
+    "bonus-slides-30-musk-sentient-teslas.jpg": {
+      "file": "media/bonus-slides-30-musk-sentient-teslas.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-30-musk-sentient-teslas.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "9bbfeb221c278273fabe7607f9db30af327024541ecd95351db2edf3f0e7eb29"
+    },
+    "bonus-slides-31-see-you-december-23.jpg": {
+      "file": "media/bonus-slides-31-see-you-december-23.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.09/bonus-slides-31-see-you-december-23.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "d24fa0bc7e5e6d8aae040b5680e855c68633a813d2aadc1dc68e9b0d6e4178f1"
+    },
+    "bonus-slides.pdf": {
+      "file": "media/bonus-slides.pdf",
+      "sourceUrl": "/documents/2026.12.09/bonus-slides.pdf",
+      "contentType": "application/pdf",
+      "sha256": "58539f4980c206d6c0d6fdcd45cbc7a9f56ca0a9525aa375836f293150160eb5"
     },
     "claude-dwarf-planet-candidate.png": {
       "file": "media/claude-dwarf-planet-candidate.png",

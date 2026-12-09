@@ -1,10 +1,11 @@
 #!/usr/bin/env node
-// Builds the Dec 9 end-of-post deck "How fast is this going?" and its PDF.
-//   node build.mjs render <assets dir>
-// Writes how-fast-is-this-going-NN-*.jpg and how-fast-is-this-going.pdf into <assets dir>,
-// and prints the article gallery Markdown. Slides are minimal: headline, image, evidence label.
+// Builds the Dec 9 end-of-post decks and their PDFs.
+//   node build.mjs render <assets dir> [main|bonus]
+// main writes how-fast-is-this-going-NN-*.jpg and how-fast-is-this-going.pdf; bonus writes
+// bonus-slides-NN-*.jpg and bonus-slides.pdf. Both go into <assets dir>, and the article
+// gallery Markdown is printed. Slides are minimal: headline, image, evidence label.
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdtempSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -13,11 +14,10 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const brand = path.resolve(here, '../../../public/brand');
 const MAC_CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const CHROME = process.env.CHROME || (existsSync(MAC_CHROME) ? MAC_CHROME : 'google-chrome');
-const DECK = 'how-fast-is-this-going';
 const DATE = '2026.12.09';
 let cropDir; // the edition's asset folder; slide images are read from there
 
-const slides = [
+const mainSlides = [
   // Models and tools
   ['Voice', 'Vendor chart', 'Google, Dec 2 · Artificial Analysis data', 'gemini-4-live-reasoning-vs-speed', 'Gemini 4 Live answers in <em>0.39 seconds</em>', 'Google chart of voice models by reasoning score and time to first audio, with Gemini 4 Live fastest.'],
   ['Voice', 'Independent benchmark', 'Artificial Analysis · as captured this fortnight', 'aa-speech-to-speech-index', 'Voice models: Gemini 4 Live <em>ranks fourth</em>', 'Artificial Analysis Speech to Speech Index bar chart with Phonic models first and Gemini 4 Live fourth.'],
@@ -82,7 +82,48 @@ const slides = [
   ['Long view', 'Unverified chart', 'Author not identified', 'ev-adoption', 'Electric cars: <em>the adoption curve</em>', 'Chart of electric vehicle adoption over time.'],
   ['Long view', 'Unverified chart', 'Author not identified', 'genome-sequencing-cost', 'Reading a genome keeps getting <em>cheaper</em>', 'Chart of the falling cost of sequencing a human genome.'],
   ['Culture', 'Fan-made satire', 'Not an Anthropic product', 'claude-warning-pack-art', 'A joke package, <em>not a product</em>', 'Satirical cigarette-style pack with a Claude logo and a warning label.'],
-].map(([section, label, source, img, title, alt]) => ({ section, label, source, img: [img], title, alt }));
+];
+
+// Bonus Slides: the second batch of reader images, grouped by topic.
+const bonusSlides = [
+  // Models
+  ['Models', 'Vendor chart', 'Mark Zuckerberg on X, Dec 8', 'muse-ember-1-1-intelligence-vs-cost', 'Meta\'s Muse Ember 1.1: <em>smarter for less</em>', 'Meta chart of Artificial Analysis Intelligence Index against cost per task, with Muse Ember 1.1 highest at the lowest cost.'],
+  ['Models', 'Vendor table', 'Meta, Dec 8', 'muse-ember-1-1-benchmark-table', 'Muse Ember 1.1: <em>Meta\'s own scorecard</em>', 'Meta benchmark table comparing Muse Ember 1.1 with Muse Ember 1.0, Claude Haiku 5.5 and GPT-6 Luna.'],
+  ['Open weights', 'Video slide', 'Creator video · Qwen figures', 'qwen4-beats-opus-4-8', 'Qwen4 35B: <em>beats Opus 4.8</em> on agent work', 'Slide saying Qwen4 35B beats Claude Opus 4.8 on AutomationBench, 57.9 to 45.6 percent, and wins 6 of 10 head-to-head tests.'],
+  ['Open weights', 'Video slide', 'Creator video · Artificial Analysis ranking', 'qwen4-top-under-150b', 'Top model under 150B, at <em>$0.55 a task</em>', 'Slide saying Artificial Analysis ranks Qwen4 35B first among models under 150 billion parameters, using 3 billion per token.'],
+  ['Open weights', 'Vendor chart', 'Qwen · shown in a creator video', 'qwen4-benchmark-grid', 'Qwen4 35B against <em>its own family</em>', 'Qwen benchmark charts comparing Qwen4 35B with Qwen3.8 Flash Next, Qwen3.8 27B and Inkling2 Mini.'],
+  ['Open weights', 'Community model · unverified', 'Third-party upload, not from Qwen', 'qwen4-obliterated', 'A copy with <em>its refusals stripped out</em>', 'Chart from a third-party modified Qwen4 model claiming it complies with 95 percent of requests the original refused.'],
+  ['Images', 'Vendor post', 'Logan Kilpatrick, Google, Dec 8', 'nano-banana-3', 'Nano Banana 3: images with <em>editable layers</em>', 'Google post introducing Nano Banana 3 with editable SVG layers, transparent backgrounds and color and font control.'],
+  ['Images', 'Social post', 'X post, Dec 8 · not checked with Google', 'gemini-neon-plan-bundle', 'What a <em>$200 Gemini plan</em> bundles', 'Social post listing what a $200 Gemini plan includes: YouTube Premium, Nano Banana and cloud credits, and 20 TB of storage.'],
+  ['Music', 'Independent benchmark', 'Artificial Analysis Music Arena', 'aa-music-vocal-arena', 'AI music: <em>ACE Music v1</em> wins blind votes', 'Artificial Analysis leaderboard of AI music models from blind votes, led by ACE Music v1 and Suno v6.'],
+  // Tools and agents
+  ['Tools', 'Vendor chart', 'Claude Code team · versions 2.1.305 to 2.1.339', 'claude-code-memory-cpu', 'Claude Code: <em>up to 59% less memory</em>', 'Chart of Claude Code median memory and CPU use falling 40 to 59 percent across Linux, Windows and macOS.'],
+  ['Tools', 'Vendor post', 'xAI staff post, Nov 10', 'grok-bot-whats-new-nov', 'Grok Bot in November: <em>calls, gifts, team bots</em>', 'Post listing new Grok Bot features from November, including phone calls, shopping deals, team bots and hidden-instruction warnings.'],
+  ['Tools', 'Vendor post', 'xAI staff post, Dec 8', 'grok-bot-whats-new-dec', 'Grok Bot in December: <em>triggers and Apple Health</em>', 'Post listing new Grok Bot features from December, including event triggers, calls from your own number and Apple Health.'],
+  ['Agents', 'Company data', 'Aravind Srinivas, Perplexity CEO, Dec 8', 'perplexity-cybersecurity-turns', 'Perplexity: security agent use <em>up 2.6x</em>', 'Perplexity chart of cybersecurity agent turns growing from 73,600 in June to 193,900 in November.'],
+  // Law, checked by machine
+  ['Law', 'Company post', 'Lexifina on X, Dec 6 · shared by Shopify\'s CEO', 'lexifina-federal-law-in-lean', 'U.S. federal law, <em>checked like code</em>', 'Lexifina post saying it translated 302,443 sections of U.S. federal law into the Lean proof language and found 393 logic faults.'],
+  ['Law', 'Company finding', 'Lexifina · 26 CFR 1.6038-2(a)(3)', 'lexifina-impossible-condition', 'A tax rule <em>no year can meet</em>', 'Timeline showing a tax rule whose dates cannot both be true, leaving no form named for years ending in 1982 and 1983.'],
+  ['Law', 'Company finding', 'Lexifina · 20 CFR 416.1015(d)', 'lexifina-circular-paragraph', 'A paragraph that <em>applies only where it doesn\'t</em>', 'A disability rule whose paragraph applies only to a child it does not apply to, shown as a switch in both positions.'],
+  ['Law', 'Company finding', 'Lexifina · 42 CFR 410.79', 'lexifina-conflicting-definition', 'One Medicare period, <em>two end dates</em>', 'Medicare rule defining the same period twice, once ending in 2029 and once in 2027.'],
+  ['Law', 'Company finding', 'Lexifina · 21 CFR 520.441', 'lexifina-pig-drug-contradiction', 'One pig drug, <em>two waiting times</em>', 'Drug rule giving one product a five-day and a 24-hour wait before slaughter.'],
+  ['Law', 'Company chart', 'Lexifina · not independently checked', 'lexifina-broken-later', 'Over a third broke when <em>later laws changed</em>', 'Chart of errors by year, showing 5,934 of 16,577 traced errors broke when a later law removed what they cite.'],
+  ['Law', 'Company chart', 'Lexifina · not independently checked', 'lexifina-logic-errors-youngest', 'Logic errors are <em>the youngest</em>', 'Chart of error families by year introduced, with logic errors the most recent at a median of 2012.'],
+  ['Law', 'Company chart', 'Lexifina · not independently checked', 'lexifina-bigger-laws-more-errors', 'Bigger laws leave <em>more errors</em>', 'Scatter chart of laws by sections changed and errors introduced, led by the 2017 tax act with 944.'],
+  ['Law', 'Company chart', 'Lexifina · not independently checked', 'lexifina-federal-rules-by-agency', 'Most rule errors trace to <em>the EPA and IRS</em>', 'Bar chart of 33,839 errors traced to federal rules by agency, led by the EPA and the IRS.'],
+  // People and work
+  ['People', 'Survey', 'Ipsos AI Monitor 2026 · 32 countries', 'ipsos-ai-sentiment', 'Excited about AI: <em>China 83%, U.S. 33%</em>', 'Ipsos chart of the share of people in 32 countries excited by AI, from 83 percent in China to 26 percent in Canada.'],
+  ['People', 'Industry report', 'Bond, AI Trends · April 2025 data', 'india-chatgpt-top-country', 'India is <em>ChatGPT\'s biggest market</em>', 'Chart of ChatGPT mobile users by country in April 2025, led by India at 13.5 percent.'],
+  ['Work', 'Job-listing data', 'TrueUp via Lenny\'s Newsletter · year to Oct 28', 'engineering-roles-change', 'Job openings: <em>forward-deployed engineers 4.6x</em>', 'Chart of change in engineering job openings over a year, with forward-deployed engineers up 361 percent and front-end down 51 percent.'],
+  // Compute
+  ['Compute', 'Edited social chart', 'ApoStructura chart · SpaceX line added by an X user', 'who-owns-ai-compute', 'Who owns AI compute: <em>projections to 2029</em>', 'Chart of AI compute capacity by company projected to 2029, with a SpaceX line added by a social media user.'],
+  ['Compute', 'Unverified chart', 'Origin not identified', 'price-performance-of-computation', 'Computing per dollar, <em>1939 to 2024</em>', 'Chart of computations per second per constant dollar rising from 1939 to 2024 on a log scale.'],
+  ['Compute', 'Social post', 'X post · Downdetector user reports', 'cloudflare-outage-reports', 'When Cloudflare stumbles, <em>the web notices</em>', 'Social post with a Downdetector chart of Cloudflare problem reports spiking in the afternoon.'],
+  // Last word
+  ['Last word', 'Social post', 'Elon Musk on X, Dec 7 · a claim, not a finding', 'musk-sentient-teslas', 'Teslas are becoming <em>"sentient"</em>, says Musk', 'Elon Musk post saying people don\'t understand how sentient Teslas are becoming.'],
+];
+
+const toSlide = ([section, label, source, img, title, alt]) => ({ section, label, source, img: [img], title, alt });
 
 function size(file) {
   if (process.platform !== 'darwin') {
@@ -146,7 +187,7 @@ function cropFile(name) {
   return path.join(cropDir, readdirSync(cropDir).find((entry) => entry.startsWith(`${name}.`)));
 }
 
-function contentSlide(slide, index, total) {
+function contentSlide(slide, index, total, title) {
   const files = slide.img.map(cropFile);
   const sizes = files.map(size);
   const layout = files.length > 1 || sizes[0][0] / sizes[0][1] >= 1.5 ? 'stack' : 'split';
@@ -164,31 +205,64 @@ function contentSlide(slide, index, total) {
   const text = layout === 'split'
     ? `<div class="text">${eyebrow}<h1>${slide.title}</h1>${source}</div>`
     : `<div class="text">${eyebrow}<h1>${slide.title}</h1></div><div class="base">${source}</div>`;
-  const count = `${String(index + 1).padStart(2, '0')} / ${total} &middot; How fast is this going?`;
+  const count = `${String(index + 1).padStart(2, '0')} / ${total} &middot; ${title}`;
   return `<section class="slide ${layout}"><header><div class="brand"><img src="${url(path.join(brand, 'logo/logo-256.png'))}" alt="">Longmont AI</div>
 <div class="count mono">${count}</div></header>${text}<div class="art">${frames}</div>${foot}</section>`;
 }
 
-function deck() {
-  const total = slides.length + 2;
-  const cover = `<section class="slide poster"><div class="eyebrow mono">+ Longmont AI / December 9 briefing</div>
+const kicker = '<div class="eyebrow mono">+ Longmont AI / December 9 briefing</div>';
+const decks = {
+  main: {
+    name: 'how-fast-is-this-going',
+    title: 'How fast is this going?',
+    slides: mainSlides.map(toSlide),
+    cover: `<section class="slide poster">${kicker}
 <h1>How fast is<br><span>this going?</span></h1><p class="note">The fortnight in charts: new voice models, labs measuring their own speed, math milestones, and an encryption warning.</p>
-<div class="tags mono">Models / Pace / Math / Security</div>${parrot}${foot}</section>`;
-  const closing = `<section class="slide poster"><div class="eyebrow mono">+ Longmont AI / December 9 briefing</div>
+<div class="tags mono">Models / Pace / Math / Security</div>${parrot}${foot}</section>`,
+    closing: `<section class="slide poster">${kicker}
 <h1 style="font-size:84px">Three questions<br><span>for any big number</span></h1><ol>
 <li><b>ASK 1</b>Who measured it?</li><li><b>ASK 2</b>Compared with what?</li><li><b>ASK 3</b>Has anyone else checked?</li>
-</ol>${parrot}${foot}</section>`;
-  return [cover, ...slides.map((slide, index) => contentSlide(slide, index + 1, total)), closing];
+</ol>${parrot}${foot}</section>`,
+    closingName: 'three-questions',
+    closingAlt: 'Closing slide: three questions for any big number.',
+  },
+  bonus: {
+    name: 'bonus-slides',
+    title: 'Bonus Slides',
+    slides: bonusSlides.map(toSlide),
+    cover: `<section class="slide poster">${kicker}
+<h1>Bonus<br><span>Slides</span></h1><p class="note">More reader images: new models, AI tools, a machine check of U.S. law, and where people and compute stand.</p>
+<div class="tags mono">Models / Tools / Law / People / Compute</div>${parrot}${foot}</section>`,
+    closing: `<section class="slide poster">${kicker}
+<h1 style="font-size:84px">See you<br><span>December 23</span></h1><p class="note">Next meetup: Wednesday, December 23, at noon.</p>${parrot}${foot}</section>`,
+    closingName: 'see-you-december-23',
+    closingAlt: 'Closing slide: see you December 23.',
+  },
+};
+
+function sectionsFor(deck) {
+  const total = deck.slides.length + 2;
+  return [deck.cover, ...deck.slides.map((slide, index) => contentSlide(slide, index + 1, total, deck.title)), deck.closing];
 }
 
-function page(sections) {
-  return `<!doctype html><html lang="en"><meta charset="utf-8"><title>How fast is this going?</title>
+function page(sections, title) {
+  return `<!doctype html><html lang="en"><meta charset="utf-8"><title>${title}</title>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>${css}</style>${sections.join('\n')}</html>`;
 }
 
+// Headless Chrome on macOS can write its output and then crash on shutdown (exit 2,
+// "Teardown watchdog expired"). Judge success by the output file, retrying twice if it is missing.
 function chrome(...args) {
-  execFileSync(CHROME, ['--headless=new', ...(process.platform === 'darwin' ? [] : ['--no-sandbox']), '--disable-gpu', '--hide-scrollbars', '--virtual-time-budget=8000', ...args], { stdio: 'ignore' });
+  const argv = ['--headless=new', ...(process.platform === 'darwin' ? [] : ['--no-sandbox']), '--disable-gpu', '--hide-scrollbars', '--virtual-time-budget=8000', ...args];
+  const output = args.find((arg) => /^--(screenshot|print-to-pdf)=/.test(arg)).split('=').slice(1).join('=');
+  rmSync(output, { force: true });
+  for (let attempt = 1; ; attempt += 1) {
+    try { execFileSync(CHROME, argv, { stdio: 'ignore' }); return; } catch (error) {
+      if (existsSync(output) && statSync(output).size > 0) return;
+      if (attempt === 3) throw error;
+    }
+  }
 }
 
 // The PDF is built from exported slide images so both always show the same pixels.
@@ -199,30 +273,30 @@ html,body{margin:0}img{display:block;width:1920px;height:1080px;page-break-after
   chrome(`--print-to-pdf=${pdfFile}`, '--no-pdf-header-footer', url(html));
 }
 
-function render(assetDir) {
+function render(assetDir, deck) {
   cropDir = assetDir;
-  const work = mkdtempSync(path.join(tmpdir(), `${DECK}-`));
-  const sections = deck();
-  const names = ['cover', ...slides.map((slide) => slide.img[0]), 'three-questions'];
+  const work = mkdtempSync(path.join(tmpdir(), `${deck.name}-`));
+  const sections = sectionsFor(deck);
+  const names = ['cover', ...deck.slides.map((slide) => slide.img[0]), deck.closingName];
   const outputs = sections.map((section, index) => {
     const html = path.join(work, `${index}.html`);
     const png = path.join(work, `${index}.png`);
-    const jpg = path.join(assetDir, `${DECK}-${String(index + 1).padStart(2, '0')}-${names[index]}.jpg`);
-    writeFileSync(html, page([section]));
+    const jpg = path.join(assetDir, `${deck.name}-${String(index + 1).padStart(2, '0')}-${names[index]}.jpg`);
+    writeFileSync(html, page([section], deck.title));
     chrome(`--screenshot=${png}`, '--window-size=1920,1080', url(html));
     execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', png, '-q:v', '2', '-map_metadata', '-1', jpg]);
     return jpg;
   });
-  pdf(outputs, 'How fast is this going?', path.join(assetDir, `${DECK}.pdf`), work);
+  pdf(outputs, deck.title, path.join(assetDir, `${deck.name}.pdf`), work);
   const markdown = outputs.map((file, index) => {
-    const alt = index === 0 ? 'Cover slide: How fast is this going?'
-      : index === outputs.length - 1 ? 'Closing slide: three questions for any big number.'
-      : `${slides[index - 1].title.replace(/<[^>]+>/g, '')}. ${slides[index - 1].alt}`;
+    const alt = index === 0 ? `Cover slide: ${deck.title}`
+      : index === outputs.length - 1 ? deck.closingAlt
+      : `${deck.slides[index - 1].title.replace(/<[^>]+>/g, '')}. ${deck.slides[index - 1].alt}`;
     return `![${alt}](/weekly-screenshots/${DATE}/${path.basename(file)})`;
   }).join('\n');
   console.log(markdown);
 }
 
-const [command, ...rest] = process.argv.slice(2);
-if (command === 'render' && rest.length === 1) render(path.resolve(rest[0]));
-else { console.error('Usage: build.mjs render <assets dir>'); process.exit(2); }
+const [command, dir, which = 'main'] = process.argv.slice(2);
+if (command === 'render' && dir && decks[which]) render(path.resolve(dir), decks[which]);
+else { console.error('Usage: build.mjs render <assets dir> [main|bonus]'); process.exit(2); }
