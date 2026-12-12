@@ -1,7 +1,7 @@
 {
  "sources": [
   {
-   "name": "IIHS: Highly automated vehicles, laws and regulations (November 2026)",
+   "name": "IIHS: Highly automated vehicles, laws and regulations (December 2026)",
    "url": "https://www.iihs.org/topics/advanced-driver-assistance/highly-automated-vehicle-laws"
   },
   {
@@ -13,11 +13,11 @@
    "url": "https://www.recordinglaw.com/world-laws/world-self-driving-car-laws/"
   },
   {
-   "name": "Robotaxi Report: Robotaxi cities 2026 (updated 9 Nov 2026)",
+   "name": "Robotaxi Report: Robotaxi cities 2026 (updated 7 Dec 2026)",
    "url": "https://robotaxireport.com/data/robotaxi-cities-2026/"
   },
   {
-   "name": "The Charge Port: Robotaxi tracker (verified 9 Nov 2026)",
+   "name": "The Charge Port: Robotaxi tracker (verified 1 Dec 2026)",
    "url": "https://thechargeport.com/robotaxi-tracker"
   },
   {
@@ -29,11 +29,11 @@
    "url": "https://en.wikipedia.org/wiki/Tesla_Robotaxi"
   },
   {
-   "name": "Not an FSD Tracker: global and EU tables (updated 11 Nov 2026)",
+   "name": "Not an FSD Tracker: global and EU tables (updated 9 to 12 Dec 2026)",
    "url": "https://notanfsdtracker.com/"
   },
   {
-   "name": "Tesla Mag: FSD in Europe approved countries tracker (8 to 11 Nov 2026)",
+   "name": "Tesla Mag: FSD in Europe approved countries tracker (updated 4 Dec 2026)",
    "url": "https://www.tesla-mag.com/en/tesla-fsd-supervised-europe-approved-countries-tracker/"
   },
   {
@@ -169,16 +169,40 @@
    "url": "https://motional.com/news/motional-ioniq-5-robotaxi-be-manufactured-new-hyundai-motor-group-innovation-center-singapore"
   },
   {
-   "name": "wardsauto.com (VinFast Hai Phong plant)",
-   "url": "https://www.wardsauto.com/news/archive-auto-tensor-unveils-personal-robocar-robotaxi-vinfast-level4-autonomous-ai/758015/"
-  },
-  {
    "name": "therobotreport.com (Yutong)",
    "url": "https://www.therobotreport.com/weride-raises-200m-partners-yutong-chinese-autonomous-driving-deal/"
   },
   {
    "name": "electrive.com (Tesla Gigafactory Berlin-Brandenburg)",
    "url": "https://electrive.com/2026/11/16/tesla-announces-multi-billion-euro-expansion-of-gigafactory-grunheide"
+  },
+  {
+   "name": "autonomousvehicleinternational.com (VinFast Hai Phong plant)",
+   "url": "https://www.autonomousvehicleinternational.com/news/robotaxis/level-4-robocar-enters-series-production-at-vinfast-plant.html"
+  },
+  {
+   "name": "cnevpost.com (Malaga)",
+   "url": "https://cnevpost.com/2026/12/03/pony-ai-partners-bolt-robotaxis-spain/"
+  },
+  {
+   "name": "motional.com (Las Vegas)",
+   "url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
+  },
+  {
+   "name": "teslarati.com (Miami)",
+   "url": "https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/"
+  },
+  {
+   "name": "futuretransport-news.com (Los Angeles)",
+   "url": "https://futuretransport-news.com/zoox-launches-robotaxi-services-in-los-angeles/"
+  },
+  {
+   "name": "autonomousvehicleinternational.com (Luxembourg)",
+   "url": "https://www.autonomousvehicleinternational.com/news/robotaxis/level-4-robotaxis-take-to-public-roads-in-luxembourg-through-bolt-partnership.html"
+  },
+  {
+   "name": "maymobility.com (Arlington)",
+   "url": "https://maymobility.com/en/news/may-mobility-plans-to-bring-autonomous-volkswagen-id-buzz-vehicles-to-global-robotaxi-platforms"
   }
  ],
  "notes": "US state law follows the IIHS table, with service status from robotaxi trackers. Most non-US records rest on secondary trackers, law-firm notes and press, not regulators. Tesla \"unsupervised\" means the Tesla Robotaxi fleet in Texas and Florida only. No customer-owned car runs unsupervised. Robotaxi markers show one record per city with the most advanced operator status, and cities with testing but no riders are marked announced. Chinese cities beyond the big four and several factory locations rest on older or secondary sources.",
@@ -360,7 +384,7 @@
   "LVA": {
    "level": "supervised",
    "fsd": "supervised",
-   "summary": "Latvia recognised the Dutch approval of Tesla FSD Supervised in October 2026; rollout to customers was still pending.",
+   "summary": "Latvia recognised the Dutch approval of Tesla FSD Supervised on 26 October 2026 and it is now live on HW4 cars.",
    "source": "https://notanfsdtracker.com/eu-tracker"
   },
   "MEX": {
@@ -672,8 +696,8 @@
   "US-NV": {
    "level": "driverless-service",
    "fsd": "supervised",
-   "summary": "Zoox carries the public driverless on the Las Vegas Strip and Waymo rides are by invitation; paid service needs a state permit.",
-   "source": "https://thechargeport.com/robotaxi-tracker"
+   "summary": "Zoox carries the public driverless on the Las Vegas Strip, Motional went fully driverless on Uber in December 2026 and Waymo rides are by invitation; paid service needs a state permit.",
+   "source": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
   },
   "US-NY": {
    "level": "supervised",
@@ -1026,10 +1050,10 @@
    "precision": "town",
    "place": "Hai Phong",
    "country": "VNM",
-   "status": "announced",
+   "status": "producing",
    "vehicle": "Tensor Robocar",
-   "detail": "Tensor says its Level 4 Robocar is built with VinFast; start of series production has not been confirmed.",
-   "source": "https://www.wardsauto.com/news/archive-auto-tensor-unveils-personal-robocar-robotaxi-vinfast-level4-autonomous-ai/758015/"
+   "detail": "Tensor says series production of its Level 4 Robocar began on 28 Nov 2026 at the VinFast plant in Hai Phong; deployments begin in 2027.",
+   "source": "https://www.autonomousvehicleinternational.com/news/robotaxis/level-4-robocar-enters-series-production-at-vinfast-plant.html"
   },
   {
    "id": "fac-volvo-nrv",
@@ -1161,8 +1185,8 @@
    "place": "Arlington, Texas",
    "country": "USA",
    "status": "announced",
-   "detail": "May Mobility targets a commercial launch on Uber in Q4 2026 or Q1 2027; no launch confirmed.",
-   "source": "https://www.robotaxiatlas.com/operators/may-mobility/"
+   "detail": "May Mobility targets launching commercial operations with Uber in 2027; no launch confirmed.",
+   "source": "https://maymobility.com/en/news/may-mobility-plans-to-bring-autonomous-volkswagen-id-buzz-vehicles-to-global-robotaxi-platforms"
   },
   {
    "id": "rt-atlanta",
@@ -1609,8 +1633,8 @@
    "place": "Las Vegas, Nevada",
    "country": "USA",
    "status": "driverless-public",
-   "detail": "Zoox paid driverless rides since Aug 2026; Waymo by waitlist; Motional on Uber with an operator; Tesla announced.",
-   "source": "https://www.robotaxiatlas.com/cities/"
+   "detail": "Zoox paid driverless rides since Aug 2026; Motional fully driverless on Uber since 2 Dec 2026; Waymo by waitlist; Tesla announced.",
+   "source": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
   },
   {
    "id": "rt-london",
@@ -1637,8 +1661,8 @@
    "place": "Los Angeles, California",
    "country": "USA",
    "status": "driverless-public",
-   "detail": "Waymo open to all since Nov 2024; Zoox and MOIA (ID. Buzz AD with Uber) are testing without public riders.",
-   "source": "https://www.robotaxiatlas.com/cities/"
+   "detail": "Waymo open to all since Nov 2024; Zoox launched in Santa Monica with rides for staff, family and friends only (reported 27 Nov 2026); MOIA (ID. Buzz AD with Uber) is testing without public riders.",
+   "source": "https://futuretransport-news.com/zoox-launches-robotaxi-services-in-los-angeles/"
   },
   {
    "id": "rt-luxembourg",
@@ -1651,8 +1675,8 @@
    "place": "Luxembourg",
    "country": "LUX",
    "status": "announced",
-   "detail": "Twelve-month pilot from June 2026 aiming to be ready for driverless operation by its end; no public riders reported.",
-   "source": "https://golanoo.com/robotaxis-in-europe"
+   "detail": "Bolt began self-driving operations on Pony.ai's system under a national scientific permit effective 1 Nov 2026: five vehicles in Bissen and Niederanven with a safety operator on board; no public riders reported.",
+   "source": "https://www.autonomousvehicleinternational.com/news/robotaxis/level-4-robotaxis-take-to-public-roads-in-luxembourg-through-bolt-partnership.html"
   },
   {
    "id": "rt-madrid",
@@ -1667,6 +1691,20 @@
    "status": "announced",
    "detail": "WeRide holds Spain's first national Level 4 permit (Sep 2026) for 20 supervised test cars; Waymo aims for 2027.",
    "source": "https://www.robotaxiatlas.com/madrid/"
+  },
+  {
+   "id": "rt-malaga",
+   "kind": "robotaxi",
+   "name": "Malaga",
+   "operator": "Pony.ai/Bolt",
+   "lat": 36.7648,
+   "lon": -4.4422,
+   "precision": "town",
+   "place": "Malaga",
+   "country": "ESP",
+   "status": "announced",
+   "detail": "Pony.ai and Bolt announced on 3 Dec 2026 a robotaxi service with the city of Malaga; the first vehicles are expected in the first quarter of 2027, with no date for public rides.",
+   "source": "https://cnevpost.com/2026/12/03/pony-ai-partners-bolt-robotaxis-spain/"
   },
   {
    "id": "rt-manchester",
@@ -1693,8 +1731,8 @@
    "place": "Miami, Florida",
    "country": "USA",
    "status": "driverless-public",
-   "detail": "Waymo open to all since Apr 2026; Tesla Robotaxi since Jul 2026; Zoox rides for staff and friends only.",
-   "source": "https://www.robotaxiatlas.com/cities/"
+   "detail": "Waymo open to all since Apr 2026; Tesla Robotaxi since Jul 2026, with Cybercab rides from 10 Dec 2026; Zoox rides for staff and friends only.",
+   "source": "https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/"
   },
   {
    "id": "rt-minneapolis",
