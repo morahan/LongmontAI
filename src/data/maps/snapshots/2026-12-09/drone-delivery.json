@@ -21,7 +21,7 @@
    "url": "https://corporate.walmart.com/news/2026/11/walmart-expands-drone-delivery-network-with-zipline"
   },
   {
-   "name": "Drone Authority: Part 108 BVLOS rule status (2026-11-07)",
+   "name": "Drone Authority: Part 108 BVLOS rule status (2026-12-09)",
    "url": "https://droneauthority.org/laws/part-108"
   },
   {
@@ -79,6 +79,26 @@
   {
    "name": "DoorDash Australia help centre: Wing ceased service 2026-01-19",
    "url": "https://help.doordash.com/en-au/consumers/article/drone-delivery"
+  },
+  {
+   "name": "Wing: Wing and Walmart launch drone delivery in Tampa (2026-12-09)",
+   "url": "https://wing.com/news/delivering-holiday-magic-to-the-gulf-coast-wing-and-walmart-launch-drone-delivery-in-tampa"
+  },
+  {
+   "name": "Wing: Wing and DoorDash expansion to 10 metros in 2027 (2026-12-07)",
+   "url": "https://wing.com/news/wing-doordash-expand-across-country-2027"
+  },
+  {
+   "name": "Amazon Prime Air: availability by state",
+   "url": "https://www.primeair.amazon/"
+  },
+  {
+   "name": "ENAC Italy: first night medical drone flights in Rome (2026-12-03)",
+   "url": "https://www.enac.gov.it/enac-laam-dalla-sperimentazione-alloperativita-a-roma-il-primo-volo-notturno-con-drone-per-il-trasporto-sanitario/"
+  },
+  {
+   "name": "Unmanned Airspace: Speedbird authorised for urban BVLOS in Portugal (2026-12-04)",
+   "url": "https://www.unmannedairspace.info/uncategorized/speedbird-authorised-for-commercial-bvlos-operations-in-urban-portugal/"
   }
  ],
  "notes": "One marker per metro or hub town per operator, drawn mainly from the DroneXL and Drone Authority trackers and operator pages. Most coordinates are town centres, not launch pads. Services that ended or paused are left off: DroneUp, Wing Australia, Manna Ireland, and four suspended Zipline hubs in Ghana and Nigeria. The FAA had not finalised its Part 108 long-range rule as of this snapshot.",
@@ -280,8 +300,8 @@
   },
   "US-FL": {
    "level": "commercial",
-   "summary": "Wing flies Walmart orders in Greater Orlando and Amazon Prime Air flies from Ruskin near Tampa.",
-   "source": "https://droneauthority.org/guides/drone-delivery-availability"
+   "summary": "Wing flies Walmart orders in Orlando and, since 9 December 2026, in Tampa Bay; Amazon Prime Air flies from Ruskin in the Tampa area.",
+   "source": "https://dronexl.co/2026/12/10/wing-walmart-tampa-bay-drone-delivery-pinellas-seminole/"
   },
   "US-GA": {
    "level": "commercial",
@@ -335,8 +355,8 @@
   },
   "US-TN": {
    "level": "commercial",
-   "summary": "Wing began Walmart drone delivery in the Memphis area on 10 November 2026.",
-   "source": "https://actionnews5.com/2026/11/10/pretty-cool-walmart-launches-drone-grocery-delivery-bartlett-cordova-west-memphis"
+   "summary": "Wing began Walmart drone delivery in Memphis on 10 November 2026, and Amazon Prime Air began flying from Mt. Juliet near Nashville on 22 November 2026.",
+   "source": "https://dronexl.co/2026/11/25/amazon-prime-air-mt-juliet-nashville-drone-delivery-launch/"
   },
   "US-TX": {
    "level": "commercial",
@@ -357,6 +377,11 @@
    "level": "restricted",
    "summary": "Routine BVLOS flight is not generally permitted yet; the SACAA is still working on a framework.",
    "source": "https://dronexl.co/2026/06/09/amazon-south-africa-prime-air/"
+  },
+  "PRT": {
+   "level": "permitted",
+   "summary": "EU drone rules apply; ANAC gave Speedbird a SAIL III authorisation for BVLOS hospital logistics flights in urban environments, reported in December 2026.",
+   "source": "https://www.unmannedairspace.info/uncategorized/speedbird-authorised-for-commercial-bvlos-operations-in-urban-portugal/"
   }
  },
  "points": [
@@ -459,6 +484,20 @@
    "source": "https://www.wbez.org/business/2026/11/10/amazon-drone-delivery-center-in-markham-set-for-takeoff"
   },
   {
+   "id": "drone-amazon-memphis",
+   "kind": "drone-hub",
+   "name": "Amazon Prime Air Memphis",
+   "operator": "Amazon Prime Air",
+   "lat": 35.146,
+   "lon": -90.0518,
+   "precision": "town",
+   "place": "Memphis, Tennessee",
+   "country": "USA",
+   "status": "commercial",
+   "detail": "Amazon's Prime Air site lists Memphis as available now, without naming a site or a start date.",
+   "source": "https://www.primeair.amazon/tennessee"
+  },
+  {
    "id": "drone-amazon-mt-juliet",
    "kind": "drone-hub",
    "name": "Amazon Prime Air Mt. Juliet",
@@ -468,9 +507,9 @@
    "precision": "town",
    "place": "Mt. Juliet, Tennessee",
    "country": "USA",
-   "status": "announced",
-   "detail": "Drones seen over Mt. Juliet in November 2026; Amazon's Prime Air site lists Nashville as coming soon.",
-   "source": "https://dronexl.co/2026/11/23/amazon-prime-air-drones-mt-juliet-tennessee-nashville-coming-soon"
+   "status": "commercial",
+   "detail": "Prime Air deliveries began on 22 November 2026 from Amazon's Mt. Juliet fulfillment center to homes within 7.5 miles.",
+   "source": "https://dronexl.co/2026/11/25/amazon-prime-air-mt-juliet-nashville-drone-delivery-launch/"
   },
   {
    "id": "drone-amazon-nampa",
@@ -1327,6 +1366,20 @@
    "source": "https://www.arabnews.pk/node/2644896"
   },
   {
+   "id": "drone-urbanv-rome",
+   "kind": "drone-hub",
+   "name": "UrbanV Rome",
+   "operator": "UrbanV",
+   "lat": 41.8933,
+   "lon": 12.4829,
+   "precision": "town",
+   "place": "Rome, Italy",
+   "country": "ITA",
+   "status": "pilot",
+   "detail": "Three night missions on 2-3 December 2026 carried medical material between the San Camillo-Forlanini and San Giovanni Addolorata hospitals with ENAC authorisation.",
+   "source": "https://www.enac.gov.it/enac-laam-dalla-sperimentazione-alloperativita-a-roma-il-primo-volo-notturno-con-drone-per-il-trasporto-sanitario/"
+  },
+  {
    "id": "drone-volatus-halton",
    "kind": "drone-hub",
    "name": "Volatus Halton Healthcare",
@@ -1439,6 +1492,20 @@
    "source": "https://dronexl.co/2026/10/05/wing-walmart-denver-seattle-drone-delivery-2027/"
   },
   {
+   "id": "drone-wing-detroit",
+   "kind": "drone-hub",
+   "name": "Wing Detroit",
+   "operator": "Wing",
+   "lat": 42.3316,
+   "lon": -83.0466,
+   "precision": "town",
+   "place": "Detroit, Michigan",
+   "country": "USA",
+   "status": "announced",
+   "detail": "Named on 7 December 2026 as a new metro where Wing and DoorDash plan drone delivery in 2027; no store or date given.",
+   "source": "https://wing.com/news/wing-doordash-expand-across-country-2027"
+  },
+  {
    "id": "drone-wing-houston",
    "kind": "drone-hub",
    "name": "Wing Greater Houston",
@@ -1451,6 +1518,20 @@
    "status": "commercial",
    "detail": "Walmart delivery buildout began January 2026; the FAA authorised up to 75 nests in August 2026.",
    "source": "https://dronexl.co/tracker/drone-delivery/"
+  },
+  {
+   "id": "drone-wing-kansas-city",
+   "kind": "drone-hub",
+   "name": "Wing Kansas City",
+   "operator": "Wing",
+   "lat": 39.1001,
+   "lon": -94.5781,
+   "precision": "town",
+   "place": "Kansas City, Missouri",
+   "country": "USA",
+   "status": "announced",
+   "detail": "Named on 7 December 2026 as a new metro where Wing and DoorDash plan drone delivery in 2027; no store or date given.",
+   "source": "https://wing.com/news/wing-doordash-expand-across-country-2027"
   },
   {
    "id": "drone-wing-los-angeles",
@@ -1630,9 +1711,9 @@
    "precision": "town",
    "place": "Tampa, Florida",
    "country": "USA",
-   "status": "announced",
-   "detail": "Named with Walmart in June 2025; inside Wing's 150-nest Central Florida FAA authorisation, not yet flying.",
-   "source": "https://dronexl.co/tracker/drone-delivery/"
+   "status": "commercial",
+   "detail": "Wing announced on 9 December 2026 that Walmart drone delivery had started from two Tampa stores and one in Palm Harbor.",
+   "source": "https://wing.com/news/delivering-holiday-magic-to-the-gulf-coast-wing-and-walmart-launch-drone-delivery-in-tampa"
   },
   {
    "id": "drone-wingcopter-kasungu",
