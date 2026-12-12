@@ -99,8 +99,8 @@ test('real Model Watch lists Astra as an earlier release after its window and pr
   assert.ok(!latestBriefingModelIds.includes('gpt-6-astra'));
   const archive = html.match(/<section[^>]*aria-labelledby="models-heading"[\s\S]*?<\/section>/);
   assert.ok(archive);
-  assert.match(archive[0], /GPT-6 Astra/);
-  assert.match(archive[0], /dateTime="2026-09-03"/);
+  assert.match(archive[0], /GPT-6\.2 Astra/);
+  assert.match(archive[0], /dateTime="2026-11-17"/);
   const briefing = html.match(/<section[^>]*aria-labelledby="briefing-models-heading"[\s\S]*?<\/section>/);
   assert.ok(briefing);
   assert.doesNotMatch(briefing[0], /GPT-6 Astra/);

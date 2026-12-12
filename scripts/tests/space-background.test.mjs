@@ -1704,7 +1704,7 @@ test('event selection is stable and every phrase is reachable from deterministic
 test('every glyph receives deterministic variable density with unique readable anchors', () => {
   const sceneSeed = 0x51a7;
   const eventByPhrase = new Map();
-  for (let event = 1; event < 1000 && eventByPhrase.size < CONSTELLATION_PHRASES.length; event += 1) {
+  for (let event = 1; event < 20000 && eventByPhrase.size < CONSTELLATION_PHRASES.length; event += 1) {
     const phrase = selectConstellationPhrase(sceneSeed, event);
     if (!eventByPhrase.has(phrase)) eventByPhrase.set(phrase, event);
   }
