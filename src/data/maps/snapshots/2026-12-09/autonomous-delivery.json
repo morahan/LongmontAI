@@ -63,9 +63,33 @@
   {
    "name": "State statutes and legislature documents (see per-region source)",
    "url": "https://azleg.gov/ars/28/01222.htm"
+  },
+  {
+   "name": "City of Brussels: AutoLog autonomous delivery van pilot (Nov 2026)",
+   "url": "https://www.brussels.be/autonomous-delivery-vans-urban-logistics"
+  },
+  {
+   "name": "Amazon: delivery robot field test in Austin (Dec 2026)",
+   "url": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation"
+  },
+  {
+   "name": "Yahoo News UK: Deliveroo and Coco robots live in Nottingham (Dec 2026)",
+   "url": "https://uk.news.yahoo.com/ai-powered-food-delivery-robots-105024044.html"
+  },
+  {
+   "name": "Singapore Prime Minister's Office: opening of Punggol Digital District (Dec 2026)",
+   "url": "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-the-official-opening-of-the-punggol-digital-district-dec-2026/"
+  },
+  {
+   "name": "Serve Robotics release: Chicago South Side expansion (Dec 2026)",
+   "url": "https://finviz.com/news/428872/serve-robotics-expands-operations-to-chicagos-south-side"
+  },
+  {
+   "name": "Retail Gazette: Starship robots pulled from Sheffield (Aug 2026)",
+   "url": "https://www.retailgazette.co.uk/blog/2026/08/starship-technologies-delivery-robots-pulled-from-sheffield-after-five-month-trial/"
   }
  ],
- "notes": "Ground delivery robots and driverless delivery vehicles as of 25 Nov 2026, one marker per city per operator. Starship ended US campus service in mid-2026 so those sites are omitted; China, Finland and campus fleets are far larger than the markers shown, and about 20 US states with no located statute are left as no data.",
+ "notes": "Ground delivery robots and driverless delivery vehicles as of 12 Dec 2026, one marker per city per operator. Starship ended US campus service in mid-2026 so those sites are omitted; China, Finland and campus fleets are far larger than the markers shown, and about 20 US states with no located statute are left as no data.",
  "regions": {
   "ARE": {
    "level": "commercial",
@@ -84,8 +108,8 @@
   },
   "BEL": {
    "level": "pilot",
-   "summary": "Trials only: Collect&Go tested a remotely supervised Clevon vehicle in Leuven in 2026; full autonomy is not yet permitted.",
-   "source": "https://www.electrive.com/2026/04/08/online-supermarket-tests-autonomous-delivery-vehicles-in-belgium/"
+   "summary": "Trials only: since 30 November 2026 Brussels has been testing two remotely monitored Neolix delivery vans in the city centre over a 12-month period.",
+   "source": "https://www.brussels.be/autonomous-delivery-vans-urban-logistics"
   },
   "CAN": {
    "level": "pilot",
@@ -169,8 +193,8 @@
   },
   "US-CA": {
    "level": "commercial",
-   "summary": "No statewide sidewalk-robot statute: cities permit or pause robots (Glendale moratorium, 2026); services run in LA and San Jose.",
-   "source": "https://www.restaurantbusinessonline.com/technology/california-city-presses-pause-food-delivery-robots"
+   "summary": "No statewide sidewalk-robot statute: cities set their own rules, and Glendale voted 3-2 in July 2026 for a citywide pilot instead of an immediate moratorium.",
+   "source": "https://www.crescentavalleyweekly.com/news/07/16/2026/council-votes-to-implement-pdd-pilot-program/"
   },
   "US-CO": {
    "level": "permitted",
@@ -219,8 +243,8 @@
   },
   "US-LA": {
    "level": "permitted",
-   "summary": "A 2021 law allows delivery devices at 12 mph in pedestrian areas and 20 mph elsewhere; parishes and cities may ban them.",
-   "source": "https://www.insurancejournal.com/news/southcentral/2021/06/18/619046.htm"
+   "summary": "State law regulates personal delivery devices; Act 437 of the 2026 Regular Session modified those regulations with effect from 29 May 2026.",
+   "source": "https://legis.la.gov/Legis/BillInfo.aspx?i=250468"
   },
   "US-MA": {
    "level": "restricted",
@@ -319,6 +343,20 @@
   }
  },
  "points": [
+  {
+   "id": "del-amazon-austin",
+   "kind": "sidewalk-robot",
+   "name": "Amazon delivery robot field test, Austin",
+   "operator": "Amazon",
+   "lat": 30.265,
+   "lon": -97.747,
+   "precision": "town",
+   "place": "Austin, Texas",
+   "country": "USA",
+   "status": "announced",
+   "detail": "Amazon said on 7 December 2026 that a small-scale field test will run in Austin: robots carry packages from delivery vehicles to doorsteps alongside Delivery Associates, supervised by Amazon Safety Ambassadors.",
+   "source": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation"
+  },
   {
    "id": "del-autogo-masdar-city",
    "kind": "road-robot",
@@ -556,6 +594,20 @@
    "status": "commercial",
    "detail": "Part of Coco's US delivery network.",
    "source": "https://www.streetinsider.com/PRNewswire/Coco+Robotics+Brings+Autonomous+Delivery+to+Washington%2C+D.C./26772312.html"
+  },
+  {
+   "id": "del-coco-nottingham",
+   "kind": "sidewalk-robot",
+   "name": "Coco and Deliveroo Nottingham",
+   "operator": "Coco Robotics, Deliveroo",
+   "lat": 52.953,
+   "lon": -1.15,
+   "precision": "town",
+   "place": "Nottingham",
+   "country": "GBR",
+   "status": "pilot",
+   "detail": "Deliveroo orders delivered by Coco robots in parts of the city, reported live on 11 December 2026.",
+   "source": "https://uk.news.yahoo.com/ai-powered-food-delivery-robots-105024044.html"
   },
   {
    "id": "del-coco-san-jose",
@@ -796,6 +848,20 @@
    "source": "https://www.businesskorea.co.kr/news/articleView.html?idxno=281137"
   },
   {
+   "id": "del-neolix-brussels",
+   "kind": "road-robot",
+   "name": "Neolix AutoLog pilot, Brussels",
+   "operator": "Neolix, STALEM, Espaces-Mobilités",
+   "lat": 50.839,
+   "lon": 4.375,
+   "precision": "town",
+   "place": "Brussels",
+   "country": "BEL",
+   "status": "pilot",
+   "detail": "Two Neolix robovans on a 12-month test in the city centre since 30 November 2026, running from the STALEM depot near the Midi Station under remote monitoring.",
+   "source": "https://www.brussels.be/autonomous-delivery-vans-urban-logistics"
+  },
+  {
    "id": "del-neolix-changsha",
    "kind": "road-robot",
    "name": "Neolix Changsha",
@@ -946,8 +1012,8 @@
    "place": "Singapore",
    "country": "SGP",
    "status": "announced",
-   "detail": "Eight firms including Grab to trial delivery, cleaning and patrol robots on public paths by end-2026.",
-   "source": "https://www.malaymail.com/news/singapore/2026/05/20/robots-to-clean-patrol-and-deliver-food-in-singapores-punggol-under-expanded-ai-trials/220639"
+   "detail": "Named Singapore's first Robot Precinct at its Dec 2026 opening; more than 30 companies are to begin deploying about 50 robots the following year for tasks including delivery.",
+   "source": "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-the-official-opening-of-the-punggol-digital-district-dec-2026/"
   },
   {
    "id": "del-rakuten-tokyo-harumi",
@@ -1002,8 +1068,8 @@
    "place": "Chicago, Illinois",
    "country": "USA",
    "status": "commercial",
-   "detail": "Launched September 2025 in 14 neighbourhoods; licensed for up to 60 robots under the city pilot.",
-   "source": "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-expands-chicago-bringing-autonomous-deliveries"
+   "detail": "Launched September 2025 and has served 15 wards; expanded to the South Side's 6th Ward on 1 December 2026, with approvals for six more South and West Side wards.",
+   "source": "https://finviz.com/news/428872/serve-robotics-expands-operations-to-chicagos-south-side"
   },
   {
    "id": "del-serve-dallas",
@@ -1382,20 +1448,6 @@
    "status": "commercial",
    "detail": "Grocery robot delivery from Alepa, Sale and S-market stores.",
    "source": "https://retailtechinnovationhub.com/home/2024/5/1/s-group-expands-its-eco-friendly-robot-delivery-offering-in-finland-via-starship-technologies-partnership"
-  },
-  {
-   "id": "del-starship-sheffield",
-   "kind": "sidewalk-robot",
-   "name": "Starship and Uber Eats Sheffield",
-   "operator": "Starship Technologies, Uber Eats",
-   "lat": 53.381,
-   "lon": -1.47,
-   "precision": "town",
-   "place": "Sheffield",
-   "country": "GBR",
-   "status": "commercial",
-   "detail": "Uber Eats robot delivery added in March 2026.",
-   "source": "https://www.uktech.news/foodtech/uber-and-starship-expand-robotic-deliveries-to-new-uk-city-20260325"
   },
   {
    "id": "del-starship-somero",
