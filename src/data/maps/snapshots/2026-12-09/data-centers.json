@@ -511,17 +511,17 @@
    "id": "dc-am-applied-digital-project-dorothy-2-and-3-silverton-silverton",
    "kind": "data-center",
    "name": "Applied Digital Project Dorothy 2 and 3 (Silverton)",
-   "operator": "Applied Digital",
+   "operator": "Applied Digital / Soluna",
    "lat": 34.3917,
    "lon": -101.315,
    "precision": "site",
    "place": "Silverton, Texas",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 300,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 300 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Soluna and Applied Digital closed their Dorothy 3 joint venture on 11 December 2026; crews broke ground in October on a first building leased to ChronoScale for 52.8 MW of critical IT, on a campus planned for up to 300 MW.",
+   "source": "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/"
   },
   {
    "id": "dc-am-arep-powerhouse-grand-prairie-midlothian-midlothian",
@@ -1452,6 +1452,22 @@
    "source": "https://epoch.ai/data/data-centers"
   },
   {
+   "id": "dc-am-coreweave-indiantown",
+   "kind": "data-center",
+   "name": "CoreWeave Indiantown campus (Project Growler)",
+   "operator": "CoreWeave",
+   "lat": 27.0439,
+   "lon": -80.4705,
+   "precision": "town",
+   "place": "Indiantown, Florida",
+   "country": "USA",
+   "status": "proposed",
+   "mw": 192.5,
+   "mwBasis": "planned",
+   "detail": "Announced 10 December 2026 for the 146-acre former Florida Steel mill property, designed to deliver 192.5 MW of compute capacity; still subject to approvals and utility reviews.",
+   "source": "https://coreweave.com/news/coreweave-joins-fontainebleau-digital-and-warfield-18-on-planned-development-in-indiantown-florida"
+  },
+  {
    "id": "dc-am-coreweave-lancaster",
    "kind": "data-center",
    "name": "CoreWeave Lancaster",
@@ -1948,6 +1964,22 @@
    "source": "https://cleanview.co/data-centers/illinois"
   },
   {
+   "id": "dc-am-digital-realty-rolling-meadows",
+   "kind": "data-center",
+   "name": "Digital Realty Rolling Meadows campus",
+   "operator": "Digital Realty",
+   "lat": 42.0842,
+   "lon": -88.0131,
+   "precision": "town",
+   "place": "Rolling Meadows, Illinois",
+   "country": "USA",
+   "status": "proposed",
+   "mw": 156,
+   "mwBasis": "planned",
+   "detail": "Two two-story buildings designed for about 156 MW, replacing a vacant 39.9-acre office campus; the council backed a tax incentive, subdivision and substation permit on 24 November, with final design and building permits still to come.",
+   "source": "https://baxtel.com/news/rolling-meadows-approves-digital-realty-s-156mw-data-center-campus"
+  },
+  {
    "id": "dc-am-digital-realty-silicon-valley-sc1",
    "kind": "data-center",
    "name": "Digital Realty Silicon Valley SC1",
@@ -2165,11 +2197,11 @@
    "precision": "site",
    "place": "Aurora, Illinois",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 72,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 72 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "72 MW building leased to CoreWeave, already topped out; utility delays have pushed all phases to ready for service in the second quarter of 2028.",
+   "source": "https://baxtel.com/news/edged-compute-notes-downgraded-as-comed-delay-pushes-chicago-site-to-2028"
   },
   {
    "id": "dc-am-edged-data-center-council-bluffs-council-bluffs",
@@ -2396,6 +2428,38 @@
    "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
   },
   {
+   "id": "dc-am-fluidstack-cameron-county",
+   "kind": "data-center",
+   "name": "Fluidstack Cameron County campus",
+   "operator": "Fluidstack",
+   "lat": 26.2354,
+   "lon": -97.5819,
+   "precision": "town",
+   "place": "Rio Hondo, Texas",
+   "country": "USA",
+   "status": "construction",
+   "mw": 1500,
+   "mwBasis": "planned",
+   "detail": "Site work started in September 2026 on 1,100 acres near Rio Hondo, and Fluidstack has filed for two data center buildings of 490,000 square feet each; the first phase is planned to support up to 1.5 GW.",
+   "source": "https://baxtel.com/news/fluidstack-files-two-1-8b-data-center-buildings-in-cameron-county-texas"
+  },
+  {
+   "id": "dc-am-fluidstack-northampton",
+   "kind": "data-center",
+   "name": "Fluidstack Lehigh Valley (Northampton)",
+   "operator": "Fluidstack",
+   "lat": 40.7017,
+   "lon": -75.4801,
+   "precision": "site",
+   "place": "Northampton, Pennsylvania",
+   "country": "USA",
+   "status": "proposed",
+   "mw": 300,
+   "mwBasis": "planned",
+   "detail": "Fluidstack bought a one-million-square-foot Prologis warehouse at 2500 Liberty Drive to convert into a data center; plans call for up to 300 MW.",
+   "source": "https://baxtel.com/news/prologis-sells-1m-sq-ft-lehigh-valley-warehouse-to-fluidstack-for-162-9m"
+  },
+  {
    "id": "dc-am-former-remington-gun-factory-data-center-ilion-ilion",
    "kind": "data-center",
    "name": "Former Remington Gun Factory Data Center (Ilion)",
@@ -2614,9 +2678,9 @@
    "place": "Cedar Rapids, Iowa",
    "country": "USA",
    "status": "construction",
-   "mw": 314,
+   "mw": 698,
    "mwBasis": "planned",
-   "detail": "Under construction; Epoch AI tracks a planned 314 MW of facility power.",
+   "detail": "Under construction; Epoch AI tracks a planned 698 MW of facility power.",
    "source": "https://epoch.ai/data/data-centers"
   },
   {
@@ -2709,10 +2773,10 @@
    "precision": "site",
    "place": "Fort Wayne, Indiana",
    "country": "USA",
-   "status": "construction",
-   "mw": 1035,
-   "mwBasis": "planned",
-   "detail": "Under construction; Epoch AI tracks a planned 1035 MW of facility power.",
+   "status": "operational",
+   "mw": 207,
+   "mwBasis": "live",
+   "detail": "Epoch AI estimates about 207 MW of facility power live, rising to 1035 MW at tracked build-out.",
    "source": "https://epoch.ai/data/data-centers"
   },
   {
@@ -2966,9 +3030,9 @@
    "place": "Red Oak, Texas",
    "country": "USA",
    "status": "operational",
-   "mw": 93,
+   "mw": 185,
    "mwBasis": "live",
-   "detail": "Epoch AI estimates about 93 MW of facility power live, rising to 185 MW at tracked build-out.",
+   "detail": "Epoch AI estimates about 185 MW of facility power live.",
    "source": "https://epoch.ai/data/data-centers"
   },
   {
@@ -3750,9 +3814,9 @@
    "place": "Rayville, Louisiana",
    "country": "USA",
    "status": "construction",
-   "mw": 2203,
+   "mw": 2786,
    "mwBasis": "planned",
-   "detail": "Under construction; Epoch AI tracks a planned 2203 MW of facility power.",
+   "detail": "Under construction; Epoch AI tracks a planned 2786 MW of facility power.",
    "source": "https://epoch.ai/data/data-centers"
   },
   {
@@ -3878,9 +3942,9 @@
    "place": "New Albany, Ohio",
    "country": "USA",
    "status": "operational",
-   "mw": 612,
+   "mw": 878,
    "mwBasis": "live",
-   "detail": "Epoch AI estimates about 612 MW of facility power live, rising to 1328 MW at tracked build-out.",
+   "detail": "Epoch AI estimates about 878 MW of facility power live, rising to 1328 MW at tracked build-out.",
    "source": "https://epoch.ai/data/data-centers"
   },
   {
@@ -6694,9 +6758,9 @@
    "place": "Memphis, Tennessee",
    "country": "USA",
    "status": "operational",
-   "mw": 1276,
+   "mw": 1680,
    "mwBasis": "live",
-   "detail": "Epoch AI estimates about 1276 MW of facility power live, rising to 2065 MW at tracked build-out.",
+   "detail": "Epoch AI estimates about 1680 MW of facility power live, rising to 2395 MW at tracked build-out.",
    "source": "https://epoch.ai/data/data-centers"
   },
   {
@@ -7292,6 +7356,22 @@
    "source": "https://baxtel.com/news/capitaland-to-launch-53mw-data-center-in-chennai-india-by-year-end"
   },
   {
+   "id": "dc-apac-capitaland-osaka-01",
+   "kind": "data-center",
+   "name": "CapitaLand Data Centre Osaka 01",
+   "operator": "CapitaLand Investment",
+   "lat": 34.6199,
+   "lon": 135.4904,
+   "precision": "town",
+   "place": "Osaka",
+   "country": "JPN",
+   "status": "construction",
+   "mw": 50,
+   "mwBasis": "planned",
+   "detail": "CapitaLand Investment said on 9 December 2026 that it has commenced development of the facility, which has secured 50 MW of power in a data centre cluster in northern Osaka; completion is expected in 2H 2029.",
+   "source": "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/december/cli_commences_development_of_dc_osaka.html"
+  },
+  {
    "id": "dc-apac-cdc-beard",
    "kind": "data-center",
    "name": "CDC Beard campus",
@@ -7402,6 +7482,22 @@
    "mwBasis": "planned",
    "detail": "A$15bn four-building campus at 216 Ashfords Road, Gregadoo; scoping report lodged in 2026.",
    "source": "https://w.media/cdc-plans-aud-15bn-1-4gw-data-centre-campus-near-wagga-wagga/"
+  },
+  {
+   "id": "dc-apac-china-telecom-hong-kong",
+   "kind": "data-center",
+   "name": "China Telecom Hong Kong AI Data Center",
+   "operator": "China Telecom",
+   "lat": 22.2818,
+   "lon": 114.1583,
+   "precision": "town",
+   "place": "Hong Kong",
+   "country": "HKG",
+   "status": "operational",
+   "mw": 100,
+   "mwBasis": "planned",
+   "detail": "Opened on 7 December 2026 as China Telecom's first large self-built AI data center outside mainland China, with a planned capacity of more than 100 MW; the live capacity is not stated.",
+   "source": "https://w.media/china-telecom-launches-hong-kong-ai-data-center/"
   },
   {
    "id": "dc-apac-china-telecom-lingang",
@@ -8021,11 +8117,11 @@
    "precision": "town",
    "place": "Donghae, Gangwon",
    "country": "KOR",
-   "status": "proposed",
+   "status": "construction",
    "mw": 2400,
    "mwBasis": "planned",
-   "detail": "Agreement signed July 2026 for 1.2 GW initially and 2.4 GW in total at Bukpyeong 2 complex.",
-   "source": "https://w.media/gangwon-and-gs-sign-agreement-for-2-4-gw-ai-data-center-campus-in-donghae/"
+   "detail": "GS Group has commenced construction of the 2.4 GW Donghae campus, to be built in two phases of 1.2 GW each; the first 100 MW facility is scheduled for completion in the second quarter of 2028.",
+   "source": "https://w.media/gs-group-begins-construction-of-an-ai-data-center-complex-in-donghae-south-korea/"
   },
   {
    "id": "dc-apac-huawei-horinger",
@@ -8060,20 +8156,36 @@
    "source": "https://epoch.ai/data/ai-data-centers/directory/huawei-wuhu"
   },
   {
+   "id": "dc-apac-hunter-horizon-park",
+   "kind": "data-center",
+   "name": "Hunter Horizon Park",
+   "operator": "CABP High Tech Park",
+   "lat": -32.7817,
+   "lon": 151.7344,
+   "precision": "town",
+   "place": "Heatherbrae, New South Wales",
+   "country": "AUS",
+   "status": "proposed",
+   "mw": 300,
+   "mwBasis": "planned",
+   "detail": "Proposal under the New South Wales State Significant Development pathway for a campus rated at up to 300 MW of IT load on about 230 hectares, with a 100 MW solar farm and battery storage; an environmental impact statement is in preparation.",
+   "source": "https://baxtel.com/news/cabp-proposes-300mw-hunter-horizon-park-data-center-with-solar-and-battery"
+  },
+  {
    "id": "dc-apac-hyperdc-moorabool",
    "kind": "data-center",
-   "name": "HyperDC MBL1",
-   "operator": "HyperDC",
+   "name": "CDC Moorabool campus (ex-HyperDC MBL1)",
+   "operator": "CDC Data Centres",
    "lat": -38.0348,
    "lon": 144.291,
    "precision": "site",
    "place": "Moorabool, Victoria",
    "country": "AUS",
    "status": "proposed",
-   "mw": 400,
+   "mw": 480,
    "mwBasis": "planned",
-   "detail": "Planning permit filed September 2026 for 400 MW of IT capacity at 715 Ballan Road, Moorabool.",
-   "source": "https://baxtel.com/news/hyperdc-files-plans-for-400mw-data-center-campus-west-of-melbourne"
+   "detail": "CDC Data Centres is taking over HyperDC's proposal for two single-storey buildings with a proposed IT capacity of 480 MW on a 39.8-hectare site; the September 2026 planning application has no decision yet.",
+   "source": "https://w.media/cdc-moves-to-take-over-hyperdcs-480mw-moorabool-data-centre-proposal/"
   },
   {
    "id": "dc-apac-hypervault-hyderabad",
@@ -8182,10 +8294,10 @@
    "place": "North Ryde, New South Wales",
    "country": "AUS",
    "status": "proposed",
-   "mw": 170,
+   "mw": 120,
    "mwBasis": "planned",
-   "detail": "Six-storey 170 MW data centre proposed at 6-8 Julius Avenue; application filed February 2025.",
-   "source": "https://w.media/ispt-applies-to-build-170mw-six-storey-data-center-at-julius-avenue-north-ryde-sydney/"
+   "detail": "Approved by the NSW Independent Planning Commission at a maximum power consumption of 120 MW, cut from 169 MW during assessment; construction is anticipated to take up to 30 months.",
+   "source": "https://w.media/nsw-approves-au1-27bn-120mw-julius-avenue-data-centre/"
   },
   {
    "id": "dc-apac-jeonnam-3gw",
@@ -8245,11 +8357,11 @@
    "precision": "town",
    "place": "Ansan, Gyeonggi",
    "country": "KOR",
-   "status": "proposed",
+   "status": "construction",
    "mw": 60,
    "mwBasis": "planned",
-   "detail": "60 MW greenfield facility with permits and power approvals in place; operational by 2030.",
-   "source": "https://baxtel.com/news/keppel-plans-60mw-data-center-in-seoul-as-it-expands-into-south-korea"
+   "detail": "60 MW facility leased in full to kt cloud; Keppel reports the commencement of construction, with the facility scheduled to become operational by 2030.",
+   "source": "https://w.media/keppel-ltd-secures-kt-cloud-as-a-tenant-for-a-planned-60-mw-south-korea-data-center/"
   },
   {
    "id": "dc-apac-keppel-morwell",
@@ -8652,6 +8764,22 @@
    "source": "https://w.media/nfd-korea-plans-300-mw-ai-dc-campus-in-south-korea/"
   },
   {
+   "id": "dc-apac-nodelis-knic-long-thanh",
+   "kind": "data-center",
+   "name": "Nodelis KNIC Nam Long Thanh AI data center",
+   "operator": "Nodelis Global Data Centers (Reech Corporations Group), KN Industrial City",
+   "lat": 10.7613,
+   "lon": 107.0206,
+   "precision": "town",
+   "place": "Long Thanh, Dong Nai",
+   "country": "VNM",
+   "status": "proposed",
+   "mw": 260,
+   "mwBasis": "planned",
+   "detail": "Heads of Terms signed for a 260 MW AI data center at KNIC Nam Long Thanh Industrial City; a framework agreement, with no construction start announced.",
+   "source": "https://w.media/reech-corporations-group-signs-heads-of-terms-for-us-2-8-billion-260-mw-ai-data-center-in-vietnam/"
+  },
+  {
    "id": "dc-apac-ntt-bgrimm-amata",
    "kind": "data-center",
    "name": "NTT / B.Grimm Amata City campus",
@@ -8949,11 +9077,11 @@
    "precision": "site",
    "place": "Ho Chi Minh City",
    "country": "VNM",
-   "status": "proposed",
+   "status": "construction",
    "mw": 90,
    "mwBasis": "planned",
-   "detail": "90 MW AI-ready data center in the Saigon Hi-Tech Park; investment approval received March 2026.",
-   "source": "https://w.media/sembcorp-gets-approval-for-90mw-ai-data-center-in-ho-chi-minh-city/"
+   "detail": "StarMason has broken ground on its campus in Saigon Hi-Tech Park, with an initial 60 MW of IT load; the first phase is targeted to go online in the first half of 2029.",
+   "source": "https://w.media/starmason-breaks-ground-on-hyperscale-data-center-campus-in-ho-chi-minh-city/"
   },
   {
    "id": "dc-apac-sgc-gunsan",
@@ -10060,6 +10188,38 @@
    "source": "https://blackridgeresearch.com/blog/top-upcoming-data-center-projects-finland"
   },
   {
+   "id": "dc-emea-dayone-pego",
+   "kind": "data-center",
+   "name": "DayOne Pego campus",
+   "operator": "DayOne",
+   "lat": 39.4626,
+   "lon": -8.1494,
+   "precision": "town",
+   "place": "Pego, Abrantes",
+   "country": "PRT",
+   "status": "proposed",
+   "mw": 440,
+   "mwBasis": "planned",
+   "detail": "Agreement with the Municipality of Abrantes for a three-phase campus offering up to 440 MW of IT capacity on 82 hectares at Pego; construction is expected to begin in 2027.",
+   "source": "https://w.media/dayone-enters-portugal-with-us-5-42-billion-pego-data-center-campus/"
+  },
+  {
+   "id": "dc-emea-digital-realty-neuss",
+   "kind": "data-center",
+   "name": "Digital Realty Neuss campus",
+   "operator": "Digital Realty",
+   "lat": 51.1982,
+   "lon": 6.6916,
+   "precision": "town",
+   "place": "Neuss",
+   "country": "DEU",
+   "status": "proposed",
+   "mw": 264,
+   "mwBasis": "planned",
+   "detail": "Agreement to buy a 65 acre site from Speira for three buildings with up to 264 MW; construction of the first phase is expected to begin in early 2029, with initial capacity in 2031.",
+   "source": "https://w.media/digital-realty-plans-264-mw-data-center-campus-in-neuss-germany/"
+  },
+  {
    "id": "dc-emea-digital-realty-vienna",
    "kind": "data-center",
    "name": "Digital Realty Vienna",
@@ -11160,8 +11320,8 @@
    "status": "construction",
    "mw": 1000,
    "mwBasis": "planned",
-   "detail": "1 GW Stargate cluster inside the planned 5 GW UAE-US AI Campus; first 200 MW due around end of 2026.",
-   "source": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-uae"
+   "detail": "1 GW Stargate cluster inside the planned 5 GW UAE-US AI Campus; Khazna says construction is complete on the two buildings delivering the first 200 MW, which are now entering commissioning.",
+   "source": "https://www.thenationalnews.com/future/technology/2026/12/08/uaeus-ai-campus-completes-two-buildings-for-first-200-megawatts/"
   },
   {
    "id": "dc-emea-start-campus-sines",
