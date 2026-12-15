@@ -1823,6 +1823,15 @@
       "coverage": "Undated regex sightings, not verified release events.",
       "records": [
         {
+          "id": "01608de3e23a883eb412d0ba48923e0ae9418aa8301d6e04b182c64334579305",
+          "sourceId": "hugging-face",
+          "category": "model",
+          "kind": "undated-detection",
+          "name": "Qwen-32",
+          "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=100",
+          "publishedAt": null
+        },
+        {
           "id": "3c04a2d2a98dc873b8eee2c5ac7deca8b9ffd99449f86d9f08348c031a7369bd",
           "sourceId": "hugging-face",
           "category": "model",
@@ -2445,6 +2454,15 @@
           "publishedAt": "2026-09-19T03:10:40.000Z"
         },
         {
+          "id": "cb1887b3a39aff9fd6229faa98a705cba4b336967fc1cc2f9104a0e379011dbe",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.347",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+          "publishedAt": "2026-12-14T19:55:28.000Z"
+        },
+        {
           "id": "ce4356aea0e4602433e082b34146bee69dfe313c1054b4fadd39bd51d64bba44",
           "sourceId": "anthropic-claude-code",
           "category": "tool",
@@ -2607,6 +2625,7 @@
       "observation": "detected",
       "evidenceIds": [
         "0009060005a3644be851511e8fca2e7c240686ee01ec3b39139235c9be58ac93",
+        "01608de3e23a883eb412d0ba48923e0ae9418aa8301d6e04b182c64334579305",
         "02126db8058969f4a9f2dd81a8387d9d5a315c3b70e58c7cbf64cf36bd4b20f3",
         "038ab2efa65b11100b891e04b3abaceeb25debc13c41449743ffc9439ecf8c7b",
         "03ac302afbf40beb452e299d8b0ee2e5dea8bad97aaf83271c79a153022232f1",
@@ -2806,6 +2825,7 @@
       "observation": "detected",
       "evidenceIds": [
         "0009060005a3644be851511e8fca2e7c240686ee01ec3b39139235c9be58ac93",
+        "01608de3e23a883eb412d0ba48923e0ae9418aa8301d6e04b182c64334579305",
         "02126db8058969f4a9f2dd81a8387d9d5a315c3b70e58c7cbf64cf36bd4b20f3",
         "038ab2efa65b11100b891e04b3abaceeb25debc13c41449743ffc9439ecf8c7b",
         "03ac302afbf40beb452e299d8b0ee2e5dea8bad97aaf83271c79a153022232f1",
@@ -3006,6 +3026,7 @@
       "evidenceIds": [
         "0009060005a3644be851511e8fca2e7c240686ee01ec3b39139235c9be58ac93",
         "011b9aa0a220ddb4cedf983b6a9358df34b339747a2989f1916343ea84017ce3",
+        "01608de3e23a883eb412d0ba48923e0ae9418aa8301d6e04b182c64334579305",
         "02126db8058969f4a9f2dd81a8387d9d5a315c3b70e58c7cbf64cf36bd4b20f3",
         "038ab2efa65b11100b891e04b3abaceeb25debc13c41449743ffc9439ecf8c7b",
         "03ac302afbf40beb452e299d8b0ee2e5dea8bad97aaf83271c79a153022232f1",
@@ -3229,6 +3250,7 @@
         "c916b1c938526fc8291bba546678743eb397b2fbfd45b9808926c7a3a2d42ee3",
         "c9f5c0c36402f3c6b02148b759199930f6f20ad29cf958ef0617706781c88ebd",
         "ca90ed2a56c51e1684af1946364283d9cbd160e526612f59e4e2b435df080189",
+        "cb1887b3a39aff9fd6229faa98a705cba4b336967fc1cc2f9104a0e379011dbe",
         "cd34f2f996efeeb1c8b7755db2a927fe277feefc1304678de93fc7624be9c2ec",
         "cdd426c3e14f612ab531d867b822b52252f2fd2bb254c360e735e7d076cd41a5",
         "ce308b81c26c54de5032171715797b26b6d9f9740958c6f0188c43a746587557",
@@ -3284,6 +3306,7 @@
       "observation": "detected",
       "evidenceIds": [
         "0009060005a3644be851511e8fca2e7c240686ee01ec3b39139235c9be58ac93",
+        "01608de3e23a883eb412d0ba48923e0ae9418aa8301d6e04b182c64334579305",
         "02126db8058969f4a9f2dd81a8387d9d5a315c3b70e58c7cbf64cf36bd4b20f3",
         "038ab2efa65b11100b891e04b3abaceeb25debc13c41449743ffc9439ecf8c7b",
         "03ac302afbf40beb452e299d8b0ee2e5dea8bad97aaf83271c79a153022232f1",
@@ -3483,6 +3506,7 @@
       "observation": "detected",
       "evidenceIds": [
         "0009060005a3644be851511e8fca2e7c240686ee01ec3b39139235c9be58ac93",
+        "01608de3e23a883eb412d0ba48923e0ae9418aa8301d6e04b182c64334579305",
         "02126db8058969f4a9f2dd81a8387d9d5a315c3b70e58c7cbf64cf36bd4b20f3",
         "038ab2efa65b11100b891e04b3abaceeb25debc13c41449743ffc9439ecf8c7b",
         "03ac302afbf40beb452e299d8b0ee2e5dea8bad97aaf83271c79a153022232f1",

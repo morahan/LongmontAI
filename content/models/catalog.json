@@ -2035,6 +2035,139 @@
       "reason": "Older than 30 days; current category-frontier standing not verified."
     },
     {
+      "id": "deepseek-v4-1-flash-1214",
+      "phrase": "DeepSeek V4.1 Flash 1214",
+      "provider": "DeepSeek",
+      "releaseDate": "2026-12-14",
+      "sourceUrl": "https://api-docs.deepseek.com/news/news261214/",
+      "category": "base",
+      "priorities": [
+        "pareto"
+      ],
+      "availability": "Web, app and API (deepseek-flash), and open weights on Hugging Face under MIT",
+      "disposition": "include",
+      "reviewedAt": "2026-12-15",
+      "reason": "Dated refresh of DeepSeek V4.1 Flash with stronger long-horizon agent work and parallel tool calls, at unchanged API prices. DeepSeek publishes none of the Leaderboard benchmarks for it; its claims are DeepSeek-reported.",
+      "supersedes": "deepseek-v4-1-flash-1017",
+      "benchmarks": {
+        "inputCost": {
+          "value": 0.3,
+          "note": "peak, cache miss",
+          "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+        },
+        "outputCost": {
+          "value": 1.2,
+          "note": "peak",
+          "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+        }
+      }
+    },
+    {
+      "id": "step-5",
+      "phrase": "Step 5",
+      "provider": "StepFun",
+      "releaseDate": "2026-12-01",
+      "sourceUrl": "https://www.stepfun.com/news/step-5",
+      "category": "base",
+      "priorities": [],
+      "availability": "StepFun API, OpenRouter and partner platforms; no weights announced",
+      "disposition": "include",
+      "reviewedAt": "2026-12-15",
+      "reason": "StepFun flagship agentic model, opened for use on December 1 after anonymous testing of an early version. Capability claims are StepFun-reported."
+    },
+    {
+      "id": "molmo-3",
+      "phrase": "Molmo 3",
+      "provider": "Ai2",
+      "releaseDate": "2026-12-03",
+      "sourceUrl": "https://allenai.org/blog/molmo3",
+      "category": "base",
+      "priorities": [],
+      "availability": "Open weights, data and code; demo in the Ai2 Playground",
+      "disposition": "include",
+      "reviewedAt": "2026-12-15",
+      "reason": "Fully open 4B and 8B vision-language models focused on 3D understanding and grounding. Results are Ai2-reported."
+    },
+    {
+      "id": "medgemma-2",
+      "phrase": "MedGemma 2",
+      "provider": "Google",
+      "releaseDate": "2026-12-03",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "category": "science",
+      "priorities": [],
+      "availability": "Open model downloads, including Hugging Face, and Google Cloud",
+      "disposition": "include",
+      "reviewedAt": "2026-12-15",
+      "reason": "Open healthcare model family built on Gemma 4, in 26B MoE and E4B sizes, with tool calling and grounded citations. Results are Google-reported."
+    },
+    {
+      "id": "vernier",
+      "phrase": "Vernier",
+      "provider": "Ai2",
+      "releaseDate": "2026-12-07",
+      "sourceUrl": "https://allenai.org/blog/weather-downscaling",
+      "category": "science",
+      "priorities": [],
+      "availability": "Open model, code and data; research model with a public demo",
+      "disposition": "include",
+      "reviewedAt": "2026-12-15",
+      "reason": "Weather downscaling model that refines NOAA HRRR forecasts to 100-meter surface maps, learned from weather-station observations. Results are Ai2-reported."
+    },
+    {
+      "id": "magenta-realtime-3",
+      "phrase": "Magenta RealTime 3",
+      "provider": "Google DeepMind",
+      "releaseDate": "2026-12-08",
+      "sourceUrl": "https://magenta.withgoogle.com/magenta-realtime-3",
+      "category": "audio",
+      "priorities": [],
+      "availability": "Open weights, code and a macOS app; runs locally",
+      "disposition": "include",
+      "reviewedAt": "2026-12-15",
+      "reason": "Open, local music model that listens to a live audio stream and plays accompaniment in real time."
+    },
+    {
+      "id": "hermes-agent-1-0-4",
+      "phrase": "Hermes Agent 1.0.4",
+      "provider": "Nous Research",
+      "releaseDate": "2026-12-13",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4",
+      "category": "tools",
+      "priorities": [],
+      "availability": "Versioned agent harness release",
+      "disposition": "include",
+      "reviewedAt": "2026-12-15",
+      "reason": "Current stable patch release on GitHub, rolling up the changes merged since v1.0.3 for every channel.",
+      "supersedes": "hermes-agent-1-0-2"
+    },
+    {
+      "id": "fish-audio-realtime1-mini",
+      "phrase": "Fish Audio Realtime1-Mini",
+      "provider": "Fish Audio",
+      "releaseDate": "2026-12-14",
+      "sourceUrl": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+      "category": "audio",
+      "priorities": [],
+      "availability": "Open weights under the Fish Audio Community License; hosted real-time API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-15",
+      "reason": "Open-weight full-duplex voice agent core that pairs a 35B-A3B audio reasoning model with a streaming turn detector. Quality claims are Fish Audio-reported."
+    },
+    {
+      "id": "skydive",
+      "phrase": "Skydive",
+      "provider": "OpenAI",
+      "releaseDate": "2026-12-14",
+      "sourceUrl": "https://openai.com/index/meet-skydive/",
+      "category": "tools",
+      "priorities": [],
+      "availability": "ChatGPT desktop app for macOS: Pro users outside the EEA, UK and Switzerland, and Business Premium users globally",
+      "disposition": "include",
+      "reviewedAt": "2026-12-15",
+      "reason": "Voice and text computer-use interface in the ChatGPT Mac app. Speed claims are OpenAI-reported."
+    },
+    {
       "id": "removed-shared-computer",
       "phrase": "SHARED COMPUTER",
       "provider": "Editorial exclusion",

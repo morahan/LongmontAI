@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T13:00:41.251Z",
+  "checkedAt": "2026-12-15T13:00:14.035Z",
   "successfulSources": 10,
   "totalSources": 12,
   "detectedModels": [
@@ -88,6 +88,7 @@
     "Qwen 2.5",
     "Qwen-1.5",
     "Qwen-2.5",
+    "Qwen-32",
     "Qwen-4",
     "Qwen-Image 3.0",
     "Qwen-Image-3.0",
