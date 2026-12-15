@@ -12,6 +12,7 @@ import {
   FINAL_COUNTDOWN_MS,
   SONG,
   finalEnergy,
+  isCountdownInviteOpen,
   showPhase,
   songFrame,
   songJoin,
@@ -201,9 +202,10 @@ function playZeroHit() {
 }
 
 // ─── Demo override (dev only) ───────────────────────────────────────────────
-type DemoOverride = 'final' | 'zero' | 'invite' | 'invite-expired' | 'post-invite';
+type DemoOverride = 'countdown-invite' | 'final' | 'zero' | 'invite' | 'invite-expired' | 'post-invite';
 
 const DEMO_STAGE: Record<DemoOverride, { phase: Phase; invite: boolean }> = {
+  'countdown-invite': { phase: 'countdown', invite: false },
   final: { phase: 'final', invite: false },
   zero: { phase: 'live', invite: false },
   invite: { phase: 'live', invite: true },
@@ -624,12 +626,13 @@ const AnimatedLogo: React.FC<{ compact?: boolean; onMorph?: () => void }> = ({ c
   );
 };
 
-const DiscordInvite: React.FC<{ needsUpdate?: boolean }> = ({ needsUpdate = false }) => {
+const DiscordInvite: React.FC<{ needsUpdate?: boolean; hero?: boolean }> = ({ needsUpdate = false, hero = false }) => {
   const qrCodeUrl = `https://quickchart.io/qr?text=${encodeURIComponent(DISCORD_INVITE_URL)}&size=900&margin=2`;
+  const heroClass = hero ? ' countdown-discord-invite--hero' : '';
 
   if (needsUpdate) {
     return (
-      <div className="countdown-discord-invite countdown-discord-invite--update animate-scale-in" role="status">
+      <div className={`countdown-discord-invite countdown-discord-invite--update${heroClass} animate-scale-in`} role="status">
         <span className="countdown-discord-invite__eyebrow">Fresh Invitation</span>
         <img
           src="/images/countdown/discord-invite-refresh.png"
@@ -647,10 +650,10 @@ const DiscordInvite: React.FC<{ needsUpdate?: boolean }> = ({ needsUpdate = fals
       href={DISCORD_INVITE_URL}
       target="_blank"
       rel="noopener noreferrer"
-      className="countdown-discord-invite animate-scale-in"
+      className={`countdown-discord-invite${heroClass} animate-scale-in`}
       aria-label="Join the Longmont AI Discord server"
     >
-      <span className="countdown-discord-invite__eyebrow">Stay Connected</span>
+      <span className="countdown-discord-invite__eyebrow">{hero ? 'Scan Before We Start' : 'Stay Connected'}</span>
       <img
         src={qrCodeUrl}
         alt="QR code to join the Longmont AI Discord server"
@@ -822,8 +825,10 @@ const Countdown: React.FC<{ now?: () => Date }> = ({ now = realNow }) => {
 
   const inviteMeetup = getMeetupWithActiveInviteWindow(nowDate);
   const isDiscordInviteVisible = demo ? DEMO_STAGE[demo].invite : shouldShowDiscordInvite(nowDate, inviteMeetup);
-  const needsDiscordInviteUpdate = demo === 'invite-expired' || (isDiscordInviteVisible && !isDiscordInviteCurrent(inviteMeetup));
+  const needsDiscordInviteUpdate = demo === 'invite-expired' || !isDiscordInviteCurrent(inviteMeetup);
   const phase: Phase = demo ? DEMO_STAGE[demo].phase : showPhase(msUntilMeetup, isDiscordInviteVisible);
+  const isCountdownInviteVisible = phase === 'countdown'
+    && (demo ? demo === 'countdown-invite' : isCountdownInviteOpen(msUntilMeetup));
 
   const song = tick.songJoinedAt === null ? null : songFrame(msUntilMeetup, tick.songJoinedAt);
   const videoTime = songVideoTime(msUntilMeetup);
@@ -890,7 +895,7 @@ const Countdown: React.FC<{ now?: () => Date }> = ({ now = realNow }) => {
 
       {/* The celebration owns the stage: nothing else renders until it hands over to live. */}
       {phase !== 'celebration' && (
-        <div className={`countdown-content relative z-10 flex flex-col items-center w-full${phase === 'live' ? ' countdown-live-reveal' : ''}`}>
+        <div className={`countdown-content relative z-10 flex flex-col items-center w-full${phase === 'live' ? ' countdown-live-reveal' : ''}${isCountdownInviteVisible ? ' countdown-content--with-invite' : ''}`}>
           {phase !== 'final' && (
             <>
               {/* Hero badge */}
@@ -955,13 +960,24 @@ const Countdown: React.FC<{ now?: () => Date }> = ({ now = realNow }) => {
           {/* Standard 4-digit row */}
           {phase === 'countdown' && (
             <div className="flex items-center justify-center gap-2 sm:gap-4 md:gap-5 mb-10 animate-scale-in overflow-x-auto w-full px-4 sm:px-0 py-2">
-              <Digit value={time.days} label="Days" />
-              <Separator visible />
-              <Digit value={time.hours} label="Hours" />
-              <Separator visible />
+              {/* Days and hours are always zero while the invite is up. */}
+              {!isCountdownInviteVisible && (
+                <>
+                  <Digit value={time.days} label="Days" />
+                  <Separator visible />
+                  <Digit value={time.hours} label="Hours" />
+                  <Separator visible />
+                </>
+              )}
               <Digit value={time.minutes} label="Minutes" />
               <Separator visible />
               <Digit value={time.seconds} label="Seconds" />
+            </div>
+          )}
+
+          {isCountdownInviteVisible && (
+            <div className="countdown-invite-slot mb-10 px-4 sm:px-0">
+              <DiscordInvite hero needsUpdate={needsDiscordInviteUpdate} />
             </div>
           )}
 

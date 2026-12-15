@@ -12,6 +12,7 @@ export const SONG = {
 } as const;
 
 export const FINAL_COUNTDOWN_MS = 60_000;
+export const COUNTDOWN_INVITE_MS = 10 * 60_000;
 export const ENERGY_RAMP_MS = 30_000;
 export const CELEBRATION_MS = 6_000;
 
@@ -63,6 +64,11 @@ export function songFrame(msUntilMeetup: number, joinedAtVideoTime: number): Son
 
 export function finalEnergy(msUntilMeetup: number): number {
   return clamp01(1 - msUntilMeetup / ENERGY_RAMP_MS);
+}
+
+// The Discord invite takes the stage for the ten minutes before the final countdown begins.
+export function isCountdownInviteOpen(msUntilMeetup: number): boolean {
+  return msUntilMeetup > FINAL_COUNTDOWN_MS && msUntilMeetup <= COUNTDOWN_INVITE_MS;
 }
 
 // The meetup schedule only reports a non-positive msUntilMeetup while the meetup is in
