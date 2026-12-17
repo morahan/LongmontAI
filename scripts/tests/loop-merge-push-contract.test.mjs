@@ -29,10 +29,10 @@ for (const key of ['GIT_DIR', 'GIT_WORK_TREE', 'GIT_INDEX_FILE', 'GIT_COMMON_DIR
 process.env.GIT_TERMINAL_PROMPT = '0';
 process.env.GIT_OPTIONAL_LOCKS = '0';
 
-const calls18 = ['security:review', 'lint', 'release:check', 'release:self-test',
+const ciCalls = ['security:review', 'lint', 'release:check', 'release:self-test',
   'test:scheduled-release', 'content:check-assets', 'security:test', 'test:loop-push',
   'test:update-site', 'test:content', 'test:model-watch', 'test:space-background',
-  'test:newsletter', 'test:mobile-contract', 'test:flows-contract', 'test:tools-matrix',
+  'test:maps', 'test:newsletter', 'test:poll', 'test:mobile-contract', 'test:flows-contract', 'test:tools-matrix',
   'build', 'test:mobile'];
 const outcomes = [];
 // Parallel workers: the parent spawns LMP_WORKERS children that claim scenarios through atomic mkdir.
@@ -125,12 +125,12 @@ function assertOriginals(f) { for (const source of f.sources) if (existsSync(sou
 function assertNoCleanup(f) { for (const path of f.worktrees) assert.ok(existsSync(path), `prematurely removed ${path}`); }
 function assert18(f) {
   const lines = trace(f); const ci = lines.filter(s => s.startsWith('ci|'));
-  assert.deepEqual(ci.map(s => s.split('|')[1]), calls18, 'exact 18 ordered calls');
+  assert.deepEqual(ci.map(s => s.split('|')[1]), ciCalls, 'exact ordered local CI calls');
   assert.match(ci.at(-1), /^ci\|test:mobile\|0\|unset$/);
   const lastCommit = lines.findLastIndex(s => s.startsWith('pre-commit|'));
   const firstCI = lines.findIndex(s => s.startsWith('ci|'));
   const push = lines.findIndex(s => s.includes('|refs/heads/main|'));
-  assert.ok(lastCommit >= 0 && firstCI > lastCommit && push > firstCI + 17, 'normal hooks → all18 → exact MAIN push');
+  assert.ok(lastCommit >= 0 && firstCI > lastCommit && push > firstCI + ciCalls.length - 1, 'normal hooks → all18 → exact MAIN push');
   for (const line of lines.filter(s => s.startsWith('pre-push|'))) assert.match(line.split('|')[1], /^(?:refs\/|HEAD$)/, 'ordinary hook rejects raw-SHA local_ref');
   const mainStream = lines.findLast(s => s.startsWith('pre-push|') && s.split('|')[3] === 'refs/heads/main');
   assert.ok(mainStream); assert.equal(mainStream.split('|')[2], remoteMain(f), 'outgoing local_oid exact accepted MAIN candidate');
@@ -160,12 +160,12 @@ await scenario('oracle-selfcheck-real-Git-and-exact18-scheduling', [], async () 
   ancestor(f, a.oid); ancestor(f, b.oid);
   assert.equal(remoteBlob(f, 'a.txt'), 'A'); assert.equal(remoteBlob(f, 'b.txt'), 'B');
   assertOriginals(f); assertNoCleanup(f);
-  for (const failed of [null, ...calls18]) {
+  for (const failed of [null, ...ciCalls]) {
     writeFileSync(f.trace, '');
     const marker = join(f.home, 'fail-gate');
     if (failed) writeFileSync(marker, failed); else if (existsSync(marker)) rmSync(marker);
     const r = command(f.repo, 'bash', ['scripts/local-ci.sh'], { env: { ...process.env, PATH: `${f.bin}:${process.env.PATH}`, MOBILE_AUDIT_HEADED: '1', MOBILE_AUDIT_ROUTES: '["/restricted"]' } });
-    const expected = failed ? calls18.slice(0, calls18.indexOf(failed) + 1) : calls18;
+    const expected = failed ? ciCalls.slice(0, ciCalls.indexOf(failed) + 1) : ciCalls;
     assert.deepEqual(trace(f).map(line => line.split('|')[1]), expected);
     if (failed) { assert.notEqual(r.status, 0); assert.doesNotMatch(r.stdout, /Local verification passed/); }
     else { assert.equal(r.status, 0, r.stderr); assert.match(trace(f).at(-1), /^ci\|test:mobile\|0\|unset$/); }
@@ -557,8 +557,8 @@ if (module) {
   });
 
   let ciFailureFixture, ciFailureRunId;
-  for (const failure of ['scanner', 'precommit', 'prepush', ...calls18]) await scenario(`E-required-failure-${failure}`, ['009', '010', '012', '013'], async () => {
-    const ciFailure = calls18.includes(failure);
+  for (const failure of ['scanner', 'precommit', 'prepush', ...ciCalls]) await scenario(`E-required-failure-${failure}`, ['009', '010', '012', '013'], async () => {
+    const ciFailure = ciCalls.includes(failure);
     let f;
     if (ciFailure) {
       // Same exact immutable candidate, independently injected failure at each
@@ -571,7 +571,7 @@ if (module) {
     const r = await run(f, ciFailureRunId && ciFailure ? { resume: ciFailureRunId } : {});
     if (ciFailure) ciFailureRunId = r.runId;
     incomplete(r); assert.equal(remoteMain(f), f.base); assertOriginals(f); assertNoCleanup(f);
-    if (calls18.includes(failure)) assert.deepEqual(trace(f).filter(line => line.startsWith('ci|')).map(line => line.split('|')[1]), calls18.slice(0, calls18.indexOf(failure) + 1));
+    if (ciCalls.includes(failure)) assert.deepEqual(trace(f).filter(line => line.startsWith('ci|')).map(line => line.split('|')[1]), ciCalls.slice(0, ciCalls.indexOf(failure) + 1));
     if (failure === 'scanner') assert.ok(trace(f).some(line => line === 'staged-scan|staged'), 'injected scanner boundary actually exercised');
     if (failure === 'precommit') assert.ok(trace(f).some(line => line.startsWith('pre-commit|')), 'ordinary rejecting precommit actually exercised');
     if (failure === 'prepush') {

@@ -15,6 +15,9 @@ const Timeline = lazy(() => import('./pages/Timeline'));
 const Maps = lazy(() => import('./pages/Maps'));
 const Newsletter = lazy(() => import('./pages/Newsletter'));
 const Timer = lazy(() => import('./pages/Timer'));
+const Poll = lazy(() => import('./pages/Poll'));
+const PollHost = lazy(() => import('./pages/PollHost'));
+const PollQr = lazy(() => import('./pages/PollQr'));
 
 function RouteDocumentTitle() {
   const { pathname } = useLocation();
@@ -80,6 +83,9 @@ function App() {
             <Route path="/maps" element={<Maps />} />
             <Route path="/newsletter" element={<Newsletter />} />
             <Route path="/timer" element={<Timer />} />
+            <Route path="/poll" element={<Poll />} />
+            <Route path="/poll/host" element={<PollHost />} />
+            <Route path="/poll/qr" element={<PollQr />} />
             <Route path="/about" element={
               <div className="text-center py-20">
                 <h1 className="text-4xl font-bold mb-4">About AI Innovations</h1>

@@ -47,6 +47,7 @@
     "newsletter:draft": "node scripts/generate-newsletter-draft.mjs",
     "newsletter:setup-listmonk": "node scripts/setup-listmonk-newsletter.mjs",
     "test:newsletter": "node scripts/run-if-changed.mjs -- node --test scripts/tests/newsletter-*.test.mjs",
+    "test:poll": "node --test scripts/tests/poll-api.test.mjs",
     "test:mobile-contract": "node scripts/run-if-changed.mjs -- node scripts/tests/mobile-audit-contract.test.mjs",
     "test:flows-contract": "node scripts/run-if-changed.mjs -- node scripts/tests/flow-lanes-contract.test.mjs",
     "test:tools-matrix": "node scripts/run-if-changed.mjs -- node scripts/tests/tools-matrix-contract.test.mjs",

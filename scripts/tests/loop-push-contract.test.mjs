@@ -220,11 +220,11 @@ printf '%s %s %s %s\\n' "$local_ref" "$local_oid" "$remote_ref" "$remote_oid" > 
   rmSync(repository, { recursive: true, force: true });
 }
 
-// Real Bash local-ci scheduling fixtures: all 18 calls and each failure boundary.
+// Real Bash local-ci scheduling fixtures: every call and each failure boundary.
 const ciCalls = ['security:review', 'lint', 'release:check', 'release:self-test',
   'test:scheduled-release', 'content:check-assets', 'security:test', 'test:loop-push',
   'test:update-site', 'test:content', 'test:model-watch', 'test:space-background',
-  'test:newsletter', 'test:mobile-contract', 'test:flows-contract', 'test:tools-matrix',
+  'test:maps', 'test:newsletter', 'test:poll', 'test:mobile-contract', 'test:flows-contract', 'test:tools-matrix',
   'build', 'test:mobile'];
 const ciScript = resolve(root, 'scripts/local-ci.sh');
 const fixture = mkdtempSync(join(tmpdir(), 'longmont-scheduling-'));

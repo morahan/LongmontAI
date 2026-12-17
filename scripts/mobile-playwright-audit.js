@@ -22,6 +22,9 @@ async (page) => {
     '/countdown',
     '/leaderboard',
     '/about',
+    '/poll',
+    '/poll/host',
+    '/poll/qr',
     '/edition/edition-2026-06-10-ai-landscape',
   ];
   let requestedRoutes;

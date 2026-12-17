@@ -20,6 +20,9 @@ test('every current page has a title, with unchanged route coverage', () => {
     '/maps': 'Maps | LongmontAI',
     '/newsletter': 'Newsletter | LongmontAI',
     '/timer': 'Hourglass Timer | LongmontAI',
+    '/poll': 'Live Poll | LongmontAI',
+    '/poll/host': 'Live Poll Host | LongmontAI',
+    '/poll/qr': 'Live Poll QR Code | LongmontAI',
     '/about': 'About | LongmontAI',
   };
   assert.equal(paths.length, Object.keys(expected).length + 1);

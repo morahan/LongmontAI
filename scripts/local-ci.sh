@@ -19,6 +19,7 @@ npm run test:model-watch
 npm run test:space-background
 npm run test:maps
 npm run test:newsletter
+npm run test:poll
 npm run test:mobile-contract
 npm run test:flows-contract
 npm run test:tools-matrix

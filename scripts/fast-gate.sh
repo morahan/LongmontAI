@@ -127,7 +127,13 @@ osv_scan() {
     record SKIP "osv-scanner" "$start" "$lockfile absent at target"
     return 0
   fi
-  if osv-scanner scan source --offline-vulnerabilities --verbosity error --lockfile "$dir/$lockfile" >&2; then
+  # Apply the repository's reviewed ignore list from the same revision, as the
+  # full review does when it scans the tree.
+  local config_args=()
+  if git show "${rev}osv-scanner.toml" >"$dir/osv-scanner.toml" 2>/dev/null; then
+    config_args=(--config "$dir/osv-scanner.toml")
+  fi
+  if osv-scanner scan source --offline-vulnerabilities --verbosity error ${config_args[@]+"${config_args[@]}"} --lockfile "$dir/$lockfile" >&2; then
     record PASS "osv-scanner" "$start" "$lockfile"
   else
     record FAIL "osv-scanner" "$start" "$lockfile"

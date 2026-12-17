@@ -15,6 +15,15 @@
     "api/newsletter/subscribe.mjs": {
       "includeFiles": "{scripts/lib/newsletter/**}"
     },
+    "api/poll/state.mjs": {
+      "includeFiles": "{scripts/lib/poll/**,scripts/lib/newsletter/shared.mjs}"
+    },
+    "api/poll/vote.mjs": {
+      "includeFiles": "{scripts/lib/poll/**,scripts/lib/newsletter/shared.mjs}"
+    },
+    "api/poll/host.mjs": {
+      "includeFiles": "{scripts/lib/poll/**,scripts/lib/newsletter/shared.mjs}"
+    },
     "api/newsletter/edition-email.mjs": {
       "includeFiles": "{scripts/lib/newsletter/**,scripts/model-watch-sources.mjs,src/generated/scheduled-release/server.mjs,src/generated/scheduled-release/article.md,src/articles/drafts/*.release.json}"
     }
