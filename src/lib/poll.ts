@@ -32,11 +32,29 @@ export interface PollState {
   question: PollQuestion | null;
   position: { index: number; total: number };
   results: PollResults | null;
+  // The current run is over; results are on /poll/results.
+  ended: boolean;
+}
+
+// Times are epoch milliseconds. endsAt is midnight in Longmont on the day the run opened.
+export interface PollRun {
+  id: string;
+  openedAt: number;
+  endsAt: number;
+  endedAt: number | null;
 }
 
 export interface HostState extends PollState {
   authenticated: true;
-  questions: Array<PollQuestion & { results: PollResults }>;
+  run: PollRun;
+  // closedAt is set once a question is closed and recorded; it can't reopen.
+  questions: Array<PollQuestion & { results: PollResults; closedAt: number | null }>;
+  // Present only in the response to the action that made a join code.
+  joinCode?: string;
+}
+
+export interface RecordedRun extends PollRun {
+  questions: Array<PollQuestion & { results: PollResults; closedAt: number }>;
 }
 
 export interface VoteResponse {
@@ -210,4 +228,12 @@ export function share(results: PollResults, optionId: string): number {
 
 export function percent(value: number): string {
   return `${Math.round(value * 100)}%`;
+}
+
+const TIME_ZONE = 'America/Denver';
+
+export function formatPollTime(ms: number, withDate = false): string {
+  return new Date(ms).toLocaleString('en-US', withDate
+    ? { timeZone: TIME_ZONE, weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' }
+    : { timeZone: TIME_ZONE, hour: 'numeric', minute: '2-digit' });
 }

@@ -17,6 +17,7 @@ const routeTitles: ReadonlyArray<readonly [string, string | undefined]> = [
   ['/poll', 'Live Poll'],
   ['/poll/host', 'Live Poll Host'],
   ['/poll/qr', 'Live Poll QR Code'],
+  ['/poll/results', 'Poll Results'],
   ['/about', 'About'],
 ];
 

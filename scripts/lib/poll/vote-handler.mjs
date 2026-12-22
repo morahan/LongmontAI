@@ -1,5 +1,5 @@
 import { requireMethod, sendJson, trustedClientIp } from '../newsletter/shared.mjs';
-import { tally, validBallot } from './domain.mjs';
+import { publicSnapshot, tally, validBallot } from './domain.mjs';
 import { PollError, fixedWindow, rateLimited, readJsonRequest, sendPollError, sha256Hex } from './http.mjs';
 import { findQuestion } from './questions.mjs';
 import { createPollStore } from './store.mjs';
@@ -32,12 +32,14 @@ export function createPollVoteHandler({ env = process.env, fetchImpl = fetch, no
       const nowMs = now().getTime();
       const windows = [
         fixedWindow('vote-ip', sha256Hex(`longmontai-poll:${trustedClientIp(request)}`), 60, nowMs),
-        fixedWindow('vote-device', deviceToken, 60, nowMs),
+        fixedWindow('vote-device', sha256Hex(`longmontai-poll:${deviceToken}`), 60, nowMs),
       ];
-      const { counts, state } = await store.countAndReadState(windows);
+      const counts = await store.count(windows);
       if (counts[0] > IP_LIMIT_PER_MINUTE) throw rateLimited(windows[0].retryAfter);
       if (counts[1] > DEVICE_LIMIT_PER_MINUTE) throw rateLimited(windows[1].retryAfter);
-      if (state.questionId !== question.id || state.status !== 'open') {
+      // An ended run or a recorded question reads as closed.
+      const current = publicSnapshot(await store.readLive(nowMs), nowMs);
+      if (current.questionId !== question.id || current.status !== 'open') {
         throw new PollError('Voting on this question is closed.', { status: 409, code: 'question_closed' });
       }
 

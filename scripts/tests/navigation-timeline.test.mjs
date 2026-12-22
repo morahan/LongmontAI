@@ -23,6 +23,7 @@ test('every current page has a title, with unchanged route coverage', () => {
     '/poll': 'Live Poll | LongmontAI',
     '/poll/host': 'Live Poll Host | LongmontAI',
     '/poll/qr': 'Live Poll QR Code | LongmontAI',
+    '/poll/results': 'Poll Results | LongmontAI',
     '/about': 'About | LongmontAI',
   };
   assert.equal(paths.length, Object.keys(expected).length + 1);

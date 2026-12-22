@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import type { CSSProperties, FormEvent } from 'react';
 import { Check, Radio } from 'lucide-react';
 import PollResults from '../components/PollResults';
@@ -27,6 +28,17 @@ function Waiting() {
       <p className="poll-eyebrow"><Radio size={16} aria-hidden="true" />LongmontAI live poll</p>
       <h1 className="poll-waiting__title">Next question coming up…</h1>
       <p className="poll-muted">Keep this page open. The question appears here on its own.</p>
+    </div>
+  );
+}
+
+function Ended() {
+  return (
+    <div className="poll-waiting">
+      <img src="/brand/logo/logo-256.png" alt="" width={128} height={128} className="poll-waiting__mark" />
+      <p className="poll-eyebrow"><Radio size={16} aria-hidden="true" />LongmontAI live poll</p>
+      <h1 className="poll-waiting__title">This poll has ended</h1>
+      <p className="poll-muted">Thanks for voting. <Link to="/poll/results">See the results</Link>.</p>
     </div>
   );
 }
@@ -142,6 +154,9 @@ export default function Poll() {
 
   const question = state.question;
   const offline = error && <p className="poll-offline" aria-live="polite">Reconnecting…</p>;
+  if (state.ended) {
+    return <section className="poll-page">{offline}<Ended /></section>;
+  }
   if (!question || !state.results) {
     return <section className="poll-page">{offline}<Waiting /></section>;
   }

@@ -7668,6 +7668,84 @@ main .container > .poll-host {
   color: var(--text-primary);
 }
 
+.poll-host-signin__note {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.poll-host__run {
+  color: var(--text-muted);
+  font: 0.75rem/1.4 var(--font-mono);
+}
+
+.poll-host__step.is-recorded {
+  cursor: default;
+  opacity: 0.55;
+}
+
+.poll-host__code {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(0, 240, 255, 0.4);
+  border-radius: 12px;
+  background: rgba(0, 240, 255, 0.08);
+}
+
+.poll-host__code strong {
+  margin: 0 0.5rem;
+  color: var(--color-cyan);
+  font: 700 1.6rem/1.2 var(--font-mono);
+  letter-spacing: 0.15em;
+}
+
+.poll-host__ended {
+  max-width: 48rem;
+}
+
+/* Recorded runs: /poll/results and the ended host page. */
+.poll-history .poll-prompt {
+  margin-bottom: 1.5rem;
+}
+
+.poll-run {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+}
+
+.poll-run__title {
+  font-size: clamp(1.25rem, 4.5vw, 1.6rem);
+  line-height: 1.25;
+}
+
+.poll-run__meta {
+  margin-bottom: 1.25rem;
+  font-size: 0.9rem;
+}
+
+.poll-run__questions {
+  display: grid;
+  gap: 2rem;
+  margin-top: 1.5rem;
+  list-style: none;
+}
+
+.poll-run__prompt {
+  margin-bottom: 1rem;
+  font-size: 1.15rem;
+  line-height: 1.3;
+}
+
+@media (max-width: 480px) {
+  .poll-run {
+    padding: 1.1rem;
+  }
+}
+
 @media (max-width: 900px) {
   .poll-host__stage {
     grid-template-columns: minmax(0, 1fr);

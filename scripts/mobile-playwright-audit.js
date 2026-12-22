@@ -25,6 +25,7 @@ async (page) => {
     '/poll',
     '/poll/host',
     '/poll/qr',
+    '/poll/results',
     '/edition/edition-2026-06-10-ai-landscape',
   ];
   let requestedRoutes;

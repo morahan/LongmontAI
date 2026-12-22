@@ -13,6 +13,7 @@ export const FULL_ROUTES = [
   '/poll',
   '/poll/host',
   '/poll/qr',
+  '/poll/results',
   '/edition/edition-2026-06-10-ai-landscape',
 ];
 
@@ -29,7 +30,8 @@ const PAGE_ROUTES = new Map([
   ['src/pages/Poll.tsx', ['/poll']],
   ['src/pages/PollHost.tsx', ['/poll/host']],
   ['src/pages/PollQr.tsx', ['/poll/qr']],
-  ['src/lib/poll.ts', ['/poll', '/poll/host']],
+  ['src/pages/PollRunResults.tsx', ['/poll/results']],
+  ['src/lib/poll.ts', ['/poll', '/poll/host', '/poll/results']],
   ['src/data/modelWatch.ts', ['/model-watch']],
   ['src/data/modelWatch.generated.json', ['/model-watch']],
   ['src/data/timeline.ts', ['/timeline']],

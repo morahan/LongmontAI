@@ -1,72 +1,76 @@
 # Live audience poll
 
-The meetup poll has three pages:
+The meetup poll has four pages:
 
 - `/poll` is the attendee page. People vote on the open question from their phones.
 - `/poll/host` is the projector page. It shows live results, the QR code and the host controls.
+- `/poll/results` lists every past poll with its recorded results.
 - `/poll/qr` is a printable QR page. The slide asset is `public/brand/poll/poll-qr.png` (1980px), with an SVG beside it.
 
-The six questions live in `scripts/lib/poll/questions.mjs`. Pages render whatever the API returns, so edit wording there only.
+The six questions live in `scripts/lib/poll/questions.mjs`. Pages render whatever the API returns, so edit wording there only. Past results show the current wording too.
 
-## How it runs
+## Running a poll
 
-- Only one question is current at a time. The host opens it, closes it, or moves to the next one. Votes for any other question get `409 question_closed`.
-- Each phone keeps a random device token in localStorage. A second vote from that device replaces its first one while the question is open.
-- Phones and the host page poll every 1.5 seconds. `GET /api/poll/state` is cached for one second at the Vercel CDN, so a full room costs about one storage read a second.
-- "Reveal" shows live results on phones before people vote. "Reset" deletes the votes for one question. "Reset all" also returns everyone to the waiting screen.
-- After question 6, Next closes it and keeps its results on screen.
+1. Get a sign-in code. Ask in the Claude thread, or run the CLI yourself (see below). The code is 4 digits.
+2. Open `/poll/host` and enter the code. That starts a new poll run.
+3. Open each question, close it, or press Next. Closing a question records its results.
+4. The run ends on its own at midnight in Longmont. "End poll" ends it sooner.
+
+Each code works once. Using it deletes it. A code that starts a run lasts 24 hours. Making a new code replaces any unused one.
+
+To sign in a second device during a run, press "Code for another device" on the host page. It shows a one-time code that joins the same run and lasts 15 minutes. It shows on the host screen, so make it before the projector is on, or from the device that is not projected.
+
+A new run signs out every device from the previous run. If the previous run was still going, it ends first and its open question is recorded.
+
+## What is stored
+
+Everything lives in Upstash Redis under `longmontai:poll:`. The store is shared with another project, so the code names exact keys only.
+
+| Key | Holds |
+| --- | --- |
+| `code` | The one pending code, with a random nonce and the run it joins (or none for a new run). Expires on its own. |
+| `host` | The current run id and the random key that signs host cookies. |
+| `run:<id>` | `openedAt`, `endsAt`, `endedAt`, and one entry per closed question: `{voters, counts, closedAt}`. |
+| `runs` | Every run id, by opening time. |
+| `state` | The live question, whether it is open, and whether phones show results. |
+| `votes:<q>` | Each phone's ballot for the open question. Deleted when the question closes, and expires after a day. |
+| `rl:...` | Short-lived rate-limit counters, keyed by hashed address or device. |
+
+A record is written once. The first close wins, and nothing later overwrites it, so a run's results survive even if someone gets in afterwards. Closed questions cannot reopen, take votes, or be reset.
+
+## Guessing
+
+Wrong codes are limited to 5 per address per 15 minutes and 20 per hour across everyone. Once either limit is hit, every attempt is refused, the right code included, until the window ends or a new code is made. Each new code starts with a clean count.
+
+## CLI
+
+`scripts/poll-host.mjs` talks to storage directly. Pull the storage credentials once, then pass the file:
+
+```sh
+vercel env pull ~/.longmontai-poll.env --environment production --scope morahan --project longmont-ai
+node --env-file="$HOME/.longmontai-poll.env" scripts/poll-host.mjs new-code         # random 4-digit code for a new run
+node --env-file="$HOME/.longmontai-poll.env" scripts/poll-host.mjs new-code 4821    # a code you choose
+node --env-file="$HOME/.longmontai-poll.env" scripts/poll-host.mjs runs             # every run and its results
+node --env-file="$HOME/.longmontai-poll.env" scripts/poll-host.mjs delete-run <id>  # remove a test run
+```
+
+`delete-run` refuses the run that is still active. The env file holds the storage token, so keep it outside the repo.
 
 ## Configuration
 
 | Variable | Purpose |
 | --- | --- |
-| `POLL_HOST_SECRET` | The host code. Use a long random value. Changing it signs out every host session. |
-| `KV_REST_API_URL`, `KV_REST_API_TOKEN` | Upstash Redis REST credentials. The Vercel Upstash integration sets them when a store is connected: `vercel integration resource connect 1023-edition-votes longmont-ai`. `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` also work. |
-| `POLL_ALLOWED_ORIGINS` | Optional, comma-separated. Extra origins, such as a preview URL, that may sign in with the host cookie. |
+| `KV_REST_API_URL`, `KV_REST_API_TOKEN` | Upstash Redis REST credentials, set by the Vercel Upstash integration. `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` also work. |
+| `POLL_ALLOWED_ORIGINS` | Optional, comma-separated. Extra origins, such as a preview URL, that may sign in. |
 
-The store may be shared with other projects. Every poll key starts with `longmontai:poll:`, and the code names exact keys only.
+Without storage, every poll endpoint answers `503 poll_storage_unconfigured`.
 
-Without storage, every poll endpoint answers `503 poll_storage_unconfigured`. Without `POLL_HOST_SECRET`, host actions answer `503 host_unconfigured`.
+## API
 
-Generate the host code onto the clipboard, save it in your password manager, then add it to Vercel from the clipboard. Vercel cannot show a Sensitive value again, so save it first.
-
-```sh
-openssl rand -base64 48 | tr '+/' '-_' | tr -d '=\n' | pbcopy
-# paste into your password manager now
-pbpaste | vercel env add POLL_HOST_SECRET production --sensitive --scope morahan --project longmont-ai
-```
-
-Redeploy after adding or changing it.
-
-The current code is saved in the host Mac's login Keychain as the item `longmontai-poll-host`. To copy it for the `/poll/host` sign-in:
-
-```sh
-security find-generic-password -s longmontai-poll-host -w | pbcopy
-```
-
-## Host sign-in
-
-On `/poll/host`, enter the host code once. The server compares it in constant time. It then sets an `HttpOnly`, `Secure`, `SameSite=Strict` cookie, signed with a key derived from the secret, that lasts 12 hours. Every host request checks that cookie.
-
-Wrong codes are rate-limited at 10 per 15 minutes per address. The correct code always works, so wrong guesses from the shared venue Wi-Fi cannot lock the host out.
-
-## Terminal control
-
-The same API accepts `Authorization: Bearer $POLL_HOST_SECRET`:
-
-```sh
-export POLL_HOST_SECRET="$(security find-generic-password -s longmontai-poll-host -w)"
-node scripts/poll-host.mjs status      # current question and results
-node scripts/poll-host.mjs open 1      # open question 1
-node scripts/poll-host.mjs reveal      # toggle live results on phones
-node scripts/poll-host.mjs close       # stop voting, keep results up
-node scripts/poll-host.mjs next        # open the next question
-node scripts/poll-host.mjs results     # all six questions
-node scripts/poll-host.mjs reset 3     # clear question 3
-node scripts/poll-host.mjs reset all   # clear everything, back to waiting
-```
-
-Set `POLL_BASE_URL` to point the CLI at a preview deployment.
+- `GET /api/poll/state`: the live question and results, plus `ended`. Cached for one second at the CDN.
+- `POST /api/poll/vote`: an attendee's ballot for the open question.
+- `GET /api/poll/runs`: every run, newest first, with recorded results. Cached for 30 seconds.
+- `GET|POST /api/poll/host`: host sign-in and controls. Sign-in sets an `HttpOnly`, `Secure`, `SameSite=Strict` cookie that lasts 12 hours. Every POST must come from the site's origin.
 
 ## Tests
 
