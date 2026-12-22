@@ -174,7 +174,9 @@ test('the poll starts on the waiting screen with a cacheable public state', asyn
     const response = await call(h.state);
     assert.equal(response.status, 200);
     assert.equal(response.headers['cache-control'], 'public, max-age=0, s-maxage=1, stale-while-revalidate=1');
-    assert.deepEqual(response.body, {
+    const { runId, ...rest } = response.body;
+    assert.equal(run ? typeof runId : runId, run ? 'string' : null);
+    assert.deepEqual(rest, {
       questionId: null, status: 'closed', revealed: false, question: null, position: { index: 0, total: 6 }, results: null, ended: false,
     });
   }

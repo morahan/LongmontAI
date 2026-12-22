@@ -26,6 +26,7 @@ export interface PollResults {
 }
 
 export interface PollState {
+  runId: string | null;
   questionId: string | null;
   status: 'open' | 'closed';
   revealed: boolean;

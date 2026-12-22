@@ -135,6 +135,8 @@ export function publicSnapshot(live, nowMs) {
   const { state, run } = live;
   const question = run ? findQuestion(state.questionId) : null;
   return {
+    // Phones key their saved answers by run, so last meetup's answer never shows as this one's.
+    runId: run?.id ?? null,
     questionId: question?.id ?? null,
     status: effectiveStatus(live, nowMs),
     revealed: question ? state.revealed : false,

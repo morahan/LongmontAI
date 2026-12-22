@@ -162,13 +162,16 @@ export default function Poll() {
   }
 
   const results = justVoted?.questionId === question.id ? justVoted.results : state.results;
+  const voteKey = `${state.runId}:${question.id}`;
   // No ballots at all means the host cleared this question, so an old local answer no longer counts.
-  const myVote = results.voters > 0 ? savedVotes[question.id] ?? null : null;
+  const myVote = results.voters > 0 ? savedVotes[voteKey] ?? null : null;
   const isOpen = state.status === 'open';
   const showBallot = isOpen && (!myVote || editing === question.id);
 
   const onSubmitted = (optionIds: string[], fresh: Results) => {
-    const next = { ...savedVotes, [question.id]: optionIds };
+    // Answers from earlier runs are dropped, so the phone keeps only this meetup's.
+    const thisRun = Object.entries(savedVotes).filter(([key]) => key.startsWith(`${state.runId}:`));
+    const next = { ...Object.fromEntries(thisRun), [voteKey]: optionIds };
     storeSavedVotes(next);
     setSavedVotes(next);
     setEditing(null);
