@@ -38,6 +38,12 @@ pbpaste | vercel env add POLL_HOST_SECRET production --sensitive --scope morahan
 
 Redeploy after adding or changing it.
 
+The current code is saved in the host Mac's login Keychain as the item `longmontai-poll-host`. To copy it for the `/poll/host` sign-in:
+
+```sh
+security find-generic-password -s longmontai-poll-host -w | pbcopy
+```
+
 ## Host sign-in
 
 On `/poll/host`, enter the host code once. The server compares it in constant time. It then sets an `HttpOnly`, `Secure`, `SameSite=Strict` cookie, signed with a key derived from the secret, that lasts 12 hours. Every host request checks that cookie.
@@ -49,7 +55,7 @@ Wrong codes are rate-limited at 10 per 15 minutes per address. The correct code 
 The same API accepts `Authorization: Bearer $POLL_HOST_SECRET`:
 
 ```sh
-export POLL_HOST_SECRET=...            # from your password manager
+export POLL_HOST_SECRET="$(security find-generic-password -s longmontai-poll-host -w)"
 node scripts/poll-host.mjs status      # current question and results
 node scripts/poll-host.mjs open 1      # open question 1
 node scripts/poll-host.mjs reveal      # toggle live results on phones
