@@ -118,6 +118,7 @@ function Ballot({ question, myVote, onSaved, onClosed }: BallotProps) {
     <form className="poll-ballot" onSubmit={(event) => event.preventDefault()}>
       <fieldset>
         <legend className="poll-prompt">{question.prompt}</legend>
+        {question.subtitle && <p className="poll-subtitle">{question.subtitle}</p>}
         <p className="poll-muted poll-ballot__hint">
           {single ? 'Pick one, from doom to abundance.' : 'Pick all that apply.'}
         </p>
@@ -240,6 +241,7 @@ export default function Poll() {
       ) : (
         <div className="poll-after">
           <h2 className="poll-prompt">{question.prompt}</h2>
+          {question.subtitle && <p className="poll-subtitle">{question.subtitle}</p>}
           <p className="poll-after__status" aria-live="polite">
             Voting closed. Final results:
           </p>

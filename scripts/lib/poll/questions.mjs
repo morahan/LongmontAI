@@ -78,6 +78,7 @@ export const POLL_QUESTIONS = deepFreeze([
   {
     id: 'q6',
     prompt: 'How can I improve the meetups?',
+    subtitle: 'Or what did you enjoy about the meetups?',
     kind: 'multi',
     options: [
       option('more-demos', 'More demos'),

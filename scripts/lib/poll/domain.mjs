@@ -172,7 +172,7 @@ export function runSummary(run) {
     endedAt: run.endedAt,
     questions: POLL_QUESTIONS.filter((question) => run.records[question.id]).map((question) => {
       const { voters, counts, closedAt } = run.records[question.id];
-      return { id: question.id, prompt: question.prompt, kind: question.kind, options: question.options, results: { voters, counts }, closedAt };
+      return { ...question, results: { voters, counts }, closedAt };
     }),
   };
 }

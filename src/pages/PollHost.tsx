@@ -127,6 +127,7 @@ function EndedRun({ state }: { state: HostState }) {
             <li key={question.id}>
               <p className="poll-subhead">Question {question.id.slice(1)} · closed {formatPollTime(question.closedAt ?? 0)}</p>
               <h2 className="poll-run__prompt">{question.prompt}</h2>
+              {question.subtitle && <p className="poll-subtitle">{question.subtitle}</p>}
               <PollResults question={question} results={question.results} />
             </li>
           ))}
@@ -235,6 +236,7 @@ export default function PollHost() {
         <div className="poll-host__stage">
           <div className="poll-host__main">
             <h1 id="poll-host-title" className="poll-host__prompt">{current.prompt}</h1>
+            {current.subtitle && <p className="poll-subtitle">{current.subtitle}</p>}
             <PollResults question={current} results={current.results} size="stage" />
           </div>
           <JoinTile />

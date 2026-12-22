@@ -13,6 +13,7 @@ export interface PollOption {
 export interface PollQuestion {
   id: string;
   prompt: string;
+  subtitle?: string;
   kind: QuestionKind;
   options: PollOption[];
 }

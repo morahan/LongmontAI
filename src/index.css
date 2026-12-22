@@ -7547,6 +7547,24 @@ main .container > .poll-host {
   margin-bottom: 0;
 }
 
+.poll-subtitle {
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+
+.poll-host__stage .poll-subtitle {
+  margin-bottom: 1.5rem;
+  color: var(--text-secondary);
+  font-size: clamp(1.2rem, 2vw, 2rem);
+}
+
+.poll-host__prompt:has(+ .poll-subtitle),
+.poll-run__prompt:has(+ .poll-subtitle) {
+  margin-bottom: 0.4rem;
+}
+
 .poll-join {
   display: flex;
   flex-direction: column;

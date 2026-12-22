@@ -21,6 +21,7 @@ function RunRecord({ run }: { run: RecordedRun }) {
             <li key={question.id}>
               <p className="poll-subhead">Question {question.id.slice(1)} · closed {formatPollTime(question.closedAt)}</p>
               <h3 className="poll-run__prompt">{question.prompt}</h3>
+              {question.subtitle && <p className="poll-subtitle">{question.subtitle}</p>}
               <PollResults question={question} results={question.results} />
             </li>
           ))}
