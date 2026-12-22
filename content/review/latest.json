@@ -284,6 +284,15 @@
           "publishedAt": "2026-09-28T00:00:00.000Z"
         },
         {
+          "id": "35efe0a4fe81abd3a027731b7ffbf94ce22872823af053016166b166d6eae4e4",
+          "sourceId": "openai",
+          "category": "model",
+          "kind": "dated-official-entry",
+          "name": "GPT-6.2",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "publishedAt": "2026-12-21T00:00:00.000Z"
+        },
+        {
           "id": "3a4e01ab00199464fa033725a6a0ead85612f68c7a567ba51d9310d64acab89c",
           "sourceId": "openai",
           "category": "model",
@@ -1067,6 +1076,15 @@
           "publishedAt": "2025-08-07T10:00:00.000Z"
         },
         {
+          "id": "c9a04618858d85ab6b360906ac46d9f8accaf0ac1dd494b628099ebc076c0c2d",
+          "sourceId": "openai",
+          "category": "model",
+          "kind": "dated-official-entry",
+          "name": "GPT-6.3",
+          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+          "publishedAt": "2026-12-21T00:00:00.000Z"
+        },
+        {
           "id": "ca90ed2a56c51e1684af1946364283d9cbd160e526612f59e4e2b435df080189",
           "sourceId": "openai",
           "category": "model",
@@ -1365,6 +1383,15 @@
           "publishedAt": null
         },
         {
+          "id": "4bda05cf4146102fc8d5504c14feb77a3505fe395012bd68afcb474b7a2f5994",
+          "sourceId": "anthropic",
+          "category": "model",
+          "kind": "undated-detection",
+          "name": "Claude Opus 5.6",
+          "url": "https://www.anthropic.com/news",
+          "publishedAt": null
+        },
+        {
           "id": "5b8cf4eaea9fb971a9a88449eb4e911adc79467dc21131f0ade7fb888d3a5942",
           "sourceId": "anthropic",
           "category": "model",
@@ -1469,6 +1496,15 @@
           "category": "model",
           "kind": "undated-detection",
           "name": "Claude Opus 5.5",
+          "url": "https://www.anthropic.com/news",
+          "publishedAt": null
+        },
+        {
+          "id": "ff81edae7fb6498ebace13ac3479e9c6f785817225bb66ba3b40074695fbc263",
+          "sourceId": "anthropic",
+          "category": "model",
+          "kind": "undated-detection",
+          "name": "Claude Sonnet 5.6",
           "url": "https://www.anthropic.com/news",
           "publishedAt": null
         }
@@ -1832,6 +1868,15 @@
           "publishedAt": null
         },
         {
+          "id": "1189490eb564a6fd451fdeb6506060edc10000a835c3c0db51226b4995f5e8e0",
+          "sourceId": "hugging-face",
+          "category": "model",
+          "kind": "undated-detection",
+          "name": "Qwen-4",
+          "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=100",
+          "publishedAt": null
+        },
+        {
           "id": "3c04a2d2a98dc873b8eee2c5ac7deca8b9ffd99449f86d9f08348c031a7369bd",
           "sourceId": "hugging-face",
           "category": "model",
@@ -1894,6 +1939,15 @@
           "name": "v2.1.310",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.310",
           "publishedAt": "2026-10-23T23:39:00.000Z"
+        },
+        {
+          "id": "03139b20ce2fce5948a908b225409455f8da6d98661a4bb1229fe650482581f7",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.353",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+          "publishedAt": "2026-12-18T20:34:55.000Z"
         },
         {
           "id": "04a963981303ea5767f339c78d9f02e86b8d17bdbdcd342b355bdb8c18dd6baa",
@@ -2049,6 +2103,15 @@
           "publishedAt": "2026-11-25T01:32:14.000Z"
         },
         {
+          "id": "29c97fc4d5e9de9732e4e9fabcae74c93cd41a96c1376249ac88e5c1d63810a2",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.351",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+          "publishedAt": "2026-12-16T23:15:14.000Z"
+        },
+        {
           "id": "2d238799d8e6aae9179f57177d37b7653c217c8427dc6b836fd9ff285b2a4531",
           "sourceId": "anthropic-claude-code",
           "category": "tool",
@@ -2065,6 +2128,24 @@
           "name": "v2.1.285",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.285",
           "publishedAt": "2026-09-29T19:27:30.000Z"
+        },
+        {
+          "id": "3158ae913610c542da636cf13ed6f8dd8f51098a79239fd117067b18a4e70630",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.348",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+          "publishedAt": "2026-12-15T20:07:02.000Z"
+        },
+        {
+          "id": "347d0e005fafc3f46a48b82caea43a5298ab59f6dd9e462c0fa5cf91bd5a24a3",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.354",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+          "publishedAt": "2026-12-21T19:35:06.000Z"
         },
         {
           "id": "34c9c995828bf16d3d8f6af0d63df6df75f54916aa0ec0dd1a41df850668efb7",
@@ -2274,6 +2355,15 @@
           "publishedAt": "2026-08-28T18:19:32.000Z"
         },
         {
+          "id": "8464932d6d9f055d0cf4a39efc42f43bd45e5db5ad4ed1265359fcc49753f207",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.349",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+          "publishedAt": "2026-12-16T18:15:07.000Z"
+        },
+        {
           "id": "84d200cb1487c1a7397bd8d38efab2fa2d8b211be6131dba3969050d45639be7",
           "sourceId": "anthropic-claude-code",
           "category": "tool",
@@ -2301,6 +2391,15 @@
           "publishedAt": "2026-12-10T22:04:55.000Z"
         },
         {
+          "id": "888cc5b69bb42a397b1f6f578f12b0de618a47bdc44fa287ec917ffbc76bfd8c",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.350",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+          "publishedAt": "2026-12-16T19:45:09.000Z"
+        },
+        {
           "id": "8db1024440459ce95588a1c4bf94673112f17993087d9c8047274e14effaa6bb",
           "sourceId": "anthropic-claude-code",
           "category": "tool",
@@ -2308,6 +2407,15 @@
           "name": "v2.1.247",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.247",
           "publishedAt": "2026-08-26T23:06:39.000Z"
+        },
+        {
+          "id": "8f9e033697e7d9516cdf9a27814c905b8902d1feb0545ebd3fa7701e5035c609",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.352",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+          "publishedAt": "2026-12-17T18:35:15.000Z"
         },
         {
           "id": "9780b51abec7eb87d664367097aa2d5979c12e1a937dbe5e0a2c050382300d9e",
@@ -2499,6 +2607,15 @@
           "publishedAt": "2026-11-19T22:14:41.000Z"
         },
         {
+          "id": "dbe6707afbfc489e5e18cb0396e69e05b70468a9fc4c62673ae10ee6976bbc0a",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.355",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+          "publishedAt": "2026-12-22T05:55:45.000Z"
+        },
+        {
           "id": "dff16f7c5845e5095886c6a1edc75b388fb173e6c0907d86d01a391a1b0d0176",
           "sourceId": "anthropic-claude-code",
           "category": "tool",
@@ -2641,6 +2758,7 @@
         "0de019b7eac7519a331471b6a33d0e344f505b73c597a451b2a93b62a1274cc3",
         "0e91fa8650bd10c0efc4d57668cffe2865d6561bac5fd50d2bfd2cb98298d5dc",
         "1141c6a8bbb15b30e65b69951706075f6dab1ea4697a796b6c5c56140eb2434a",
+        "1189490eb564a6fd451fdeb6506060edc10000a835c3c0db51226b4995f5e8e0",
         "13281e79887d5e8381b1f1111d1fea955539e01231a854adee73aa7b7d8a66ec",
         "14ca8488f98970d39c25c9078e790df52fa96663f7a28adce57a2a9eaa317c7a",
         "17d810e0625b2742a09a59d5f7381d4c2ac57e06ff16c1e63f8bc4734cc99d4c",
@@ -2664,6 +2782,7 @@
         "2ff93beeda010c6ba63371645790369a8cdb1f442d8be8765e7f16364d811bdd",
         "32e9987a44828c973e813495e86bdc6ab4e12266886904022e62dcde9e409354",
         "34f7d1b6d34bec8aae9ceaac5908663af2ee3d8c698a43a8ffb2db39f9f102fd",
+        "35efe0a4fe81abd3a027731b7ffbf94ce22872823af053016166b166d6eae4e4",
         "3a4e01ab00199464fa033725a6a0ead85612f68c7a567ba51d9310d64acab89c",
         "3b34204cb4e595d8ab002711f842d4e628274bbdca5fe4d74250e3e1a04ffef6",
         "3bbbefc1edb70719a4d456945bfd1bccb8e80c3df18be0fdaaacba7d53e2cc27",
@@ -2680,6 +2799,7 @@
         "49e080102462d79c510584b9e0c145cc61400d68b88e045697fe7fbe226024a5",
         "4a2fce014a7790853eefd0fa144b55d52f05612e90b7d1116fa3ff5b42479327",
         "4b55c5b40ad9379fea18d074dfda68daab8ea42c9c28cbbec73d888ad6f9e9b1",
+        "4bda05cf4146102fc8d5504c14feb77a3505fe395012bd68afcb474b7a2f5994",
         "4c69761deb201dd224055ea5e9b056a3156ea4ed701e479e43eb2a4610d1dc5a",
         "4f9dfeab95f0f8c51a92399c36333c1f5bc88691b5d27ff8583d5b4c3db2506f",
         "4fbaf88faf9482996327c2599d982cdb4c359a4892bceffe5684ddb7b0f2adb3",
@@ -2785,6 +2905,7 @@
         "c7aa58a387ae51ece3d3559e784fce396f8536f7188d176e7361ae8b7e7b2fd2",
         "c7dac0e3a6a374cefe0d80c1d00a57a1d77716ec32551d54e2947da42097d5aa",
         "c916b1c938526fc8291bba546678743eb397b2fbfd45b9808926c7a3a2d42ee3",
+        "c9a04618858d85ab6b360906ac46d9f8accaf0ac1dd494b628099ebc076c0c2d",
         "c9f5c0c36402f3c6b02148b759199930f6f20ad29cf958ef0617706781c88ebd",
         "ca90ed2a56c51e1684af1946364283d9cbd160e526612f59e4e2b435df080189",
         "cd34f2f996efeeb1c8b7755db2a927fe277feefc1304678de93fc7624be9c2ec",
@@ -2815,7 +2936,8 @@
         "f4f76b0d507102c4b89bcf634d8bcffe9aabe211487b2b03ce0c4cfa8bb9108c",
         "f578c38f68dd27190d2fb3071c1bdd122005398971e16261922a978f9d274e95",
         "f743e3360d87766000262c579483d5ee717541987c631f5cc96a084f2416f400",
-        "f9788872136871c3a1071fa3295b12de00456599c3294d839705d1deddc84e33"
+        "f9788872136871c3a1071fa3295b12de00456599c3294d839705d1deddc84e33",
+        "ff81edae7fb6498ebace13ac3479e9c6f785817225bb66ba3b40074695fbc263"
       ],
       "reason": "Source observations only; editorial verification required. No observed change is not proof of no releases."
     },
@@ -2841,6 +2963,7 @@
         "0de019b7eac7519a331471b6a33d0e344f505b73c597a451b2a93b62a1274cc3",
         "0e91fa8650bd10c0efc4d57668cffe2865d6561bac5fd50d2bfd2cb98298d5dc",
         "1141c6a8bbb15b30e65b69951706075f6dab1ea4697a796b6c5c56140eb2434a",
+        "1189490eb564a6fd451fdeb6506060edc10000a835c3c0db51226b4995f5e8e0",
         "13281e79887d5e8381b1f1111d1fea955539e01231a854adee73aa7b7d8a66ec",
         "14ca8488f98970d39c25c9078e790df52fa96663f7a28adce57a2a9eaa317c7a",
         "17d810e0625b2742a09a59d5f7381d4c2ac57e06ff16c1e63f8bc4734cc99d4c",
@@ -2864,6 +2987,7 @@
         "2ff93beeda010c6ba63371645790369a8cdb1f442d8be8765e7f16364d811bdd",
         "32e9987a44828c973e813495e86bdc6ab4e12266886904022e62dcde9e409354",
         "34f7d1b6d34bec8aae9ceaac5908663af2ee3d8c698a43a8ffb2db39f9f102fd",
+        "35efe0a4fe81abd3a027731b7ffbf94ce22872823af053016166b166d6eae4e4",
         "3a4e01ab00199464fa033725a6a0ead85612f68c7a567ba51d9310d64acab89c",
         "3b34204cb4e595d8ab002711f842d4e628274bbdca5fe4d74250e3e1a04ffef6",
         "3bbbefc1edb70719a4d456945bfd1bccb8e80c3df18be0fdaaacba7d53e2cc27",
@@ -2880,6 +3004,7 @@
         "49e080102462d79c510584b9e0c145cc61400d68b88e045697fe7fbe226024a5",
         "4a2fce014a7790853eefd0fa144b55d52f05612e90b7d1116fa3ff5b42479327",
         "4b55c5b40ad9379fea18d074dfda68daab8ea42c9c28cbbec73d888ad6f9e9b1",
+        "4bda05cf4146102fc8d5504c14feb77a3505fe395012bd68afcb474b7a2f5994",
         "4c69761deb201dd224055ea5e9b056a3156ea4ed701e479e43eb2a4610d1dc5a",
         "4f9dfeab95f0f8c51a92399c36333c1f5bc88691b5d27ff8583d5b4c3db2506f",
         "4fbaf88faf9482996327c2599d982cdb4c359a4892bceffe5684ddb7b0f2adb3",
@@ -2985,6 +3110,7 @@
         "c7aa58a387ae51ece3d3559e784fce396f8536f7188d176e7361ae8b7e7b2fd2",
         "c7dac0e3a6a374cefe0d80c1d00a57a1d77716ec32551d54e2947da42097d5aa",
         "c916b1c938526fc8291bba546678743eb397b2fbfd45b9808926c7a3a2d42ee3",
+        "c9a04618858d85ab6b360906ac46d9f8accaf0ac1dd494b628099ebc076c0c2d",
         "c9f5c0c36402f3c6b02148b759199930f6f20ad29cf958ef0617706781c88ebd",
         "ca90ed2a56c51e1684af1946364283d9cbd160e526612f59e4e2b435df080189",
         "cd34f2f996efeeb1c8b7755db2a927fe277feefc1304678de93fc7624be9c2ec",
@@ -3015,7 +3141,8 @@
         "f4f76b0d507102c4b89bcf634d8bcffe9aabe211487b2b03ce0c4cfa8bb9108c",
         "f578c38f68dd27190d2fb3071c1bdd122005398971e16261922a978f9d274e95",
         "f743e3360d87766000262c579483d5ee717541987c631f5cc96a084f2416f400",
-        "f9788872136871c3a1071fa3295b12de00456599c3294d839705d1deddc84e33"
+        "f9788872136871c3a1071fa3295b12de00456599c3294d839705d1deddc84e33",
+        "ff81edae7fb6498ebace13ac3479e9c6f785817225bb66ba3b40074695fbc263"
       ],
       "reason": "No reviewed benchmark adapter; never infer scores or comparability."
     },
@@ -3028,6 +3155,7 @@
         "011b9aa0a220ddb4cedf983b6a9358df34b339747a2989f1916343ea84017ce3",
         "01608de3e23a883eb412d0ba48923e0ae9418aa8301d6e04b182c64334579305",
         "02126db8058969f4a9f2dd81a8387d9d5a315c3b70e58c7cbf64cf36bd4b20f3",
+        "03139b20ce2fce5948a908b225409455f8da6d98661a4bb1229fe650482581f7",
         "038ab2efa65b11100b891e04b3abaceeb25debc13c41449743ffc9439ecf8c7b",
         "03ac302afbf40beb452e299d8b0ee2e5dea8bad97aaf83271c79a153022232f1",
         "04a963981303ea5767f339c78d9f02e86b8d17bdbdcd342b355bdb8c18dd6baa",
@@ -3053,6 +3181,7 @@
         "0e91fa8650bd10c0efc4d57668cffe2865d6561bac5fd50d2bfd2cb98298d5dc",
         "1024a7b542fad96120d88a7a1e455bdd19c2eeda1db48983e1db8d87b906f248",
         "1141c6a8bbb15b30e65b69951706075f6dab1ea4697a796b6c5c56140eb2434a",
+        "1189490eb564a6fd451fdeb6506060edc10000a835c3c0db51226b4995f5e8e0",
         "13281e79887d5e8381b1f1111d1fea955539e01231a854adee73aa7b7d8a66ec",
         "14ca8488f98970d39c25c9078e790df52fa96663f7a28adce57a2a9eaa317c7a",
         "17d810e0625b2742a09a59d5f7381d4c2ac57e06ff16c1e63f8bc4734cc99d4c",
@@ -3075,6 +3204,7 @@
         "275ddc924c1461083aa7a49bfe3c1f40b8b72f629eb097187b39d6e0535730b7",
         "2924c04ea4c8c046c1208dcd0a7aa8ce21205246b6c5400786c49a4fe67c437f",
         "297e0bb48c79436594433e0c2e882d65c335f93f65983487d8f8ab540e82b194",
+        "29c97fc4d5e9de9732e4e9fabcae74c93cd41a96c1376249ac88e5c1d63810a2",
         "2c2dc47f8fe15c18632b23785992ab282761221c131c1013f9503d379aef561b",
         "2c580a9c667738bb68660e46c5c88dac4b08e77b186c6d3d889f9f2d4d9ffc97",
         "2d238799d8e6aae9179f57177d37b7653c217c8427dc6b836fd9ff285b2a4531",
@@ -3082,9 +3212,12 @@
         "2ece05587a0f40f5e6f50b41c6c5c94386854dd24ac613bf0f5fcf6c8d2c9a9e",
         "2ff93beeda010c6ba63371645790369a8cdb1f442d8be8765e7f16364d811bdd",
         "31524257ed6a85e90d9b3860511003576dfbde652b79859ef3a2b203af9e7703",
+        "3158ae913610c542da636cf13ed6f8dd8f51098a79239fd117067b18a4e70630",
         "32e9987a44828c973e813495e86bdc6ab4e12266886904022e62dcde9e409354",
+        "347d0e005fafc3f46a48b82caea43a5298ab59f6dd9e462c0fa5cf91bd5a24a3",
         "34c9c995828bf16d3d8f6af0d63df6df75f54916aa0ec0dd1a41df850668efb7",
         "34f7d1b6d34bec8aae9ceaac5908663af2ee3d8c698a43a8ffb2db39f9f102fd",
+        "35efe0a4fe81abd3a027731b7ffbf94ce22872823af053016166b166d6eae4e4",
         "3a4e01ab00199464fa033725a6a0ead85612f68c7a567ba51d9310d64acab89c",
         "3afa1f4785b0727aa67044d6da8f500876499090cd29c97c78a598b6f3191c5c",
         "3b34204cb4e595d8ab002711f842d4e628274bbdca5fe4d74250e3e1a04ffef6",
@@ -3109,6 +3242,7 @@
         "49e080102462d79c510584b9e0c145cc61400d68b88e045697fe7fbe226024a5",
         "4a2fce014a7790853eefd0fa144b55d52f05612e90b7d1116fa3ff5b42479327",
         "4b55c5b40ad9379fea18d074dfda68daab8ea42c9c28cbbec73d888ad6f9e9b1",
+        "4bda05cf4146102fc8d5504c14feb77a3505fe395012bd68afcb474b7a2f5994",
         "4c69761deb201dd224055ea5e9b056a3156ea4ed701e479e43eb2a4610d1dc5a",
         "4f9dfeab95f0f8c51a92399c36333c1f5bc88691b5d27ff8583d5b4c3db2506f",
         "4fbaf88faf9482996327c2599d982cdb4c359a4892bceffe5684ddb7b0f2adb3",
@@ -3173,6 +3307,7 @@
         "839e67ba4e5702fc4ad8b518c3b4c4be9389524343372f0b52fba733efcb79e8",
         "843439a9381a53fdb47a43af595c43d8a982c407c5616fc453cb4bd41f55f0cc",
         "845e1d5090c88f0f238eddbbbac7126e699a2749c9922cbdaeeebe8f83b87b2f",
+        "8464932d6d9f055d0cf4a39efc42f43bd45e5db5ad4ed1265359fcc49753f207",
         "84d200cb1487c1a7397bd8d38efab2fa2d8b211be6131dba3969050d45639be7",
         "854e141c266a3c7afbbaf1fbae91e500fba1b15349bd06bfb72d136d7f7ed7a5",
         "8556d1b885cbc3fc595cf52f0bcb99292bbcf7c39505e89ccf402d0c0651f710",
@@ -3180,6 +3315,7 @@
         "867bed0c0350a78290dec666f25bad785f1de8e58f5c5b3666b3e97a4ca18a71",
         "8850ba1e0399291c93625f01c8d950b463e0d8b81c87cbfe10ca88daf0229daa",
         "886b17796f7dd2196d1446f39dcd6238914230297d50eb1e8fd9ac61ca56d55b",
+        "888cc5b69bb42a397b1f6f578f12b0de618a47bdc44fa287ec917ffbc76bfd8c",
         "89bbc9bc6f4af8a13d148f27012dee36eca0fd22ac4cec92a854e53a73cc75a5",
         "89d46cd790ce8aff7f50cf24147793924460f828cd70d7fca2c4a865538fe9c7",
         "8a02711e2a7f90529ad43aa9e3d3179c5ac0abdaa948d99db3951e2247052d87",
@@ -3189,6 +3325,7 @@
         "8d5d3411bd1b5a6c42b0dcdaeb93536f65cae0eb4e5a65cb8a868789f83dc71a",
         "8db1024440459ce95588a1c4bf94673112f17993087d9c8047274e14effaa6bb",
         "8f06eb90480281878aa1b6456b60721046aea9a5cd2ead7d0acb3cd475edf6bf",
+        "8f9e033697e7d9516cdf9a27814c905b8902d1feb0545ebd3fa7701e5035c609",
         "8fc4e2e1931d986627254fc97b4a1475168a870b39cdb38af045afb865af82ce",
         "92c9c09d1222229f5de1ef5e517cae4b11cdf0cbcd6d3de016a2d34320beed09",
         "945214e71cb818037403db4ac0ff5577981153e79d441ffbaaa50b0b827379b4",
@@ -3248,6 +3385,7 @@
         "c7aa58a387ae51ece3d3559e784fce396f8536f7188d176e7361ae8b7e7b2fd2",
         "c7dac0e3a6a374cefe0d80c1d00a57a1d77716ec32551d54e2947da42097d5aa",
         "c916b1c938526fc8291bba546678743eb397b2fbfd45b9808926c7a3a2d42ee3",
+        "c9a04618858d85ab6b360906ac46d9f8accaf0ac1dd494b628099ebc076c0c2d",
         "c9f5c0c36402f3c6b02148b759199930f6f20ad29cf958ef0617706781c88ebd",
         "ca90ed2a56c51e1684af1946364283d9cbd160e526612f59e4e2b435df080189",
         "cb1887b3a39aff9fd6229faa98a705cba4b336967fc1cc2f9104a0e379011dbe",
@@ -3265,6 +3403,7 @@
         "d877e9876aa475fa8c646c51f44981d9e68e38cca012ae17bd4108f7f348bd83",
         "d8b75c65c4859c3b1751907c8079747510ef49c1ae25b8e7a8e1fdd3bcffd621",
         "d938cc876930fe6a510bae4149cc5d669e4f869303906da92b5d6ccc6e388e0b",
+        "dbe6707afbfc489e5e18cb0396e69e05b70468a9fc4c62673ae10ee6976bbc0a",
         "df58d5df068b0b37bdbe035cdf1a1a0e0d70326dc2d4ed2b5242efb52a07c9dd",
         "dfadc881fd23bcb0b1c479911a1e2e7f0b3ba9e40e96cd698371bda73b5a9185",
         "dff16f7c5845e5095886c6a1edc75b388fb173e6c0907d86d01a391a1b0d0176",
@@ -3296,6 +3435,7 @@
         "fb773ca1a109ad7d02a558e0a87cb402269e8320a999117518b9d43056b98a9c",
         "fe619faa3457d25d11feb736b1f06a405ce2b17408d0a71db8b1daa6883fcf9c",
         "fedaf78914d4c2e9c1a8df3f7e1cf598ab57670719d599b42f37d65064ff5b76",
+        "ff81edae7fb6498ebace13ac3479e9c6f785817225bb66ba3b40074695fbc263",
         "ff9a91ea729d2a5f165919e17d55231c52687fc8d56967a574bde16c039cd6a6"
       ],
       "reason": "Source observations only; editorial verification required. No observed change is not proof of no releases."
@@ -3322,6 +3462,7 @@
         "0de019b7eac7519a331471b6a33d0e344f505b73c597a451b2a93b62a1274cc3",
         "0e91fa8650bd10c0efc4d57668cffe2865d6561bac5fd50d2bfd2cb98298d5dc",
         "1141c6a8bbb15b30e65b69951706075f6dab1ea4697a796b6c5c56140eb2434a",
+        "1189490eb564a6fd451fdeb6506060edc10000a835c3c0db51226b4995f5e8e0",
         "13281e79887d5e8381b1f1111d1fea955539e01231a854adee73aa7b7d8a66ec",
         "14ca8488f98970d39c25c9078e790df52fa96663f7a28adce57a2a9eaa317c7a",
         "17d810e0625b2742a09a59d5f7381d4c2ac57e06ff16c1e63f8bc4734cc99d4c",
@@ -3345,6 +3486,7 @@
         "2ff93beeda010c6ba63371645790369a8cdb1f442d8be8765e7f16364d811bdd",
         "32e9987a44828c973e813495e86bdc6ab4e12266886904022e62dcde9e409354",
         "34f7d1b6d34bec8aae9ceaac5908663af2ee3d8c698a43a8ffb2db39f9f102fd",
+        "35efe0a4fe81abd3a027731b7ffbf94ce22872823af053016166b166d6eae4e4",
         "3a4e01ab00199464fa033725a6a0ead85612f68c7a567ba51d9310d64acab89c",
         "3b34204cb4e595d8ab002711f842d4e628274bbdca5fe4d74250e3e1a04ffef6",
         "3bbbefc1edb70719a4d456945bfd1bccb8e80c3df18be0fdaaacba7d53e2cc27",
@@ -3361,6 +3503,7 @@
         "49e080102462d79c510584b9e0c145cc61400d68b88e045697fe7fbe226024a5",
         "4a2fce014a7790853eefd0fa144b55d52f05612e90b7d1116fa3ff5b42479327",
         "4b55c5b40ad9379fea18d074dfda68daab8ea42c9c28cbbec73d888ad6f9e9b1",
+        "4bda05cf4146102fc8d5504c14feb77a3505fe395012bd68afcb474b7a2f5994",
         "4c69761deb201dd224055ea5e9b056a3156ea4ed701e479e43eb2a4610d1dc5a",
         "4f9dfeab95f0f8c51a92399c36333c1f5bc88691b5d27ff8583d5b4c3db2506f",
         "4fbaf88faf9482996327c2599d982cdb4c359a4892bceffe5684ddb7b0f2adb3",
@@ -3466,6 +3609,7 @@
         "c7aa58a387ae51ece3d3559e784fce396f8536f7188d176e7361ae8b7e7b2fd2",
         "c7dac0e3a6a374cefe0d80c1d00a57a1d77716ec32551d54e2947da42097d5aa",
         "c916b1c938526fc8291bba546678743eb397b2fbfd45b9808926c7a3a2d42ee3",
+        "c9a04618858d85ab6b360906ac46d9f8accaf0ac1dd494b628099ebc076c0c2d",
         "c9f5c0c36402f3c6b02148b759199930f6f20ad29cf958ef0617706781c88ebd",
         "ca90ed2a56c51e1684af1946364283d9cbd160e526612f59e4e2b435df080189",
         "cd34f2f996efeeb1c8b7755db2a927fe277feefc1304678de93fc7624be9c2ec",
@@ -3496,7 +3640,8 @@
         "f4f76b0d507102c4b89bcf634d8bcffe9aabe211487b2b03ce0c4cfa8bb9108c",
         "f578c38f68dd27190d2fb3071c1bdd122005398971e16261922a978f9d274e95",
         "f743e3360d87766000262c579483d5ee717541987c631f5cc96a084f2416f400",
-        "f9788872136871c3a1071fa3295b12de00456599c3294d839705d1deddc84e33"
+        "f9788872136871c3a1071fa3295b12de00456599c3294d839705d1deddc84e33",
+        "ff81edae7fb6498ebace13ac3479e9c6f785817225bb66ba3b40074695fbc263"
       ],
       "reason": "Source observations only; editorial verification required. No observed change is not proof of no releases."
     },
@@ -3522,6 +3667,7 @@
         "0de019b7eac7519a331471b6a33d0e344f505b73c597a451b2a93b62a1274cc3",
         "0e91fa8650bd10c0efc4d57668cffe2865d6561bac5fd50d2bfd2cb98298d5dc",
         "1141c6a8bbb15b30e65b69951706075f6dab1ea4697a796b6c5c56140eb2434a",
+        "1189490eb564a6fd451fdeb6506060edc10000a835c3c0db51226b4995f5e8e0",
         "13281e79887d5e8381b1f1111d1fea955539e01231a854adee73aa7b7d8a66ec",
         "14ca8488f98970d39c25c9078e790df52fa96663f7a28adce57a2a9eaa317c7a",
         "17d810e0625b2742a09a59d5f7381d4c2ac57e06ff16c1e63f8bc4734cc99d4c",
@@ -3545,6 +3691,7 @@
         "2ff93beeda010c6ba63371645790369a8cdb1f442d8be8765e7f16364d811bdd",
         "32e9987a44828c973e813495e86bdc6ab4e12266886904022e62dcde9e409354",
         "34f7d1b6d34bec8aae9ceaac5908663af2ee3d8c698a43a8ffb2db39f9f102fd",
+        "35efe0a4fe81abd3a027731b7ffbf94ce22872823af053016166b166d6eae4e4",
         "3a4e01ab00199464fa033725a6a0ead85612f68c7a567ba51d9310d64acab89c",
         "3b34204cb4e595d8ab002711f842d4e628274bbdca5fe4d74250e3e1a04ffef6",
         "3bbbefc1edb70719a4d456945bfd1bccb8e80c3df18be0fdaaacba7d53e2cc27",
@@ -3561,6 +3708,7 @@
         "49e080102462d79c510584b9e0c145cc61400d68b88e045697fe7fbe226024a5",
         "4a2fce014a7790853eefd0fa144b55d52f05612e90b7d1116fa3ff5b42479327",
         "4b55c5b40ad9379fea18d074dfda68daab8ea42c9c28cbbec73d888ad6f9e9b1",
+        "4bda05cf4146102fc8d5504c14feb77a3505fe395012bd68afcb474b7a2f5994",
         "4c69761deb201dd224055ea5e9b056a3156ea4ed701e479e43eb2a4610d1dc5a",
         "4f9dfeab95f0f8c51a92399c36333c1f5bc88691b5d27ff8583d5b4c3db2506f",
         "4fbaf88faf9482996327c2599d982cdb4c359a4892bceffe5684ddb7b0f2adb3",
@@ -3666,6 +3814,7 @@
         "c7aa58a387ae51ece3d3559e784fce396f8536f7188d176e7361ae8b7e7b2fd2",
         "c7dac0e3a6a374cefe0d80c1d00a57a1d77716ec32551d54e2947da42097d5aa",
         "c916b1c938526fc8291bba546678743eb397b2fbfd45b9808926c7a3a2d42ee3",
+        "c9a04618858d85ab6b360906ac46d9f8accaf0ac1dd494b628099ebc076c0c2d",
         "c9f5c0c36402f3c6b02148b759199930f6f20ad29cf958ef0617706781c88ebd",
         "ca90ed2a56c51e1684af1946364283d9cbd160e526612f59e4e2b435df080189",
         "cd34f2f996efeeb1c8b7755db2a927fe277feefc1304678de93fc7624be9c2ec",
@@ -3696,7 +3845,8 @@
         "f4f76b0d507102c4b89bcf634d8bcffe9aabe211487b2b03ce0c4cfa8bb9108c",
         "f578c38f68dd27190d2fb3071c1bdd122005398971e16261922a978f9d274e95",
         "f743e3360d87766000262c579483d5ee717541987c631f5cc96a084f2416f400",
-        "f9788872136871c3a1071fa3295b12de00456599c3294d839705d1deddc84e33"
+        "f9788872136871c3a1071fa3295b12de00456599c3294d839705d1deddc84e33",
+        "ff81edae7fb6498ebace13ac3479e9c6f785817225bb66ba3b40074695fbc263"
       ],
       "reason": "Source observations only; editorial verification required. No observed change is not proof of no releases."
     }

@@ -2168,6 +2168,635 @@
       "reason": "Voice and text computer-use interface in the ChatGPT Mac app. Speed claims are OpenAI-reported."
     },
     {
+      "id": "claude-opus-5-6",
+      "phrase": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "releaseDate": "2026-12-21",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "category": "base",
+      "priorities": [
+        "frontier"
+      ],
+      "availability": "Paid Claude plans and API, including Amazon Web Services, Google Cloud and Microsoft Foundry",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Anthropic's new Opus model, at the same API prices as Claude Opus 5.5. Anthropic publishes none of the Leaderboard benchmarks for it; its system card reports HLE-Diamond, not Humanity's Last Exam.",
+      "supersedes": "claude-opus-5-5",
+      "benchmarks": {
+        "inputCost": {
+          "value": 4,
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        "outputCost": {
+          "value": 20,
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "phrase": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "releaseDate": "2026-12-21",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "category": "base",
+      "priorities": [
+        "pareto"
+      ],
+      "availability": "All Claude plans, the default on the Free plan, and API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Editorial quality/cost candidate at the same API prices as Claude Sonnet 5.5; not an independently established benchmark frontier.",
+      "supersedes": "claude-sonnet-5-5",
+      "benchmarks": {
+        "inputCost": {
+          "value": 2,
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        "outputCost": {
+          "value": 10,
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      }
+    },
+    {
+      "id": "gpt-ada",
+      "phrase": "GPT-Ada",
+      "provider": "OpenAI",
+      "releaseDate": "2026-12-21",
+      "sourceUrl": "https://openai.com/index/voyager",
+      "category": "base",
+      "priorities": [
+        "frontier"
+      ],
+      "availability": "Selected OpenAI Voyager partners, in Codex, the API and partner platforms",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "First model in OpenAI's Voyager program for partner companies and research organizations. Benchmark claims are OpenAI-reported.",
+      "benchmarks": {
+        "gpqaDiamond": {
+          "value": 96.97,
+          "note": "no tools; best result across efforts, without production safeguards",
+          "sourceUrl": "https://deploymentsafety.openai.com/gpt-ada"
+        }
+      }
+    },
+    {
+      "id": "gpt-6-2-cyber",
+      "phrase": "GPT-6.2 Cyber",
+      "provider": "OpenAI",
+      "releaseDate": "2026-12-21",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "category": "base",
+      "priorities": [],
+      "availability": "Select Daybreak Red customers, including through Amazon Bedrock",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Security-research model for finding exploits and patching them, restricted to select customers.",
+      "supersedes": "gpt-6-cyber"
+    },
+    {
+      "id": "gpt-live-1-2",
+      "phrase": "GPT-Live-1.2",
+      "provider": "OpenAI",
+      "releaseDate": "2026-12-18",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+      "category": "audio",
+      "priorities": [],
+      "availability": "Default voice model for ChatGPT Plus, Pro, Business and Enterprise; OpenAI API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Voice model that listens, speaks and sees live video at the same time.",
+      "supersedes": "gpt-live-1-1"
+    },
+    {
+      "id": "gemini-helium",
+      "phrase": "Gemini Helium",
+      "provider": "Google",
+      "releaseDate": "2026-12-18",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "category": "base",
+      "priorities": [
+        "pareto"
+      ],
+      "availability": "Gemini API, Google AI Studio, Antigravity, Gemini for business, the Gemini app and AI Mode in Search",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Fast, lower-cost Gemini model for high-volume work and coding. Google publishes none of the Leaderboard benchmarks for it.",
+      "supersedes": "gemini-4-hydrogen",
+      "benchmarks": {
+        "inputCost": {
+          "value": 1.5,
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        "outputCost": {
+          "value": 7.5,
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        }
+      }
+    },
+    {
+      "id": "gemini-titanium",
+      "phrase": "Gemini Titanium",
+      "provider": "Google",
+      "releaseDate": "2026-12-16",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "category": "base",
+      "priorities": [],
+      "availability": "Approved cybersecurity partners through the Fairwind Beacon tier",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Cyber-defense model restricted to vetted partners and critical infrastructure customers."
+    },
+    {
+      "id": "gemini-live-1",
+      "phrase": "Gemini Live 1",
+      "provider": "Google",
+      "releaseDate": "2026-12-16",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "category": "audio",
+      "priorities": [],
+      "availability": "Gemini app, Google AI Studio and the Live Interactions API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Real-time voice and video dialogue model in more than 70 languages."
+    },
+    {
+      "id": "gemini-live-duplex-1",
+      "phrase": "Gemini Live Duplex 1",
+      "provider": "Google",
+      "releaseDate": "2026-12-16",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "category": "audio",
+      "priorities": [],
+      "availability": "Google AI Studio and the Live Interactions API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Google's first full-duplex model, which listens, sees and speaks at the same time."
+    },
+    {
+      "id": "gemini-decision-2",
+      "phrase": "Gemini Decision 2",
+      "provider": "Google",
+      "releaseDate": "2026-12-15",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "category": "decision",
+      "priorities": [],
+      "availability": "Gemini Decisions API in Google AI Studio; public preview in Gemini for business",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Second Gemini decision model, returning probability scores over fixed options for text, image, audio, video and PDF.",
+      "supersedes": "gemini-decision-1"
+    },
+    {
+      "id": "lyria-4",
+      "phrase": "Lyria 4",
+      "provider": "Google DeepMind",
+      "releaseDate": "2026-12-15",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "category": "audio",
+      "priorities": [],
+      "availability": "Google Flow Music, Gemini API, Google AI Studio and the Gemini app for eligible Ultra subscribers",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Music model that plans full songs and edits individual sections and stems."
+    },
+    {
+      "id": "embeddinggemma-for-biomedicine",
+      "phrase": "EmbeddingGemma for Biomedicine",
+      "provider": "Google",
+      "releaseDate": "2026-12-17",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "category": "science",
+      "priorities": [],
+      "availability": "Open weights on Hugging Face and Kaggle under the HAI-DEF terms; Gemini platform",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Open multimodal embedding model for medical images, clinical text and single-cell profiles."
+    },
+    {
+      "id": "mistral-5-flash",
+      "phrase": "Mistral 5 Flash",
+      "provider": "Mistral",
+      "releaseDate": "2026-12-17",
+      "sourceUrl": "https://mistral.ai/news/mistral-5/",
+      "category": "base",
+      "priorities": [],
+      "availability": "Public preview on the Mistral platform and OpenRouter; open weights on Hugging Face",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Open-weight preview mixture-of-experts model co-developed with NVIDIA, 422B total and 24B active parameters.",
+      "benchmarks": {
+        "inputCost": {
+          "value": 0.21,
+          "sourceUrl": "https://mistral.ai/news/mistral-5/"
+        },
+        "outputCost": {
+          "value": 0.6,
+          "sourceUrl": "https://mistral.ai/news/mistral-5/"
+        }
+      }
+    },
+    {
+      "id": "mistral-5-nano",
+      "phrase": "Mistral 5 Nano",
+      "provider": "Mistral",
+      "releaseDate": "2026-12-17",
+      "sourceUrl": "https://mistral.ai/news/mistral-5/",
+      "category": "base",
+      "priorities": [],
+      "availability": "Public preview on the Mistral platform and OpenRouter; open weights on Hugging Face",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Compact open-weight preview model, 95B total and about 7B active parameters.",
+      "benchmarks": {
+        "inputCost": {
+          "value": 0.105,
+          "sourceUrl": "https://mistral.ai/news/mistral-5/"
+        },
+        "outputCost": {
+          "value": 0.3,
+          "sourceUrl": "https://mistral.ai/news/mistral-5/"
+        }
+      }
+    },
+    {
+      "id": "muse-video-2",
+      "phrase": "Muse Video 2",
+      "provider": "Meta",
+      "releaseDate": "2026-12-16",
+      "sourceUrl": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "category": "video",
+      "priorities": [],
+      "availability": "Meta AI, Instagram, Edits, WhatsApp and Messenger; Meta Model API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Video model for clips up to 30 seconds with synchronized audio."
+    },
+    {
+      "id": "muse-image-2",
+      "phrase": "Muse Image 2",
+      "provider": "Meta",
+      "releaseDate": "2026-12-16",
+      "sourceUrl": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "category": "image",
+      "priorities": [],
+      "availability": "Meta AI, Instagram, Edits, WhatsApp and Messenger; Meta Model API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Image generation and editing model."
+    },
+    {
+      "id": "nemotron-3-5-decision",
+      "phrase": "Nemotron 3.5 Decision",
+      "provider": "NVIDIA",
+      "releaseDate": "2026-12-15",
+      "sourceUrl": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "category": "decision",
+      "priorities": [],
+      "availability": "Open weights on Hugging Face; hosted on OpenRouter and major clouds",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Open 8B decision model that returns probabilities over options for agent routing and safety checks."
+    },
+    {
+      "id": "granite-switch-4-2-8b-preview",
+      "phrase": "Granite Switch 4.2 8B Preview",
+      "provider": "IBM",
+      "releaseDate": "2026-12-17",
+      "sourceUrl": "https://huggingface.co/ibm-granite/granite-switch-4.2-preview",
+      "category": "base",
+      "priorities": [],
+      "availability": "Open weights on Hugging Face under Apache 2.0",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Modular 8B model that switches between chat, a safety judge and classification probes."
+    },
+    {
+      "id": "cohere-parse-5-1",
+      "phrase": "Cohere Parse 5.1",
+      "provider": "Cohere",
+      "releaseDate": "2026-12-16",
+      "sourceUrl": "https://docs.cohere.com/changelog/parse-v5-1",
+      "category": "base",
+      "priorities": [],
+      "availability": "Cohere API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Document-parsing model that turns page images into Markdown in 80 languages."
+    },
+    {
+      "id": "north-code",
+      "phrase": "North Code",
+      "provider": "Cohere",
+      "releaseDate": "2026-12-17",
+      "sourceUrl": "https://cohere.com/blog/introducing-north-code",
+      "category": "tools",
+      "priorities": [],
+      "availability": "Enterprise deployments on dedicated Cohere infrastructure",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Enterprise coding platform with coding agents, pull-request security review and central governance."
+    },
+    {
+      "id": "hermes-agent-1-0-8",
+      "phrase": "Hermes Agent 1.0.8",
+      "provider": "Nous Research",
+      "releaseDate": "2026-12-19",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+      "category": "tools",
+      "priorities": [],
+      "availability": "Versioned agent harness release",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Patch release of the Hermes Agent harness for CLI, desktop apps, Docker and Hermes Cloud.",
+      "supersedes": "hermes-agent-1-0-4"
+    },
+    {
+      "id": "pi-1-11-0",
+      "phrase": "Pi 1.11.0",
+      "provider": "Pi",
+      "releaseDate": "2026-12-21",
+      "sourceUrl": "https://pi.dev/changelog",
+      "category": "tools",
+      "priorities": [],
+      "availability": "Versioned coding harness release",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Release of the Pi terminal coding agent that adds decision and image model types.",
+      "supersedes": "pi-1-10-0"
+    },
+    {
+      "id": "clef-2",
+      "phrase": "Clef 2",
+      "provider": "Cloudflare",
+      "releaseDate": "2026-12-11",
+      "sourceUrl": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "category": "decision",
+      "priorities": [],
+      "availability": "Workers AI; open weights on Hugging Face under Apache 2.0",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Second-generation open-weight multimodal decision model on Workers AI.",
+      "supersedes": "clef"
+    },
+    {
+      "id": "subq-savant-1-5",
+      "phrase": "SubQ Savant 1.5",
+      "provider": "Subquadratic",
+      "releaseDate": "2026-12-21",
+      "sourceUrl": "https://subq.ai/subq-savant-1-5",
+      "category": "base",
+      "priorities": [],
+      "availability": "Subquadratic API and partner platforms including OpenRouter",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "New checkpoint of Subquadratic's 4M-token-context model for coding and long-horizon agent work.",
+      "supersedes": "subq-savant",
+      "benchmarks": {
+        "inputCost": {
+          "value": 0.1,
+          "note": "standard price",
+          "sourceUrl": "https://subq.ai/subq-savant-1-5"
+        },
+        "outputCost": {
+          "value": 0.5,
+          "note": "standard price",
+          "sourceUrl": "https://subq.ai/subq-savant-1-5"
+        }
+      }
+    },
+    {
+      "id": "jev-1-16",
+      "phrase": "Jev 1.16",
+      "provider": "TypeSafe",
+      "releaseDate": "2026-12-16",
+      "sourceUrl": "https://typesafe.ai/blog/jev-1-16",
+      "category": "decision",
+      "priorities": [],
+      "availability": "TypeSafe API, with a 24-month guaranteed lifespan",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "TypeSafe's first long-term-support decision model.",
+      "supersedes": "jev"
+    },
+    {
+      "id": "inkling-interaction",
+      "phrase": "Inkling Interaction",
+      "provider": "Thinking Machines",
+      "releaseDate": "2026-12-17",
+      "sourceUrl": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "category": "audio",
+      "priorities": [],
+      "availability": "Free playground in the US for adults; API preview for design partners and a waitlist",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Real-time interaction model that listens, watches and speaks while running agent tasks."
+    },
+    {
+      "id": "nibbling",
+      "phrase": "Nibbling",
+      "provider": "Baseten",
+      "releaseDate": "2026-12-15",
+      "sourceUrl": "https://www.baseten.co/blog/nibbling-open-source-post-training-of-inkling-2-small/",
+      "category": "base",
+      "priorities": [],
+      "availability": "Gated open weights on Hugging Face",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Open post-train of Inkling 2 Small aimed at token efficiency, with the full training recipe."
+    },
+    {
+      "id": "specter3",
+      "phrase": "SPECTER3",
+      "provider": "Ai2",
+      "releaseDate": "2026-12-08",
+      "sourceUrl": "https://allenai.org/blog/specter3",
+      "category": "science",
+      "priorities": [],
+      "availability": "Open weights on Hugging Face in four sizes",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Embedding models for searching scientific papers and patents."
+    },
+    {
+      "id": "eleven-dubbing-v2-5",
+      "phrase": "Eleven Dubbing v2.5",
+      "provider": "ElevenLabs",
+      "releaseDate": "2026-12-15",
+      "sourceUrl": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+      "category": "audio",
+      "priorities": [],
+      "availability": "ElevenCreative, ElevenAPI and ElevenMusic",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Dubbing model for more than 90 languages that can also dub sung vocals."
+    },
+    {
+      "id": "suno-v6-1",
+      "phrase": "Suno v6.1",
+      "provider": "Suno",
+      "releaseDate": "2026-12-14",
+      "sourceUrl": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+      "category": "audio",
+      "priorities": [],
+      "availability": "Suno subscribers",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Update to Suno's music model with cleaner vocals and better prompt following.",
+      "supersedes": "suno-v6"
+    },
+    {
+      "id": "kling-4-5-preview",
+      "phrase": "Kling 4.5 Preview",
+      "provider": "Kling AI",
+      "releaseDate": "2026-12-14",
+      "sourceUrl": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+      "category": "video",
+      "priorities": [],
+      "availability": "Kling subscribers; API for select enterprise customers and developers",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Preview video model that makes clips up to 45 seconds with native audio."
+    },
+    {
+      "id": "seed-2-2-turbo",
+      "phrase": "Seed 2.2 turbo",
+      "provider": "ByteDance Seed",
+      "releaseDate": "2026-12-16",
+      "sourceUrl": "https://docs.volcengine.com/docs/force/02-efficiency-growth-agent-foundation?lang=zh",
+      "category": "base",
+      "priorities": [],
+      "availability": "Volcano Engine Ark API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "ByteDance general model that adds audio input to text, image and video."
+    },
+    {
+      "id": "seedance-2-6",
+      "phrase": "Seedance 2.6",
+      "provider": "ByteDance Seed",
+      "releaseDate": "2026-12-16",
+      "sourceUrl": "https://docs.volcengine.com/docs/force/02-efficiency-growth-agent-foundation?lang=zh",
+      "category": "video",
+      "priorities": [],
+      "availability": "Volcano Engine Ark API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Video model that generates and edits clips up to 30 seconds from text, image, video or audio references."
+    },
+    {
+      "id": "seed-world-1-0-preview",
+      "phrase": "Seed-World 1.0 Preview",
+      "provider": "ByteDance Seed",
+      "releaseDate": "2026-12-16",
+      "sourceUrl": "https://docs.volcengine.com/docs/force/02-efficiency-growth-agent-foundation?lang=zh",
+      "category": "world",
+      "priorities": [],
+      "availability": "Invite-only Volcano Engine API",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Real-time interactive world model explored by keyboard, mouse and text commands."
+    },
+    {
+      "id": "seed3d-3-0",
+      "phrase": "Seed3D 3.0",
+      "provider": "ByteDance Seed",
+      "releaseDate": "2026-12-14",
+      "sourceUrl": "https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control",
+      "category": "world",
+      "priorities": [],
+      "availability": "Jimeng app; API announced for BytePlus",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "3D asset generator with adjustable geometry detail and part-level refinement."
+    },
+    {
+      "id": "intellect-4",
+      "phrase": "INTELLECT-4",
+      "provider": "Prime Intellect",
+      "releaseDate": "2026-12-18",
+      "sourceUrl": "https://www.primeintellect.ai/blog/intellect-4",
+      "category": "base",
+      "priorities": [],
+      "availability": "Open weights on Hugging Face under MIT; Prime Inference and OpenRouter",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Open 284B mixture-of-experts model with 13B active parameters, post-trained for long-running agent work."
+    },
+    {
+      "id": "perplexity-hydra-1-flash",
+      "phrase": "Perplexity Hydra 1 Flash",
+      "provider": "Perplexity",
+      "releaseDate": "2026-12-16",
+      "sourceUrl": "https://docs.perplexity.ai/changelog",
+      "category": "base",
+      "priorities": [],
+      "availability": "Perplexity Agent and Orchestrator APIs; open weights on Hugging Face",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Perplexity's first open-weight model, post-trained for web research.",
+      "benchmarks": {
+        "inputCost": {
+          "value": 0.15,
+          "sourceUrl": "https://docs.perplexity.ai/changelog"
+        },
+        "outputCost": {
+          "value": 0.5,
+          "sourceUrl": "https://docs.perplexity.ai/changelog"
+        }
+      }
+    },
+    {
+      "id": "fugu-max-v2",
+      "phrase": "Fugu Max v2",
+      "provider": "Sakana AI",
+      "releaseDate": "2026-12-15",
+      "sourceUrl": "https://sakana.ai/sakana-code-release/",
+      "category": "base",
+      "priorities": [],
+      "availability": "Sakana AI API; default model in Sakana Code",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Orchestration model that routes work across a pool of other models.",
+      "benchmarks": {
+        "inputCost": {
+          "value": 1,
+          "sourceUrl": "https://sakana.ai/sakana-code-release/"
+        },
+        "outputCost": {
+          "value": 4.5,
+          "sourceUrl": "https://sakana.ai/sakana-code-release/"
+        }
+      }
+    },
+    {
+      "id": "zaya1-5-8b-diffusion",
+      "phrase": "ZAYA1.5-8B-Diffusion",
+      "provider": "Zyphra",
+      "releaseDate": "2026-12-10",
+      "sourceUrl": "https://zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "category": "base",
+      "priorities": [],
+      "availability": "Open weights on Hugging Face under Apache 2.0",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Open diffusion language model that drafts and verifies tokens in one pass for faster decoding."
+    },
+    {
+      "id": "pixverse-v7",
+      "phrase": "PixVerse V7",
+      "provider": "PixVerse",
+      "releaseDate": "2026-12-15",
+      "sourceUrl": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+      "category": "video",
+      "priorities": [],
+      "availability": "PixVerse web and mobile apps, PixVerse API and partner platforms",
+      "disposition": "include",
+      "reviewedAt": "2026-12-22",
+      "reason": "Flagship video model with a beta mode for up to 60 seconds of video with native audio."
+    },
+    {
       "id": "removed-shared-computer",
       "phrase": "SHARED COMPUTER",
       "provider": "Editorial exclusion",
