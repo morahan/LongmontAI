@@ -182,7 +182,9 @@ export function createPollStore({ env = process.env, fetchImpl = fetch } = {}) {
     // A device's ballot replaces its previous one; it never adds to it.
     async castVote(questionId, deviceToken, optionIds) {
       const [, , ballots] = await pipeline([
-        ['HSET', votesKey(questionId), deviceToken, JSON.stringify(optionIds)],
+        optionIds.length > 0
+          ? ['HSET', votesKey(questionId), deviceToken, JSON.stringify(optionIds)]
+          : ['HDEL', votesKey(questionId), deviceToken],
         ['EXPIRE', votesKey(questionId), BALLOT_SECONDS],
         ['HVALS', votesKey(questionId)],
       ]);

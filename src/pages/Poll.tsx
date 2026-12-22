@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import type { CSSProperties, FormEvent } from 'react';
+import type { CSSProperties } from 'react';
 import { Check, Radio } from 'lucide-react';
 import PollResults from '../components/PollResults';
 import {
@@ -15,9 +15,9 @@ import type { PollQuestion, PollResults as Results, SavedVotes } from '../lib/po
 function voteErrorMessage(error: unknown): string {
   if (!(error instanceof PollRequestError)) return 'Something went wrong. Try again.';
   if (error.status === 409) return 'Voting on this question just closed.';
-  if (error.status === 429) return 'Too many tries in a short time. Wait a few seconds, then try again.';
-  if (error.status === 503 || error.status >= 500) return 'The poll is offline for a moment. Try again shortly.';
-  if (error.status === 0) return 'Could not reach the poll. Check your connection and try again.';
+  if (error.status === 429) return 'Votes are coming in fast. Your answer will save by itself in a moment.';
+  if (error.status === 503 || error.status >= 500) return 'The poll is offline for a moment. Your answer will save by itself when it is back.';
+  if (error.status === 0) return 'Could not reach the poll. Your answer will save by itself when you are back online.';
   return 'That answer could not be saved. Refresh the page and try again.';
 }
 
@@ -45,46 +45,77 @@ function Ended() {
 
 interface BallotProps {
   question: PollQuestion;
-  initial: string[];
-  onSubmitted: (optionIds: string[], results: Results) => void;
+  myVote: string[];
+  onSaved: (optionIds: string[], results: Results) => void;
   onClosed: () => void;
 }
 
-// Tap to select, then submit, for both kinds: a stray tap while scrolling never casts a vote.
-function Ballot({ question, initial, onSubmitted, onClosed }: BallotProps) {
-  const [selected, setSelected] = useState<string[]>(initial);
-  const [submitting, setSubmitting] = useState(false);
-  const [message, setMessage] = useState<string | null>(null);
+const RETRY_SECONDS = 3;
+
+// Every tap saves. One request runs at a time and the newest pick goes next, so
+// the last tap always wins. A pick that could not be sent retries on its own.
+function Ballot({ question, myVote, onSaved, onClosed }: BallotProps) {
+  // The pick on screen until the server has it; after that, myVote.
+  const [draft, setDraft] = useState<string[] | null>(null);
+  const [problem, setProblem] = useState<string | null>(null);
+  const unsaved = useRef<string[] | null>(null);
+  const sending = useRef(false);
+  const retryTimer = useRef<number | undefined>(undefined);
   const single = question.kind === 'single';
+  const selected = draft ?? myVote;
 
-  const toggle = (id: string) => {
-    setMessage(null);
-    setSelected((current) => {
-      if (single) return [id];
-      return current.includes(id) ? current.filter((item) => item !== id) : [...current, id];
-    });
-  };
+  useEffect(() => () => {
+    unsaved.current = null;
+    window.clearTimeout(retryTimer.current);
+  }, []);
 
-  const submit = async (event: FormEvent) => {
-    event.preventDefault();
-    if (selected.length === 0 || submitting) return;
-    setSubmitting(true);
-    setMessage(null);
-    try {
-      // Send in question order so the stored ballot is stable.
-      const ordered = question.options.map((option) => option.id).filter((id) => selected.includes(id));
-      const response = await castVote(question.id, ordered);
-      onSubmitted(response.myVote, response.results);
-    } catch (error) {
-      setMessage(voteErrorMessage(error));
-      if (error instanceof PollRequestError && error.status === 409) onClosed();
-    } finally {
-      setSubmitting(false);
+  const save = async () => {
+    window.clearTimeout(retryTimer.current);
+    if (sending.current) return;
+    sending.current = true;
+    while (unsaved.current) {
+      const optionIds = unsaved.current;
+      try {
+        const response = await castVote(question.id, optionIds);
+        onSaved(response.myVote, response.results);
+        setProblem(null);
+        if (unsaved.current === optionIds) {
+          unsaved.current = null;
+          setDraft(null);
+        }
+      } catch (error) {
+        setProblem(voteErrorMessage(error));
+        const status = error instanceof PollRequestError ? error.status : null;
+        if (status === 0 || status === 429 || (status !== null && status >= 500)) {
+          const seconds = (error as PollRequestError).retryAfter ?? RETRY_SECONDS;
+          if (unsaved.current) retryTimer.current = window.setTimeout(() => void save(), seconds * 1000);
+        } else {
+          unsaved.current = null;
+          setDraft(null);
+          if (status === 409) onClosed();
+        }
+        break;
+      }
     }
+    sending.current = false;
   };
+
+  const pick = (id: string) => {
+    const next = single
+      ? [id]
+      // Question order, so the stored ballot is stable.
+      : question.options.map((option) => option.id).filter((item) => (item === id) !== selected.includes(item));
+    unsaved.current = next;
+    setDraft(next);
+    void save();
+  };
+
+  let status = 'Your answer saves when you tap.';
+  if (draft) status = 'Saving…';
+  else if (myVote.length > 0) status = 'Saved. You can change it until voting closes.';
 
   return (
-    <form className="poll-ballot" onSubmit={submit}>
+    <form className="poll-ballot" onSubmit={(event) => event.preventDefault()}>
       <fieldset>
         <legend className="poll-prompt">{question.prompt}</legend>
         <p className="poll-muted poll-ballot__hint">
@@ -105,7 +136,7 @@ function Ballot({ question, initial, onSubmitted, onClosed }: BallotProps) {
                   name={question.id}
                   value={option.id}
                   checked={checked}
-                  onChange={() => toggle(option.id)}
+                  onChange={() => pick(option.id)}
                 />
                 <span className="poll-choice__box" aria-hidden="true">{checked && <Check size={18} />}</span>
                 <span className="poll-choice__text">
@@ -118,12 +149,10 @@ function Ballot({ question, initial, onSubmitted, onClosed }: BallotProps) {
         </div>
         {single && <p className="poll-scale-axis" aria-hidden="true"><span>Doom</span><span>Abundance</span></p>}
       </fieldset>
-      <div className="poll-ballot__footer">
-        <button type="submit" className="poll-button poll-button--primary" disabled={selected.length === 0 || submitting}>
-          {submitting ? 'Sending…' : initial.length ? 'Update my answer' : 'Submit'}
-        </button>
-        <p className="poll-message" aria-live="polite">{message}</p>
-      </div>
+      <p className={`poll-ballot__status${problem ? ' is-problem' : ''}`} aria-live="polite">
+        {!problem && !draft && myVote.length > 0 && <Check size={18} aria-hidden="true" />}
+        {problem ?? status}
+      </p>
     </form>
   );
 }
@@ -131,15 +160,22 @@ function Ballot({ question, initial, onSubmitted, onClosed }: BallotProps) {
 export default function Poll() {
   const { data: state, error, refresh } = usePollState(1500);
   const [savedVotes, setSavedVotes] = useState<SavedVotes>(loadSavedVotes);
-  const [editing, setEditing] = useState<string | null>(null);
   // The vote response is fresher than the CDN-cached state, so it wins briefly.
   const [justVoted, setJustVoted] = useState<{ questionId: string; results: Results } | null>(null);
+
+  useEffect(() => storeSavedVotes(savedVotes), [savedVotes]);
 
   useEffect(() => {
     if (!justVoted) return undefined;
     const timer = window.setTimeout(() => setJustVoted(null), 3000);
     return () => window.clearTimeout(timer);
   }, [justVoted]);
+
+  // A new question starts at the top, wherever the last one left the phone scrolled.
+  const questionKey = state?.question ? `${state.runId}:${state.question.id}` : null;
+  useEffect(() => {
+    if (questionKey) window.scrollTo({ left: 0, top: 0, behavior: 'instant' });
+  }, [questionKey]);
 
   if (!state) {
     return (
@@ -157,24 +193,21 @@ export default function Poll() {
   if (state.ended) {
     return <section className="poll-page">{offline}<Ended /></section>;
   }
-  if (!question || !state.results) {
+  if (!question || !questionKey || !state.results) {
     return <section className="poll-page">{offline}<Waiting /></section>;
   }
 
   const results = justVoted?.questionId === question.id ? justVoted.results : state.results;
-  const voteKey = `${state.runId}:${question.id}`;
   // No ballots at all means the host cleared this question, so an old local answer no longer counts.
-  const myVote = results.voters > 0 ? savedVotes[voteKey] ?? null : null;
+  const myVote = results.voters > 0 ? savedVotes[questionKey] ?? [] : [];
   const isOpen = state.status === 'open';
-  const showBallot = isOpen && (!myVote || editing === question.id);
 
-  const onSubmitted = (optionIds: string[], fresh: Results) => {
+  const onSaved = (optionIds: string[], fresh: Results) => {
     // Answers from earlier runs are dropped, so the phone keeps only this meetup's.
-    const thisRun = Object.entries(savedVotes).filter(([key]) => key.startsWith(`${state.runId}:`));
-    const next = { ...Object.fromEntries(thisRun), [voteKey]: optionIds };
-    storeSavedVotes(next);
-    setSavedVotes(next);
-    setEditing(null);
+    setSavedVotes((current) => ({
+      ...Object.fromEntries(Object.entries(current).filter(([key]) => key.startsWith(`${state.runId}:`))),
+      [questionKey]: optionIds,
+    }));
     setJustVoted({ questionId: question.id, results: fresh });
   };
 
@@ -188,21 +221,16 @@ export default function Poll() {
         <span className={`poll-pill${isOpen ? ' is-open' : ''}`}>{isOpen ? 'Voting open' : 'Voting closed'}</span>
       </p>
 
-      {showBallot ? (
+      {isOpen ? (
         <>
           <Ballot
-            key={`${question.id}:${editing ?? ''}`}
+            key={questionKey}
             question={question}
-            initial={myVote ?? []}
-            onSubmitted={onSubmitted}
+            myVote={myVote}
+            onSaved={onSaved}
             onClosed={() => void refresh()}
           />
-          {myVote && (
-            <button type="button" className="poll-button poll-button--quiet" onClick={() => setEditing(null)}>
-              Keep my answer
-            </button>
-          )}
-          {state.revealed && (
+          {(state.revealed || myVote.length > 0) && (
             <div className="poll-live">
               <h2 className="poll-subhead">Live results</h2>
               <PollResults question={question} results={results} />
@@ -213,14 +241,9 @@ export default function Poll() {
         <div className="poll-after">
           <h2 className="poll-prompt">{question.prompt}</h2>
           <p className="poll-after__status" aria-live="polite">
-            {isOpen ? (myVote ? 'Thanks, your answer is in. Results update live.' : '') : 'Voting closed. Final results:'}
+            Voting closed. Final results:
           </p>
           <PollResults question={question} results={results} myVote={myVote} />
-          {isOpen && myVote && (
-            <button type="button" className="poll-button" onClick={() => setEditing(question.id)}>
-              Change my answer
-            </button>
-          )}
         </div>
       )}
     </section>

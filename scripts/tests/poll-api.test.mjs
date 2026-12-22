@@ -52,6 +52,7 @@ function fakeUpstash(clock) {
       collection(key).set(field, String(value));
       return 1;
     },
+    HDEL: (key, field) => (data.get(key)?.delete(field) ? 1 : 0),
     DEL: (...keys) => keys.filter(remove).length,
     INCR: (key) => {
       const value = Number(data.get(key) ?? 0) + 1;
@@ -200,7 +201,6 @@ test('votes with unknown questions or options are rejected', async () => {
   for (const [questionId, optionIds, code] of [
     ['q9', ['claude'], 'invalid_question'],
     ['q2', ['claude', 'gemini'], 'invalid_options'],
-    ['q2', [], 'invalid_options'],
     ['q2', ['claude', 'claude'], 'invalid_options'],
     ['q2', 'claude', 'invalid_options'],
   ]) {
@@ -214,12 +214,14 @@ test('votes with unknown questions or options are rejected', async () => {
   assert.equal((await publicState(h)).results.voters, 0);
 });
 
-test('a single-answer question rejects two answers', async () => {
+test('a single-answer question takes exactly one answer', async () => {
   const h = await harness();
   await openQuestion(h, 'q5');
-  const response = await vote(h, 'q5', ['nervous', 'excited']);
-  assert.equal(response.status, 400);
-  assert.equal(response.body.error, 'invalid_options');
+  for (const optionIds of [['nervous', 'excited'], []]) {
+    const response = await vote(h, 'q5', optionIds);
+    assert.equal(response.status, 400);
+    assert.equal(response.body.error, 'invalid_options');
+  }
   assert.equal((await vote(h, 'q5', ['excited'])).status, 200);
 });
 
@@ -264,10 +266,27 @@ test('multi-answer subsets are counted per option, with voters counted once', as
   });
 });
 
+test('an empty multi-answer ballot withdraws only that device', async () => {
+  const h = await harness();
+  await openQuestion(h, 'q2');
+  await vote(h, 'q2', ['claude', 'grok'], DEVICE_A);
+  await vote(h, 'q2', ['claude'], DEVICE_B);
+  const withdrawn = await vote(h, 'q2', [], DEVICE_A);
+  assert.equal(withdrawn.status, 200);
+  assert.deepEqual(withdrawn.body.myVote, []);
+  assert.equal(withdrawn.body.results.voters, 1);
+  assert.equal(withdrawn.body.results.counts.claude, 1);
+  assert.equal(withdrawn.body.results.counts.grok, 0);
+
+  await hostAction(h, { action: 'close' });
+  assert.equal((await vote(h, 'q2', [], DEVICE_B)).status, 409, 'a recorded vote cannot be withdrawn');
+  assert.equal((await publicState(h)).results.voters, 1);
+});
+
 test('a device that votes too often gets 429 with Retry-After', async () => {
   const h = await harness();
   await openQuestion(h, 'q2');
-  for (let index = 0; index < 20; index += 1) assert.equal((await vote(h, 'q2', ['claude'])).status, 200);
+  for (let index = 0; index < 60; index += 1) assert.equal((await vote(h, 'q2', ['claude'])).status, 200);
   const limited = await vote(h, 'q2', ['grok']);
   assert.equal(limited.status, 429);
   assert.equal(limited.body.error, 'rate_limited');

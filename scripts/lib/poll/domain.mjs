@@ -90,7 +90,8 @@ function effectiveStatus(live, nowMs) {
 
 // Null means the ballot is invalid for this question.
 export function validBallot(question, optionIds) {
-  if (!Array.isArray(optionIds) || optionIds.length === 0) return null;
+  // Unticking every box on a multi-answer question is an empty ballot: it withdraws the vote.
+  if (!Array.isArray(optionIds)) return null;
   if (new Set(optionIds).size !== optionIds.length) return null;
   const valid = new Set(question.options.map((option) => option.id));
   if (!optionIds.every((id) => typeof id === 'string' && valid.has(id))) return null;

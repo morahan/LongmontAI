@@ -5,7 +5,8 @@ import { findQuestion } from './questions.mjs';
 import { createPollStore } from './store.mjs';
 
 const DEVICE_TOKEN = /^[A-Za-z0-9_-]{16,64}$/;
-const DEVICE_LIMIT_PER_MINUTE = 20;
+// Phones save on every tap, so changing a multi-answer pick takes several requests.
+const DEVICE_LIMIT_PER_MINUTE = 60;
 // Venue Wi-Fi puts every attendee behind one address, so the IP limit is generous.
 const IP_LIMIT_PER_MINUTE = 600;
 
@@ -13,7 +14,7 @@ function invalid(code, message) {
   return new PollError(message, { status: 400, code });
 }
 
-// Attendees can only replace their own ballot on the open question. Nothing
+// Attendees can only replace or withdraw their own ballot on the open question. Nothing
 // here changes the live state or deletes votes.
 export function createPollVoteHandler({ env = process.env, fetchImpl = fetch, now = () => new Date() } = {}) {
   return async function pollVoteHandler(request, response) {

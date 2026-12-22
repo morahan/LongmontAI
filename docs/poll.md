@@ -2,7 +2,7 @@
 
 The meetup poll has four pages:
 
-- `/poll` is the attendee page. People vote on the open question from their phones.
+- `/poll` is the attendee page. People vote on the open question from their phones. Each tap saves at once, and tapping again changes the answer until voting closes.
 - `/poll/host` is the projector page. It shows live results, the QR code and the host controls.
 - `/poll/results` lists every past poll with its recorded results.
 - `/poll/qr` is a printable QR page. The slide asset is `public/brand/poll/poll-qr.png` (1980px), with an SVG beside it.
@@ -68,7 +68,7 @@ Without storage, every poll endpoint answers `503 poll_storage_unconfigured`.
 ## API
 
 - `GET /api/poll/state`: the live question and results, plus `ended`. Cached for one second at the CDN.
-- `POST /api/poll/vote`: an attendee's ballot for the open question.
+- `POST /api/poll/vote`: an attendee's ballot for the open question. It replaces that phone's earlier ballot; an empty list on a multi-answer question withdraws it.
 - `GET /api/poll/runs`: every run, newest first, with recorded results. Cached for 30 seconds.
 - `GET|POST /api/poll/host`: host sign-in and controls. Sign-in sets an `HttpOnly`, `Secure`, `SameSite=Strict` cookie that lasts 12 hours. Every POST must come from the site's origin.
 

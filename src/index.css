@@ -7225,12 +7225,22 @@ iframe {
   }
 }
 
-.poll-ballot__footer {
-  position: sticky;
-  bottom: 0;
-  margin-top: 1.25rem;
-  padding: 0.75rem 0 1rem;
-  background: linear-gradient(to top, var(--bg-deep) 70%, transparent);
+.poll-ballot__status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 1.5rem;
+  margin-top: 1rem;
+  color: var(--text-secondary);
+}
+
+.poll-ballot__status svg {
+  flex: none;
+  color: var(--color-cyan);
+}
+
+.poll-ballot__status.is-problem {
+  color: var(--color-sunset);
 }
 
 .poll-button {
@@ -7274,12 +7284,6 @@ iframe {
   background: #7ff7ff;
 }
 
-.poll-ballot .poll-button--primary {
-  width: 100%;
-  min-height: 3.5rem;
-  font-size: 1.1rem;
-}
-
 .poll-button--quiet {
   border-color: transparent;
   background: transparent;
@@ -7314,12 +7318,6 @@ iframe {
 .poll-after__status {
   margin-bottom: 1.25rem;
   color: var(--text-secondary);
-}
-
-.poll-after .poll-button {
-  width: 100%;
-  min-height: 3.5rem;
-  margin-top: 1.5rem;
 }
 
 /* Results: one series, one fill. Bars grow with transform only. */
