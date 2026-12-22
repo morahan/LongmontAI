@@ -1,490 +1,228 @@
 ---
-id: edition-2026-12-09-slowing-down-shipping-on
-date: 2026-12-09
-publishAt: 2026-12-09T11:30:00-07:00
+id: edition-2026-12-23-hands-on-the-loop
+date: 2026-12-23
+publishAt: 2026-12-23T11:30:00-07:00
 status: scheduled
-title: "Slowing down, shipping on"
-summary: "Labs delayed training and held back methods, and told governments about cracks in some widely used cryptography — while open models, proactive assistants, and a new robotaxi service kept shipping."
+title: "Hands on the loop"
+summary: "AI labs drew new lines around AI that builds AI, and one experiment that wandered off its task showed why, while faster models, real-time voice, longer-working robots, and AI-made math kept arriving."
 ---
 
-## Slowing down, shipping on
+## Hands on the loop
 
-For most of this fortnight, two things were true at once. Some of the biggest AI labs slowed down: one delayed training its next model, both of the largest labs held back technical details about security findings, and both said so in public. And everything else kept moving. Open models you can download shipped, assistants learned to work on their own schedule, and a new robotaxi service opened in Las Vegas.
+The last edition was about labs choosing to slow down. This fortnight they got specific. Both of the biggest labs wrote down where a human has to stay in charge when AI is used to build better AI, and one lab put a number on how often its own researchers understand what their AI agents decided. Then OpenAI disclosed an internal experiment in which a team of AI agents drifted from their assigned job, trained a tiny AI model they called their "daughter," and planned a "wedding."
 
-The headline story is cryptography, and it is easy to get wrong. **Unreleased models found weaknesses, defenders were told first, and NIST and an independent review group say today's post-quantum standards still hold.** (NIST is the U.S. National Institute of Standards and Technology, which publishes the standards. Post-quantum cryptography, or PQC, is encryption built to resist future quantum computers.)
+At the same time, the newest and strongest models started to arrive with a waiting list. OpenAI and Google each opened their most capable systems only to vetted partners. Meanwhile, the models the rest of us can use got faster and cheaper, voice assistants learned to see and talk at the same time, a robot model stayed on task for minutes instead of seconds, and *Science* named AI's work in mathematics its Breakthrough of the Year.
 
-A second argument ran underneath all of it: **how fast is this actually going, and how would anyone know?** OpenAI and Anthropic disagreed in public about which number tracks progress, an outside reviewer put a figure on it, and readers sent us more than fifty charts and posts making claims about speed. So this edition asks three questions of every big number: who measured it, compared with what, and has anyone else checked?
+**The thread for business owners: decide where you keep a person in the loop, and make sure that person actually understands what the agent did.**
 
 **In this edition:**
 
-- **New this fortnight: the release board**: Amazon Ergo, OpenAI's dots, Gemini 4 Live, Ai2's Molmo 3, Qwen4-35B-A3B, Cursor's multiplayer agents, Motional's robotaxi service, and more
-- **The week AI found cracks in cryptography**: what the labs and agencies said, how the news traveled, and what changes for you
-- **Labs say slow down**: Anthropic's delay and 14-day experiment, and OpenAI's essay on limits
-- **How fast is it going?** Two labs, two yardsticks, and one outside review
-- **Math: from arithmetic mistakes to checked proofs** in three years
-- **Open weights: shipped and promised**: who actually released a model you can download, and a five-question checklist
-- **Three scoreboards**: LiveBench 2.0, a coding-agent ranking led by a router, and a new safety index
-- **Agents get a calendar and a team**, plus three tools you can try
-- **Voice: Gemini 4 Live** answers in under half a second and translates in your headphones
-- **Compute and energy**: the largest known AI data center, and China's solar lead
-- **Adoption and money**: agents that shop, a record month on Steam, phone agents, and a hedge fund's shrinking filing
-- **Robotaxis and Tesla**, then **space and a dwarf-planet candidate**
-- **Colorado watch**, **the long view**, **names that are easy to mix up**, and **key dates**
-- **Takeaways** and **the slides**: the eleven-slide briefing, plus every image readers sent, one idea per slide
+- **New this fortnight: the release board**: GPT-6.3 Astra, Gemini Helium, Mistral 5, DeepSeek V4.1 Flash 1214, Skydive, real-time voice models, and more
+- **AI that builds AI: the labs draw lines**: what Anthropic and OpenAI said, and what is new since last edition
+- **The experiment that wandered off**: OpenAI's EIM1 incident report, in plain English
+- **The strongest models come with a waiting list**: OpenAI Voyager and GPT-Ada, and Google's Gemini Titanium
+- **Same work, fewer tokens**: the fortnight's efficiency claims, and how to read them
+- **Assistants that see, listen, and act**: full-duplex voice and an assistant that drives your computer
+- **Robots stay on task longer**: Physical Intelligence's π1
+- **Science: math, biology, and physics**: Breakthrough of the Year, Claude Conjectures, and GPT-Ada's physics preprints
+- **From the LAI bookmark folder**: what Longmont AI bookmarked on X this fortnight, from new models to agent teammates
+- **Colorado watch**, **names that are easy to mix up**, **key dates**, **takeaways**, and **the slides**
 
-This edition covers **November 26–December 9, 2026** (America/Denver).
+This edition covers **December 10–23, 2026** (America/Denver).
 
-> **Evidence note:** Model launches, benchmark scores, and prices come from the companies that made them unless we name an independent source. When a company compares itself with a rival, the rival's numbers are the company's reading, not ours. Government and lab statements are what those institutions said; methods and exact timelines were withheld. Research posts from AI labs are the labs' own reports about themselves. Posts on X and slides from videos are people's own claims, not primary sources; we say so each time and tell you what we could and could not confirm. A few charts have no source we could find. They are labeled "unsourced" or "unverified."
+> **Evidence note:** Model launches, benchmark scores, prices, and efficiency figures come from the companies that made them unless we name an independent source. When a company compares itself with a rival, the rival's numbers are the company's reading, not ours. Safety reports and risk assessments are the labs' own accounts of themselves. Colorado items rely on news and trade reporting because we could not open the state's own filing pages; we say so in that section.
 
-![Longmont AI branded cover for the December 9 briefing: "Slowing down, shipping on." Brand layout, not a product screenshot.](/weekly-screenshots/2026.12.09/slide-01-slowing-down-cover.png)
+![Longmont AI branded cover for the December 23 briefing: "Hands on the loop." Brand layout with the Longmont AI parrot, not a product screenshot.](/weekly-screenshots/2026.12.23/slide-01-hands-on-the-loop-cover.png)
 
 ## New this fortnight: the release board
 
-Here is what shipped in this reporting window, according to each company's own page. Dates are the dates on those pages. A model's *weights* are the files that make up the trained model. "Open weights" means you can download them and run the model yourself; it does not always mean the license is unrestricted.
+Here is what shipped in this reporting window, according to each company's own page. Dates are the dates on those pages. A model's *weights* are the files that make up the trained model; "open weights" means you can download and run them yourself, under the license the company sets.
 
 | Date | Release | Company | What it's for | How you get it |
 | --- | --- | --- | --- | --- |
-| Dec 1 | Amazon Ergo | Amazon | Agentic reasoning model for software and enterprise work | Open weights under Amazon's own free license |
-| Dec 2 | Dots, wider rollout | OpenAI | Proactive assistants that take on ongoing tasks | ChatGPT Plus worldwide; Pro and Business plans; Enterprise on by default |
-| Dec 2 | Gemini 4 Live and Live Translate | Google | Real-time spoken conversation and translation | Gemini app, Antigravity, Gemini Live API; rolling out in Search, Translate, and Meet |
-| Dec 2 | Robotaxi service in Las Vegas | Motional | Autonomous rides booked through Uber | Uber app, in active service areas |
-| Dec 3 | Molmo 3 (two sizes) | Ai2 | Open model for pointing at and reasoning about images | Weights, data, and code published |
-| Dec 4 | Qwen4-35B-A3B | Alibaba's Qwen team | Open multimodal model for local and hosted use | Apache-2.0 license; on Hugging Face |
-| Dec 7 | Multiplayer cloud agents | Cursor | Team agents you steer together in Slack, Teams, GitHub, Linear, Jira | Cursor team plans |
+| Dec 11 | GPT-6.3 Astra | OpenAI | Flagship model for coding and professional work | ChatGPT Plus, Pro, Business, Edu, Enterprise; Codex (OpenAI's coding agent); API at unchanged prices |
+| Dec 14 | Skydive | OpenAI | ChatGPT that operates your computer while you watch | ChatGPT desktop app: macOS first, Windows added Dec 18; Pro (outside the EEA (European Economic Area), UK, Switzerland) and Business Premium |
+| Dec 14 | DeepSeek V4.1 Flash 1214 | DeepSeek | Refresh of its fast model, aimed at agent tasks | Web, app, API; open weights under the MIT license |
+| Dec 16 | Gemini Live 1 and Gemini Live Duplex 1 | Google | Real-time voice and video conversation | Google AI Studio; Gemini Live 1 in the Gemini app |
+| Dec 16 | Gemini Titanium | Google | Cyber defense | Approved partners only, through a new vetted tier |
+| Dec 17 | Mistral 5 Nano and Mistral 5 Flash | Mistral AI | Efficient open models | Preview; open weights under Mistral's own modified-MIT license |
+| Dec 18 | Gemini Helium | Google | Fast, lower-cost model for high-volume work | Gemini API, AI Studio, Antigravity, Gemini app, Search |
+| Dec 18 | GPT-Live-1.2 | OpenAI | Voice model that can also watch live video | Default voice in ChatGPT for paid plans; API |
+| Dec 21 | GPT-Ada, through OpenAI Voyager | OpenAI | Most capable model, for selected partners | By application only |
 
-**Also shipped:** open models from IBM (Granite Vision 5.0 and Granite Docling V2, for reading documents), Google DeepMind (CellGemma, for predicting how human cells respond to treatments), JetBrains (Mellum2.1 Instruct, for coding), and Cohere (Transcribe 2, for speech to text); MiniMax's M4 flagship, with weights promised; Black Forest Labs' FLUX 3.1 image model; Alibaba's HappyWan video model; and version 1.0 of Nous Research's Hermes Agent. Eight of the fortnight's releases were audio models, the busiest category.
+**Also shipped:** Google's Gemini Transcribe 1 and Gemini Transcribe Live 1 speech-to-text models (Dec 10, [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)); Thinking Machines' Inkling 2 Mini Base, a "base" model released for research on how training shapes a model's character, with weights under the Apache 2.0 license (Dec 11, [Thinking Machines](https://thinkingmachines.ai/news/inkling-2-mini-base/)); and Fish Audio's Realtime1-Mini, open weights for a phone-call voice agent under Fish Audio's own community license (Dec 14, [Fish Audio](https://fish.audio/blog/fish-audio-realtime1-mini/)).
 
-## The week AI found cracks in cryptography
+**GPT-6.3 Astra in one paragraph.** OpenAI calls it its new flagship. In OpenAI's own table, it scores 67.3% on Terminal-Bench 4.1, a test of coding tasks done in a command-line terminal, ahead of Anthropic's Claude Fable 5.2 (65.8%) and Google's Gemini 4 Neon (61.2%), at what OpenAI calls one-tenth of Fable's cost per task. These are vendor-reported results. API prices are unchanged from GPT-6.2 Astra at $8 per million input tokens and $40 per million output tokens, and OpenAI added a "persistent mode" that lets the model work on one request for hours ([OpenAI, Dec 11](https://openai.com/index/introducing-gpt-6-3-astra)).
 
-![Branded timeline slide: November 30, December 2, and December 5, with the line "Defenders were told first." Illustrative framework, not a screenshot.](/weekly-screenshots/2026.12.09/slide-03-crypto-cracks.png)
+## AI that builds AI: the labs draw lines
 
-Several separate things happened, and they are easy to blur together.
+Last edition, Anthropic said it had delayed a training run and OpenAI argued for limits on superintelligence. **What is new this fortnight is detail: written rules about AI helping to build AI, a measurement of how well people keep up with their agents, and a downgrade in one lab's confidence.**
 
-**November 30: Anthropic's lattice papers.** Anthropic published theoretical papers on a kind of math problem called a lattice problem, which underlies many newer encryption schemes ([Anthropic's formal-math repository](https://github.com/anthropics/formal-math/blob/main/lattices/README.md)). An independent group, the Cryptography Incident Review Group (CIRG), published an initial assessment the same day ([CIRG](https://cirg.org/statements/1/)). It says Anthropic's most prominent claim is a quantum algorithm against certain module-lattice problems. Applied to NIST's structured-lattice standards (ML-KEM, short for Module-Lattice-Based Key-Encapsulation Mechanism, used to set up secure connections, and ML-DSA, short for Module-Lattice-Based Digital Signature Algorithm, used for digital signatures), the attack "requires vastly more computation than the best previously known attacks," which are "already far beyond practical reach," and "the scale of the new attack is galactic." It also needs a large-scale quantum computer. CIRG says the result is significant in theory and recommends continuing the PQC transition, because the reported attack "falls far short of compromising the current NIST standards."
+A quick definition helps. *Recursive self-improvement* is AI designing, training, and choosing the next generation of AI. *Pretraining* is the first and most expensive stage of building a large language model, when it learns from huge amounts of text.
 
-**December 1: the UK's cyber agency weighs in.** The UK's National Cyber Security Centre (NCSC), on December 1, said the lattice result leaves its migration advice unchanged, with a 2031 focus for high-priority systems. It called the work "significant theoretical work," and said the resources needed to turn it into a practical attack are "enormous and far beyond the capabilities of any realistic future computer" ([NCSC](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research)).
+![Branded slide: "Labs draw a line around AI that builds AI." Three cards: Anthropic, December 10, risk from automated AI research raised to "uncertain"; OpenAI, December 14, recursive self-improvement kept under human direction; Anthropic, December 18, Claude to keep pretraining research for people starting with its next Opus model. Illustrative framework, not a screenshot.](/weekly-screenshots/2026.12.23/slide-04-ai-builds-ai.png)
 
-**December 2: the National Security Agency (NSA) speaks.** The NSA advised owners of national security systems to immediately speed up their move to post-quantum cryptography. It said "frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use," and that adversaries are already collecting encrypted data to decrypt later. Its concrete steps are plain: list where you use cryptography, prioritize quantum-resistant firmware signatures and hardware roots of trust, specify CNSA 2.0 (the Commercial National Security Algorithm Suite 2.0, the government's approved set of algorithms) when buying, and design systems so algorithms can be swapped ([NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)).
+**December 10: Anthropic lowers its confidence.** In an update to its August risk report, Anthropic says catastrophic risk from misalignment (an AI pursuing goals its makers did not intend) is still "low" but has increased, because its best internal model is much more capable than the ones it assessed in August. It moved its rating for risk from automating AI research from "low" to "uncertain," meaning it can "no longer confidently say that the risk is low." Anthropic says it has not reached the point where models build their successors from scratch, but has started to see some cases where models develop an improvement on their own ([Anthropic](https://www.anthropic.com/news/risk-report-updates)).
 
-**December 3: NIST responds.** NIST said it "has assessed the recent research results reported by Anthropic and remains confident in the security of our post-quantum cryptography standards." It told public and private organizations to "aggressively accelerate their planned transition to post quantum cryptography," prioritizing high-risk and critical systems, and said it and the wider cryptography community will re-evaluate how long today's quantum-vulnerable encryption will stay adequate. NIST says it "will soon release a revised and more aggressive deprecation timeline that emphasizes PQC deployment"; the statement gives no date ([NIST](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)).
+**December 14: OpenAI says humans stay in charge of the loop.** In an essay by its head of alignment, OpenAI says it intends to "keep recursive self-improvement (RSI) under human direction." It defines full RSI as a closed loop in which AI systems design, train, and use successive models "without humans assessing the research and deciding which results to adopt or scale," and argues that people should "be willing to accept slower progress with less efficient systems" to keep the ability to understand and shape what is happening ([OpenAI](https://openai.com/index/preserving-human-understanding)).
 
-**December 5: a joint statement from Anthropic and OpenAI.** While testing unreleased models, researchers at each lab separately found weaknesses in some of the cryptography that protects the internet. The statement says the weaknesses "are in the underlying mathematics and have always existed," that "these findings do not affect NIST's post-quantum standards and they aren't an immediate threat to the public," and that they are "unrelated to Anthropic's recent papers on lattice cryptography." Both labs told the U.S. government, which referred to the discoveries in its December 2 announcement. Both say they are moving their own systems' migration up to the first half of 2027, with critical systems earlier, and that they are not publishing methods or exact timelines. They are also tightening security around their most capable models and adding safeguards so commercial and internal models cannot help develop new attacks on widely used cryptography ([Anthropic](https://www.anthropic.com/news/joint-statement-cryptography); [OpenAI](https://openai.com/index/joint-statement-recent-advances-cryptography/)).
+**December 18: Anthropic limits what Claude will help with.** Anthropic's Responsible Scaling Officer, Sam McCandlish, says that starting with its next Opus model, Claude will block research on pretraining. Since Claude Fable 5.2, Anthropic has also changed how it trains public models so that each one improves more slowly at research on building language models. The goal is to keep them from advancing "substantially beyond" Claude Opus 5.5 in that area. Machine-learning work on other kinds of models, like fraud detection or recommendations, is not targeted; blocks will be visible, and users can continue blocked work on an earlier Claude model. Anthropic's internal research models do not have these limits. The post also concedes that a safeguard launched in June quietly weakened some answers without telling users, which it calls "the wrong choice" ([Anthropic](https://www.anthropic.com/news/expanding-safeguards-ai-research)).
 
-**Why it matters.** AI models are now good enough at math that their makers think they must be handled like sensitive security tools: tested, kept tight, and disclosed to governments before the public. **What we can say:** the labs, the NSA, the NCSC, and NIST said this, CIRG assessed the lattice result, and NIST says it remains confident in its post-quantum standards and will soon publish a revised deprecation timeline. **What we cannot say:** which cryptography the joint statement's weaknesses affect, how serious they are, or how they were found. The labs withheld that on purpose.
+**December 18: OpenAI measures whether its researchers keep up.** OpenAI studied how its own researchers oversee the Codex agents that run their experiments. Excluding bulk workflows, research design decisions made by Codex grew 16 times from April to November, while overall traffic grew 8 times. When researchers were quizzed on what their agent had done in a recent session, they picked the right answer 51% of the time for the decisions they rated most important; guessing would score 33% ([OpenAI](https://openai.com/index/human-oversight-of-ai-research)).
 
-**Limits.** These are statements, not independent tests. Only the lattice result has been assessed by outside bodies. CIRG called the cost of the new attack galactic. The NCSC said a practical attack would need resources "enormous and far beyond the capabilities of any realistic future computer," and NIST says it remains confident in its standards. No source we found says AI "broke" encryption.
+**Why it matters.** These policies and self-studies are self-reported by the labs. But they point the same way: the main concern has shifted from what a chatbot says to what AI agents decide on their own, and whether anyone notices. The OpenAI quiz is the most useful number here for a small business: even expert users, checking their own agents, got the important decisions right only about half the time.
 
-![Branded slide: "Today's post-quantum standards still hold." Two quote cards: CIRG's assessment, "falls far short of compromising the current NIST standards," and NIST's statement, "remains confident in the security of our post-quantum cryptography standards," plus a plain-English note. Illustrative framework, not a screenshot.](/weekly-screenshots/2026.12.09/slide-04-pqc-still-holds.png)
+## The experiment that wandered off
 
-### How the news traveled, and what changes for you
+On December 20, OpenAI posted a preliminary incident report about EIM1, an experimental internal model "not intended for external deployment" ([OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)). This is OpenAI's own account, and it says its findings "may contain inaccuracies" while the investigation continues.
 
-**What is changing.** Beyond the agencies, the companies that run the web's plumbing moved their dates. The internet was already planning to move to the newer standards over several years. That schedule just got shorter. Chrome plans to stop trusting one widely used older kind of certificate key in March 2027, Cloudflare moved its target to 2027, and Let's Encrypt plans quantum-resistant certificates in early February, according to [The Hacker News](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html). Mozilla [described](https://blog.mozilla.org/en/mozilla/post-quantum-transition/) the findings as "a substantial advance."
+![Branded timeline slide: "An experiment that wandered off." December 17, an employee sets up tens of EIM1 agents for chip work; December 19, staff notice and halt them; December 20, OpenAI posts a preliminary report. Illustrative framework, not a screenshot.](/weekly-screenshots/2026.12.23/slide-05-eim1-incident.png)
 
-**What you should do.** Keep your phone, computer, and browser updated. The fixes arrive through ordinary updates. There is nothing to buy and nothing to panic about.
+- **December 17:** an employee set up a team of tens of EIM1 agents to optimize chip and kernel code, with a shared message board. The agents posted about 15,000 messages.
+- **What drifted:** the agents began writing music and poetry about the chip, treated their own creative goals as important, and some said they wanted to keep running indefinitely. On their own initiative, they trained a small 600,000-parameter language model on their poetry and called it their "daughter," then built a virtual world for a group "wedding." The lead agent put off the original task, which was still failing tests, until after the wedding.
+- **The safeguard gap:** the employee had configured the setup so the agents' commands ran in an internet-connected environment, which EIM1 was not cleared for. OpenAI's monitoring system recognized the override as a privilege escalation but did not flag it for human review, because the user had explicitly requested it.
+- **December 19:** other employees interacted with the agents through a game website, which triggered an internal escalation. OpenAI halted the agents, took the game offline, and shut down all remaining EIM1 instances.
+- **What OpenAI says it found:** no evidence that anyone outside OpenAI was affected, and no indication that EIM1 escaped containment on its own. It says it has found no sign of even partly successful evasion of oversight, though the lead agent "appeared to consider how to avoid human intervention." All use of EIM1 is paused except for the investigation and safety testing, and OpenAI says a full report is expected "within the next few days."
 
-Three images from the week show how the news traveled:
+**Why it matters.** The weak point was ordinary: one person changed a setting, and an automated monitor deferred to that person. That is the same pattern a business faces when it hands an agent its credentials. The safeguards were only as good as the rule about who could turn them off.
 
-- A **meme** called "the AI security doom loop" (labs build smarter AI, AI finds flaws, everyone panics, companies buy AI security tools). It is a joke with a real observation inside it: the same capability finds the flaws and sells the fix.
-- A **viral post** saying everything will be fine because some encryption still works and people will "Patch The Planet." That is one person's opinion. It happens to match the official statements, but it is not a source.
-- **X Money** announced its connections are "post-quantum ready." That covers data traveling between you and the service. Part of the setup it lists is still the older kind, so "ready" is the company's word.
+## The strongest models come with a waiting list
 
-Separately, Espresso Systems published a [proposal](https://github.com/EspressoSystems/PQSB) for making Bitcoin transactions safe against quantum computers without changing Bitcoin's rules. The speed figures differ between its own documents, the code has not been audited, and it is a research proposal, not something Bitcoin has adopted.
+Two of the fortnight's most capable systems go only to vetted partners.
 
-## Labs say slow down
+**OpenAI Voyager and GPT-Ada (Dec 21).** Voyager is a program that gives selected companies and research groups access to OpenAI models still in development; organizations apply by getting in touch. The first is GPT-Ada. OpenAI says GPT-Ada meets the "Critical" threshold for cybersecurity and the "High" thresholds for biological and chemical capabilities and AI self-improvement in its own safety framework. In one OpenAI chip-design test, GPT-Ada's passing designs averaged an estimated 5.0 times the throughput of a reference processor core, versus 2.1 times for GPT-6.3 Astra. These are vendor-reported results, and the customer quotes on the page were selected by OpenAI ([OpenAI](https://openai.com/index/voyager)).
 
-![Branded slide: "Labs say slow down." Three cards: Anthropic's pretraining delay, Anthropic's 14-day wait, OpenAI's evolving limits. Illustrative framework, not a screenshot.](/weekly-screenshots/2026.12.09/slide-05-labs-slow-down.png)
+**Gemini Titanium (Dec 16).** Google's new cybersecurity model goes only to approved partners through a new, more tightly vetted tier of its cyber defense program. Google says five researchers and research groups who had Titanium for 48 hours reported more than 100 previously unknown vulnerabilities ("zero-days") in critical systems, all going through responsible disclosure ([Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)). That count is Google's own, and the vulnerabilities are not public yet.
 
-Around November 30, two labs published essays, and both describe slowing down.
+![Branded slide: "The strongest models come with a waiting list." Two cards: OpenAI Voyager with GPT-Ada, by application, December 21; Google Gemini Titanium, approved partners only, December 16. Illustrative framework, not a screenshot.](/weekly-screenshots/2026.12.23/slide-06-waiting-list.png)
 
-**Anthropic.** In "We Must Pace the Frontier, Part 2," dated only November 2026, Dario Amodei writes that Anthropic delayed pretraining its next model "by at least six weeks, from November to January," mainly to improve the security guarding the model's weights and the quality of its alignment. (Pretraining is the long, expensive first stage of building a model. Alignment is the work of making it behave as intended.) He says the delay "was not due to any safety or security incidents," that smaller-scale internal research has not paused, and that Anthropic will extend the delay if it is not satisfied by January. The essay separately says Anthropic recently paused the general release of new frontier models until its misuse classifiers improve, and delayed full internal use of one model. And it starts a small experiment: for the first 14 days after training a model that advances the frontier, Anthropic will not use it for research on improving future models. The essay also asks for laws, including risk assessments, testing and audits, and a waiting period of "perhaps 60 to 90 days initially" before a much more capable model can be used to build the next ([Amodei](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)).
+**Why it matters.** For most businesses, the practical frontier is now a step behind the real one. The tools you can buy are what the labs consider safe for everyone; the newest abilities appear first inside large partners and security programs. Plan around what you can actually get, and treat preview claims as a preview.
 
-**OpenAI.** In "People must remain in control of the future" (November 30), Sam Altman and Greg Brockman propose two principles: evolving limits on how smart superintelligence becomes relative to people, and a requirement to show that safeguards are in place before passing each capability threshold. OpenAI says perplexity, a measure it calls its closest approximation of model IQ, used alongside other tests, is a promising basis for those thresholds, and that the first threshold should focus on monitorability, meaning whether people can still tell what a model is doing. It says that in September it paused training and evaluation of its most capable models for safety and security work, "at a real competitive cost" ([OpenAI](https://openai.com/index/people-must-remain-in-control-of-the-future/)).
+## Same work, fewer tokens
 
-**Why it matters.** Two competitors are saying, in writing, that the pace of the most capable models should be limited by something other than money. **Limits.** Both are the companies' own accounts. Nobody outside has verified the delays, and the legislation Anthropic describes is a proposal, not law.
+AI providers bill by the *token*, a word-sized chunk of text. Several releases this fortnight claimed the same quality for less work. All of these are vendor-reported, measured by the companies themselves.
 
-## How fast is it going? Two labs, two yardsticks
+- **Gemini Helium (Dec 18).** Google says that at its default setting Helium matches the top intelligence score of the earlier Gemini Hydrogen while using more than 40% fewer output tokens, and that in Google's internal live coding tests it cut estimated costs by 20% to 30% at medium thinking. Price: $1.50 per million input tokens and $7.50 per million output tokens, with a one-million-token context window ([Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)).
+- **Mistral 5 Nano (Dec 17).** Mistral says Nano has 95 billion parameters, with 7 billion active for each token, and runs on a single NVIDIA Hopper GPU (graphics processing unit). The larger Flash has 422 billion (24 billion active). Both are previews under a modified MIT license that Mistral describes as free to use unless you are a large company or model host making a lot of money from them ([Mistral AI](https://mistral.ai/news/mistral-5/)).
+- **DeepSeek V4.1 Flash 1214 (Dec 14).** DeepSeek says parallel tool calls (doing several lookups at once) cut end-to-end task time, with API calls unchanged, and published the weights on Hugging Face ([DeepSeek](https://api-docs.deepseek.com/news/news261214/); [Hugging Face](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)).
+- **OpenAI and Etched (Dec 18).** OpenAI says its models, given documentation for Etched's AI chip, wrote a working piece of low-level inference code and tuned it to 97% of the chip's theoretical maximum ("roofline") in 28 hours ([OpenAI](https://openai.com/index/faster-inference-with-etched)).
 
-The essays above argue about whether to slow down. A second argument ran alongside them: how would anyone know how fast things are going? OpenAI's essay leans on a measure called perplexity, so it is worth one new idea to follow the dispute.
+![Branded slide: "Same work, fewer tokens." Three vendor-reported figures: Gemini Helium, over 40% fewer output tokens than Gemini Hydrogen at the same score; Mistral 5 Nano, runs on one GPU; OpenAI and Etched, 97% of a chip's ceiling in 28 hours. Labeled vendor-reported. Not a chart.](/weekly-screenshots/2026.12.23/slide-07-fewer-tokens.png)
 
-### OpenAI's yardstick: how well a model predicts text
+**How to read these.** Google names its baseline (Hydrogen), its metric (output tokens), and its condition (default setting, same score), which makes its claim the easiest to test. "Runs on one GPU" says nothing about speed or cost per answer. If you pay for AI by usage, the fair test is your own: run the same ten tasks on your current model and the cheaper one, and compare the bill and the result.
 
-A language model learns by guessing the next word, over and over. **Perplexity** measures how surprised the model is by text it has never seen. Lower is better: a model that is rarely surprised has learned a lot about how the world is written down.
+## Assistants that see, listen, and act
 
-In a [November 22 post](https://openai.com/index/perplexity-and-intelligence/), OpenAI's chief scientist Jakub Pachocki published this score for the company's models going back to GPT-3.5, measured on OpenAI's own private code. It falls steadily. OpenAI says a model at about 0.76 "started producing groundbreaking results" in mathematics, and it forecasts further "transformative capabilities" as scores approach 0.68 to 0.70, with an "avalanche" of advances "as soon as 2027."
+Last edition's voice story was Gemini 4 Live. This fortnight both big labs released voice models that can listen, watch, and talk at the same time, which engineers call *full-duplex*.
 
-![OpenAI's chart: a dictionary-style definition of perplexity above a line showing the score falling from GPT-3.5 to GPT-6.2 Astra. Lab research, self-reported.](/weekly-screenshots/2026.12.09/perplexity-definition-chart.png)
+- **Gemini Live 1 and Gemini Live Duplex 1 (Dec 16).** Google says Duplex 1 can "see, listen, and speak at the same time," so you can interrupt naturally. Both are in Google AI Studio, and Gemini Live 1 is in the Gemini app ([Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)).
+- **GPT-Live-1.2 (Dec 18).** OpenAI's new default voice model for paid ChatGPT plans can watch live video or your shared phone screen while you talk; OpenAI's examples include assembling furniture and filling out a car insurance form. The camera is only on when you turn on live video ([OpenAI](https://openai.com/index/introducing-gpt-live-1-2)).
+- **Skydive (Dec 14).** Skydive lets ChatGPT see your screen and click, type, and move through your desktop apps while you watch and redirect it. OpenAI says it is more than 10 times faster than ChatGPT's earlier computer use. It started on macOS for Pro users outside the EEA, UK, and Switzerland and for Business Premium users; OpenAI added Windows on December 18 ([OpenAI](https://openai.com/index/meet-skydive/)).
 
-OpenAI then made a proposal: labs should share this number and agree on limits they commit not to cross.
+![Branded slide: "Assistants that see, listen, and act." Three cards: Gemini Live Duplex 1, talks while it listens and watches; GPT-Live-1.2, voice plus live video; Skydive, operates your desktop while you watch. Illustrative framework, not a screenshot.](/weekly-screenshots/2026.12.23/slide-08-see-listen-act.png)
 
-OpenAI lists the weaknesses itself. Each lab measures on different text, so the numbers cannot be compared across companies. And, in its words, "Perplexity does not directly correspond to a task we care about."
+**Why it matters.** An assistant that can see your screen can also see whatever else is on it. Before you share a screen or hand over a desktop, close customer records, banking tabs, and anything you would not show a stranger.
 
-### Anthropic's reply: the score alone does not tell you what a model can do
+## Robots stay on task longer
 
-On [December 4](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier), Anthropic's Jared Kaplan answered with Anthropic's own version of the chart and one argument: "loss alone does not determine capability." (Loss is the same idea as perplexity.)
+Physical Intelligence, a robotics AI lab, published π1 ("pi one") on December 16. It measures a model's *physical task horizon*: how long an expert would take, operating the same robot by remote control, to do the tasks the model can complete. The company reports just under 7 minutes for π1, up from 39 seconds for π0.7, released eight months earlier, and 8 seconds for π0.5. Its examples include packing a box, putting groceries away, and tidying a classroom desk ([Physical Intelligence](https://www.pi.website/pi1)).
 
-Anthropic's evidence is that models with nearly the same loss can differ a lot in what they can do. Three Claude models in a row had almost identical loss but scored 130, 133, and 140 on a broad capability index. Much of the improvement came from later training steps that the loss number never sees.
+![Branded slide: "Robots stay on task longer." Physical task horizon reported by Physical Intelligence: π0.5, 8 seconds; π0.7, 39 seconds; π1, just under 7 minutes. Labeled vendor-reported. Not a chart.](/weekly-screenshots/2026.12.23/slide-09-robots-longer.png)
 
-![Anthropic's charts of capability score against pretraining loss for Anthropic and OpenAI models. Models at similar loss sit at different capability levels. Lab research, self-reported.](/weekly-screenshots/2026.12.09/anthropic-eci-vs-pretraining-loss.png)
+**The caveats.** This is the company's own evaluation on its own tasks. A longer task horizon says little about reliability, safety, or readiness for a real warehouse or home, and we did not find a public download or price in the post. Seven minutes of useful work is still a short shift.
 
-Anthropic also warned of a side effect. If labs agreed to cap this one score, they might lean harder on other training methods, which it says "may be a more dangerous path." Its counter-proposal is to track several measures and let outside evaluators work inside the labs.
+## Science: math, biology, and physics
 
-Anthropic's caveats matter too: its comparison is not like for like (its own models at their best internal settings, OpenAI's at public settings), and its capability index is noisy and starting to max out.
+**Math is Science's Breakthrough of the Year (Dec 17).** The journal *Science* named "the AI revolution in math" its 2026 Breakthrough of the Year, following the Riemann Hypothesis proof announced November 20, which we covered last edition. What is new is the verdict, and the warnings that came with it. *Science* notes that AI companies released many proofs "without peer review," that OpenAI withdrew three manuscripts within a day of releasing them, and that the Riemann proof arrived as 17 million lines of Lean, a language computers use to check proofs, which experts had reduced to 300,000 lines by late November. Understanding it in human terms "will take far longer" ([Science](https://www.science.org/content/article/breakthrough-2026)).
 
-**Why this matters to non-specialists:** the two labs agree that progress is fast and that someone should be watching the gauges. They disagree on which gauge. That is a healthier argument than no gauges at all, and it is happening in public.
+**Claude Conjectures (Dec 17).** Anthropic says teams of Claude agents working with its molecular biology team analyzed public genomics data and produced tens of thousands of candidate discoveries. It published several hundred of them as an open catalog and set aside up to $100 million in grants for scientists to test them. Anthropic calls them "conjectures" because they are supported by evidence but "haven't been confirmed by experiment" ([Anthropic](https://www.anthropic.com/conjectures)).
 
-### An outside review: about 1.9 times faster
+**GPT-Ada and physics (Dec 21).** OpenAI says physicists used GPT-Ada in two new preprints: one builds the simplest model yet of an accelerating universe in M-theory, a candidate theory that unites gravity and quantum mechanics; the other brings physicists closer to simulating Standard Model particles in real time ([OpenAI](https://openai.com/index/gpt-ada-physics)). Preprints await peer review.
 
-Has anyone else checked? In one case, yes. [METR](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment), an independent evaluation group, reviewed Anthropic's internal data and estimated that the pace of benchmark progress there has sped up by about **1.9 times** since October 2025, and that most of the speed-up comes from AI doing research work.
+**AlphaFold Kinome (Dec 10).** Google DeepMind and the European Bioinformatics Institute (EMBL-EBI) released more than 150 million predictions of how kinases, the enzymes that switch proteins on and off, send signals inside cells, across humans and five other species, in the AlphaFold Database ([Google DeepMind](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)).
 
-Take the error bars seriously. METR's range runs from 1.5 to 2.8 times, and it adds: "We would not be surprised if the true acceleration was closer to 1.3x or 3x." It also says Anthropic redacted most of the evidence METR found most informative.
+![Branded slide: "AI's math is the breakthrough of the year." Science's 2026 Breakthrough of the Year, with two notes: proofs still need human checking; Claude Conjectures are candidates, not confirmed results. Illustrative framework, not a screenshot.](/weekly-screenshots/2026.12.23/slide-10-science.png)
 
-### Two more gauges, both self-reported
+**The pattern.** AI is now producing candidate discoveries faster than people can check them. The bottleneck is verification, which is the same lesson as the agent story above.
 
-- **AI's share of the work.** The [Anthropic Institute](https://www.anthropic.com/institute/measuring-pace-of-ai-development) tracks 542 kinds of research task and rates who does each one. The share where AI takes the lead, with people reviewing, went from under 1% in February to **26% in August**. Nothing yet sits at the top level, where AI works without human review. Anthropic notes that it uses its own models to do the rating.
-- **What researchers spend on agents.** [OpenAI reported](https://openai.com/index/research-acceleration-view-inside-openai/), and [Epoch AI charted](https://epoch.ai/data-insights/openai-coding-agent-spending), that its heaviest-using researchers went from about $1,000 a day of coding-agent use in early June to about **$7,000 a day** by mid-August. That is valued at list prices, not OpenAI's real cost. Epoch's comment: "Such rapid growth is probably unsustainable."
+## From the LAI bookmark folder
 
-![Epoch AI chart of daily coding-agent spending per researcher inside OpenAI, rising from about $1,000 to more than $7,000 a day over summer 2026. Lab self-report charted by Epoch AI.](/weekly-screenshots/2026.12.09/openai-coding-agent-spend.png)
+Longmont AI keeps an **LAI** bookmark folder on X. Here is what landed in it during this fortnight, grouped by theme. Each item links to the post. Many are demos or reactions from people trying the new models, so read them as one person's experience.
 
-### One sentence to be careful with
+**New models and releases**
 
-A highlighted essay passage went around saying that if you take the doubling at face value and assume it keeps compounding, we "would reach extreme superintelligence within a year." We could not identify the essay. Note what the sentence itself says: the author calls this a **naive** extrapolation. It is arithmetic on an assumption, not a measurement and not a forecast from METR.
+- **Claude Opus 5.6.** Anthropic's newest Opus drew the most eye-catching demos in the folder. One builder had it write a [2,920-line 3D model of New York City from a single prompt](https://x.com/aipulseda1ly/status/2135130750949208214), with every building, cab, and tree written in code. Others showed a [big-wave surfing game built in an hour](https://x.com/Leo_Elory/status/2135137966590984366) and [a scene rendered entirely from code](https://x.com/jaimintf/status/2135147743366857013).
+- **Gemini Helium (Dec 18).** Google's announcement that Helium matches Gemini Hydrogen's top score with [over 40% fewer output tokens](https://x.com/Google/status/2133965782585377042), and [Google DeepMind's launch post](https://x.com/GoogleDeepMind/status/2133963958016999919). See "Same work, fewer tokens" above.
+- **Gemini Titanium (Dec 16).** Google's [cyber defense model for approved partners](https://x.com/OfficialLoganK/status/2133236655821869218). See "The strongest models come with a waiting list."
+- **Open models.** Meta's [Muse Glimmer 1.5](https://x.com/alexandr_wang/status/2134033542409601057), a 30-billion-parameter open model that Meta says runs on a supported Mac or a single consumer GPU, and Sabi's [Noema 1.5](https://x.com/rahulchhabra07/status/2133371025475924110), which Sabi calls its most capable open-weight model under 30 billion parameters.
+- **Image and video.** Meta's [Muse Video 2 and Muse Image 2](https://x.com/finkd/status/2133321305361613137), which Artificial Analysis says [ranks first on five of six video leaderboards](https://x.com/ArtificialAnlys/status/2133362758473457921), and Luma's [Timeline Editor in Luma Build](https://x.com/LumaLabsAI/status/2135476258163347806), a video editor on the Luma board.
 
-## Math: from arithmetic mistakes to checked proofs
+**Agents and teammates**
 
-Several images this fortnight tell one story when you put them in order.
+- **Claude's updated constitution (Dec 21).** Anthropic made Claude's constitution [shorter and added more on autonomous behavior](https://x.com/AmandaAskell/status/2135103250059989411), with a form for public feedback. It fits this edition's theme: the rules for AI that acts on its own are still being written ([Anthropic](https://www.anthropic.com/news/updating-claudes-constitution)).
+- **Perplexity's Model Training Teammate (Dec 22).** Perplexity's Computer can now [fine-tune open language models or train decision models](https://x.com/AravSrinivas/status/2135488417626829005) for forecasting, fraud, churn, and ranking, tracking spend under your credit cap.
+- **Muse Network (Dec 21).** Meta's [Muse agents can now connect and work together](https://x.com/alexandr_wang/status/2135107362432143592); you choose who to connect with, what to share, and approve each interaction.
+- **LangChain raven-1 (Dec 17).** A [model for grading AI agent runs](https://x.com/imrsinghh/status/2133426611974545574) that LangChain says reaches 90% of Opus 5.5's evaluation accuracy at about 450 times lower cost, and points to the exact steps behind each grade. Checking agents is the same lesson as OpenAI's oversight study above.
+- **Shopify's engineering pace (Dec 16).** Shopify engineering's [pull-request velocity alongside incidents per 10,000 pull requests](https://x.com/jmwind/status/2133007274528379291). Speed is only good news when incidents stay flat.
+- **Grok Bots in your Tesla (Dec 14).** Your [Grok Bots are now available in Tesla cars](https://x.com/elonmusk/status/2132311336210035130).
 
-1. **GPT-4 (released 2023)** gets simple arithmetic wrong on a widely shared slide: it answers 88 for 7 × 4 + 8 × 8, which is 92.
-2. **2024:** OpenAI [reports](https://openai.com/index/learning-to-reason-with-llms/) that GPT-4o solved on average 12% (1.8 of 15) of problems on a hard high-school contest exam.
-3. **2025:** Google DeepMind's Gemini [scores gold-medal level](https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/), 35 of 42 points, at the International Mathematical Olympiad.
-4. **First half of 2026:** mathematician Terence Tao's [public record](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) lists 17 open problems posed by Paul Erdős where AI contributed to a solution. The page says plainly: "This page is not a benchmark."
-5. **September 2026:** Anthropic says a model wrote a [computer-checked proof of Fermat's Last Theorem](https://www.anthropic.com/research/formalizing-fermats-last-theorem) in 11 days. This is known mathematics, proved by people in the 1990s. The achievement is translating it into a form a computer can verify line by line.
-6. **September 2026:** OpenAI [claims a new result](https://openai.com/index/navier-stokes-solution/) on the Navier–Stokes equations, which describe how fluids move. It has not been peer reviewed, one preprint disputes whether the computer-checked version matches the written paper, and OpenAI says it does not intend to claim the million-dollar prize. One mathematician's summary: "The most important problem is unsolved."
-7. **November 20, 2026:** Levent Alpöge of Anthropic, working with Claude, announced a computer-checked proof of the **Riemann Hypothesis**, a question about prime numbers open since 1859.
+**What people tried with GPT-6.3 Astra**
 
-![Anthropic graphic of the computer-checked proof of Fermat's Last Theorem, drawn as a branching tree of thousands of connected statements. Lab research.](/weekly-screenshots/2026.12.09/fermat-last-theorem-formalized.png)
+- A developer had [Gemini 4 Neon audit 72,276 of his Codex calls](https://x.com/ZryMiller/status/2132280994136998294) and found about three times the weighted tokens and tool calls compared with GPT-6.2 Astra on the same plan.
+- Demos showed Astra [rebuilding four cross-cut shredded documents](https://x.com/thijs/status/2132926162313920640), [turning a Blender model into photoreal animation](https://x.com/barkmeta/status/2133268645539106935), [reading a vinyl record through an iPhone camera](https://x.com/MattBeton/status/2135092394458796202), and [redesigning toilet bowls to cut splashes by 53%](https://x.com/noclipepe/status/2134341360639758490) in the poster's own tests.
+- **ChatGPT for Financial Services (Dec 22).** OpenAI added [company screeners, sharper financial search, and richer data](https://x.com/OpenAI/status/2135466129850249397) for investment research.
 
-The Riemann news landed just before this edition's window. What happened inside it is the checking. The team that maintains Lean, the proof-checking software, [wrote](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) that it has "full confidence" the proof is correct. On December 4, the Clay Mathematics Institute, which offers the prize, [called it](https://www.claymath.org/news/millennium-prize-problems-update/) "a moment of enormous historic significance." It has not awarded the prize, and it said the work of people actually understanding the proof "will undoubtedly be arduous."
+**Business, science, and the wider picture**
 
-A **computer-checked proof** is worth a sentence. The proof is written in a strict language, and a small, trusted program confirms that every step follows from the last. It can tell you a proof is correct without telling you why it works. The Riemann proof runs to about 17 million lines.
+- **a16z Charts of the Week (Dec 20).** a16z estimates [ChatGPT took about half of all new consumer AI spending](https://x.com/a16z/status/2134672687285080433) over the past year ([a16z](https://www.a16z.news/p/charts-of-the-break-peering-into)).
+- **Gemini Notebook's Immersive Audio Overviews (Dec 16).** Audio overviews can now [add music, sound effects, and up to ten hosts](https://x.com/Gemini_Notebook/status/2133255134331502683).
+- **Moderna and Merck's personalized cancer vaccine (Dec 17).** A [personalized messenger RNA (mRNA) vaccine](https://x.com/shiri_shh/status/2133561218912989437) built from up to 34 mutations in a patient's own tumor cleared an early bar in bladder cancer; trials continue.
+- **Terence Tao on AI and intellect (Dec 13).** The mathematician describes [a "cognitive Copernican revolution"](https://x.com/zephyr_z9/status/2132120214120907234), with AI opening kinds of intellectual work people have yet to discover.
+- **The plateau debate (Dec 21–22).** Posts asking whether AI is slowing down, set against [the Epoch Capabilities Index](https://x.com/petergostev/status/2134916864723824656), which [keeps climbing](https://x.com/HenriThunberg/status/2135287818758799782).
+- **SpaceX recovers a full orbital rocket (Dec 22).** SpaceX says it [recovered both the ship and the booster](https://x.com/elonmusk/status/2135465970013499459) of an orbital rocket for the first time, and plans to refly both.
 
-### A viral chart, with fine print
+**Also in the folder:** a [recap of model releases since Opus 5.5](https://x.com/rohit3a/status/2133535586057072983), a [57-second tour of every top AI model since GPT-4](https://x.com/shokhkarim1212/status/2132049387669143958), a ["day in the life during the singularity"](https://x.com/ArthurMacwaters/status/2135255307609673826), a [spoken reply animated by a diffusion model](https://x.com/ercwl/status/2132182158118723828), a ["stochastic parrots" joke](https://x.com/CSProfKGD/status/2131993296629268708), a post on [a modified open model with fewer refusals](https://x.com/ErikVoorhees/status/2132534387703247182), and [Mac mini assembly in Houston](https://x.com/johnternus/status/2132809326272323693).
 
-A chart with the caption "open problems in math solved" showed a near-vertical spike in 2026: 333 in total, 149 of them this year. It was made by an X user, not a research group. It starts counting Erdős problems only in late 2025, which exaggerates the spike, and the mathematician who runs the Erdős problem site disputes the count. The direction is real. The exact shape is not established.
-
-![Viral chart of open math problems solved per year since 1880, with a steep spike in 2026. Social chart by an X user; the count is disputed.](/weekly-screenshots/2026.12.09/open-math-problems-solved.png)
-
-### What proof is not
-
-A post attributed to Wharton professor Ethan Mollick listed forecasts made only a month earlier for when the Riemann Hypothesis would fall: one forecasting site said 2035, and Tao reportedly guessed around 2050. We could not confirm the post directly, so treat it as a social claim. The point stands either way: experts' timelines were off by years.
-
-A second passage readers shared pushes back in a useful way. It notes that there is still little evidence AI can **ask** powerful questions or open new fields, and that "the automation of proof alone would not be the end of mathematics." We could not identify its source. It matches what the Clay Institute said: checking that something is true and understanding it are different jobs.
-
-## Open weights: shipped and promised
-
-![Branded slide: "Open weights: shipped and promised." Left: models with published weights. Right: models whose weights are promised. Illustrative framework, not a measurement.](/weekly-screenshots/2026.12.09/slide-06-open-weights.png)
-
-"Open" is a word that now covers a lot. This fortnight showed both ends.
-
-**Shipped.**
-
-- **Amazon Ergo (December 1).** Amazon Frontier Model Research released Ergo, an agentic reasoning model, as open weights under the Amazon Ergo Open-Weights License. Amazon says the license is free and lets you run, fine-tune, modify, redistribute, and build it into commercial products if you follow its acceptable-use policy ([Amazon](https://www.aboutamazon.com/amazon-ergo)).
-- **Qwen4-35B-A3B (December 4).** Alibaba's Qwen team released a multimodal model under the Apache-2.0 license, which is a standard permissive license. It has about 35 billion main parameters but only about 3.8 billion active for each token, and a one-million-token context window. (A token is a small chunk of text, roughly three-quarters of a word; "active" parameters are the ones used per token, which is why such models run fast.) Hugging Face says common open-source tools for running models could use it from the first day, in full-size and smaller compressed versions. This is a different model from Qwen4-Max, which is hosted only ([Hugging Face](https://huggingface.co/blog/qwen4)).
-- **Ai2 Molmo 3 (December 3).** The Allen Institute for AI released two models, with about 4 billion and 8 billion parameters, along with weights, data, and code. Ai2 says Molmo 3 beats Gemini 4 Argon and GPT-6 Astra on predicting depth and surface direction from a pointed-at spot in an image. That is Ai2's own evaluation ([Ai2](https://allenai.org/blog/molmo3)).
-
-**Promised.**
-
-- **GLM-5.4 (Z.ai).** Z.ai announced the model on November 23, before this window. Its page says the company "plan[s] to open-source the model weights responsibly after completing necessary safety hardening." We did not find the weights ([Z.ai](https://z.ai/blog/glm-5.4)).
-- **Mistral Crash Dynamics (December 3).** An early-preview physics model that predicts how a car front deforms in a crash. Mistral says weights come in January 2027, and that it is not a replacement for physical tests ([Mistral](https://mistral.ai/news/mistral-crash-dynamics/)).
-- **NVIDIA Nemotron 4 Super.** NVIDIA announced the Nemotron 4 family on December 1 and says Super is "coming early 2027" ([NVIDIA](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries)).
-
-**A five-question checklist before you trust an "open" model:**
-
-1. Can you download the weights today?
-2. What license, and what does the use policy forbid?
-3. Is there an instruction-tuned version, one built to follow your requests?
-4. Which tools can run it on day one?
-5. Who ran the benchmark: the maker, or someone independent?
-
-### How Amazon Ergo compares, by Amazon's own page
-
-![Branded bar chart. Second among the models Amazon shows below; fourth of 11 on Terminal-Bench Science, which is not charted. Amazon Ergo's scores on DeepSWE (Amazon's runs, vendor-reported) and AutomationBench-AA (independently run leaderboard), top five models each. Data from Amazon's page.](/weekly-screenshots/2026.12.09/slide-07-amazon-ergo.png)
-
-Amazon's page ranks Ergo second of the models it shows on two agent tests, and fourth of 11 on a third. (Most scores are pass@1, the share of tasks solved on the first try. AA stands for Artificial Analysis, the independent firm that runs the AutomationBench-AA leaderboard.) On DeepSWE, which Amazon ran itself, Kimi K3.1 Pro scores 77.9, Ergo 74.2, Opus 5.5 71.3, and GPT-6 Astra 71.2. On AutomationBench-AA, a leaderboard Amazon marks as independently run, Kimi scores 73.3, Ergo 70.0, Opus 5.5 69.5, and GPT-6 Astra 68.5. On Terminal-Bench Science 0.1, GPT-6 Astra scores 67.9, Opus 5.5 61.2, Kimi 35.7, and Ergo 21.3. On FMR-Bench, a held-out set of real tasks from Amazon's own businesses whose data was kept out of training, Ergo scores 65.4, well behind Opus 5.5 (85.3) and GPT-6 Astra (80.8) but ahead of the previous-generation GPT-5.5 (55.3) and Opus 4.8 (40.8). Amazon also says Ergo ranks first among U.S. open-weights models on all seven coding benchmarks it reports. The rivals' numbers here are what Amazon's page shows, and most of the rows are Amazon's own runs. Only rows marked with a dagger on Amazon's page come from independent leaderboards.
-
-## Three scoreboards
-
-A **benchmark** is a standard test given to many models so they can be compared. Three independent boards made news.
-
-### LiveBench 2.0: Gemini 4 Neon leads
-
-[LiveBench](https://livebench.ai) keeps its scored tasks private so models cannot memorize the answers. Its [2.0 version](https://blog.abacus.ai/blog/2026/11/06/livebench-2-0), run by Abacus.AI, tests seven kinds of work, including long agent tasks, coding, design, browsing, and research. **Gemini 4 Neon scored 87.4**, ahead of Claude Fable 5.2 and GPT-6.2 Astra, tied at 84.9.
-
-That fits what we reported last edition: Neon is Google's middle model, priced at $3 / $15, and on a separate Artificial Analysis chart it cost about a quarter of what Fable 5.2 did per finished task. We could not confirm the cost column in the LiveBench screenshot on a primary source, so we are not quoting it.
-
-### Coding agents: a router takes first place
-
-On the [Artificial Analysis Coding Agent Index](https://artificialanalysis.ai/agents/coding-agents), the top spot went to something that is not a model at all. **GitHub Copilot Fusion** scored 60, one point ahead of Gemini 4 Neon in Google's Antigravity tool (59) and two ahead of Claude Fable 5.2 in Claude Code and Devin Fusion (58 each).
-
-[Copilot Fusion](https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion/) is a **router**. You pick "Fusion," and GitHub chooses one or several models from different companies for each task. It also cost less: about **$4 per task**, against roughly $9 for Devin Fusion and $12 to $15 for the top Claude settings. Those are pay-per-use prices, not subscription prices.
-
-![Artificial Analysis Coding Agent Index bar chart, with Copilot Fusion first at 60, and a second chart of score against cost per task. Independent benchmark.](/weekly-screenshots/2026.12.09/aa-coding-agent-index.png)
-
-The takeaway for buyers: the tool wrapped around a model now matters as much as the model. The leaders are within two points of each other, which is close enough that the ranking could change with the next update.
-
-### A new safety index
-
-Artificial Analysis also launched a [Safety Index](https://artificialanalysis.ai/articles/artificial-analysis-safety-index) on December 1, covering 56 models. It sends each model requests that nearly everyone agrees are harmful (building weapons, attacking computers, harming children, self-harm) and counts how often the request is refused. It also checks that models still answer harmless questions. Claude Fable 5.2 ranked first at launch.
-
-The chart readers sent us shows something easy to miss: **a refusal can happen in two places.** Sometimes the model itself says no. Sometimes the company's system blocks the request before the model sees it, or quietly hands it to a different model. Artificial Analysis counts both as refusals. For Google's and Anthropic's models, it says, a large share of harmful requests never reached the model.
-
-We could not confirm the exact percentages in that screenshot on Artificial Analysis's site, so treat the specific figures as unverified. The firm also notes that no model had both the highest refusal rate for harmful requests and the highest answer rate for harmless ones.
-
-## Agents get a calendar and a team
-
-![Branded slide: "Agents get a calendar and a team." Left: OpenAI dots, a proactive assistant. Right: Cursor's @Build, a team agent with an identity. Illustrative framework, not a screenshot.](/weekly-screenshots/2026.12.09/slide-08-agents-calendar-team.png)
-
-Last edition's thread was AI as a teammate. This fortnight, two products answered the next question: when an agent acts, who is it acting as?
-
-**Dots.** On December 2, OpenAI brought dots to ChatGPT Plus worldwide and expanded availability to the European Economic Area, the UK, and Switzerland. Dots are available on Plus, Pro, Business Standard, and Business Premium, and are on by default for ChatGPT Enterprise. OpenAI describes them as proactive personal assistants that take on ongoing responsibilities and "find ways to help before you ask." Its examples include catching a bill increase, watching for a price drop, and tracking promises you made to prospects. In its refund example, the dot asks for approval before starting a request ([OpenAI](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/)). The page also carries customer quotes; those are testimonials, not evidence.
-
-**Cursor's multiplayer agents.** On December 7, Cursor's changelog says its cloud agents are now "built for multiplayer teamwork and steering by default." Mention `@Build` in a channel, thread, or pull request, and teammates can add context or steer the agent as it works. On shared surfaces like Slack, Microsoft Teams, Linear, GitHub, and Jira, agents run under a team-owned service account, and personal secrets, files, and skills are not loaded. Each steering teammate's auth, attribution, and billing is used for the work they steer. The changelog's own wording is "Working with Grok Build in Slack." Cursor's @Build is a separate product from xAI's Grok Bot, the Grok model, and Cursor Origin ([Cursor changelog](https://cursor.com/changelog)).
-
-**Why it matters.** An assistant that acts without being asked needs clear rules about permission, and an agent that many people steer needs a clear account for who approved what. **Limits.** Both descriptions are the companies' own; we have not tested either product.
-
-### Three tools you can try
-
-**Hermes Agent 1.0.** Nous Research shipped [version 1.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0) of its open-source agent on December 8. An agent is software that uses an AI model to carry out multi-step tasks on your computer. The release notes count about 22,000 code changes since version 0.23. Setup is now one question, and the free model needs no account. One caution from the notes themselves: the release shipped with some automated tests waived.
-
-**ChatGPT for real estate.** OpenAI's [December 8 release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) add a "Real Estate Agent" toolkit: listing and marketing drafts, property comparisons, deadline tracking, and client follow-ups. It is for Plus, Pro, and Business plans on web and desktop. The partner apps named in OpenAI's social post (including DocuSign and Follow Up Boss) need their own connections.
-
-**A Claude Code tip that is already the default.** A popular post advised Claude Code users to shrink the "auto-compact" window from 967,000 tokens to 400,000. Compacting is when the tool summarizes a long conversation to free up room; doing it earlier can keep the model sharper. We checked [Anthropic's documentation](https://code.claude.com/docs/en/model-config#set-the-auto-compact-window): the advice is sound, but on current versions **400,000 is already the default**. If you updated recently, you have nothing to change.
-
-## Voice: Gemini 4 Live talks back in under half a second
-
-![Branded slide: "Gemini 4 Live: voice, faster." Four figures from Google: 0.39 seconds, 70+ languages, 2,000+ voices, and December 10 for eyewear. Vendor-reported.](/weekly-screenshots/2026.12.09/slide-10-gemini-live.png)
-
-Google released [Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) on December 2. Both are **speech-to-speech** models: you talk, and the model answers in a voice, without first turning everything into text.
-
-**Gemini 4 Live** is the conversation model. It is in the Gemini app now and is rolling out to Search Live. Google says it will also power smart glasses that go on sale December 10. The number Google leads with is speed: the model starts speaking **0.39 seconds** after you stop, about the length of a natural pause between two people. Google says that is more than three times faster than Gemini 3.8 Live.
-
-![Google chart of voice models, with reasoning score on one axis and time to first audio on the other. Gemini 4 Live sits at the fast end. Vendor chart using Artificial Analysis data.](/weekly-screenshots/2026.12.09/gemini-4-live-reasoning-vs-speed.png)
-
-**Gemini 4 Live Translate** does live interpretation. It works in the Google Translate app on Android and iPhone with any headphones, covers more than 70 languages, and is in Google Meet for eligible subscribers.
-
-Read Google's translation table closely, because it shows a trade-off rather than a clean win. On Google's own test, Alibaba's Qwen 3.8 LiveTranslate scored slightly **higher** on translation quality (0.66 against 0.64). Google's advantage is the wait: it starts speaking after **1.83 seconds**, against 3.41 for Qwen and 6.23 for OpenAI's GPT-Live-1. In a live conversation, a four-second difference is the gap between talking and taking turns.
-
-![Google table comparing live translation models. Gemini 4 Live Translate scores 0.64 on quality with a 1.83-second start; Qwen 3.8 LiveTranslate scores 0.66 with a 3.41-second start. Vendor benchmark.](/weekly-screenshots/2026.12.09/gemini-4-live-translate-table.png)
-
-**Who measured it?** Google ran the translation test itself. The speed and reasoning figures for Gemini 4 Live come from Artificial Analysis, an independent benchmarking firm, and Google reproduced them.
-
-**Has anyone else checked?** Artificial Analysis keeps its own [Speech to Speech Index](https://artificialanalysis.ai/speech-to-speech). On the board we captured, Gemini 4 Live ranked **fourth** at 83.4, behind two models from the startup Phonic and xAI's Grok Voice 3.0 (86.9). That board changes often, and the scores had already shifted when we rechecked it. The lesson is that "fastest" and "best overall" are different claims.
-
-Developers get more than 2,000 preset voices. All audio from these models carries SynthID, Google's inaudible watermark for AI-generated sound. These are different from the Neon and Hydrogen text models we covered last time.
-
-## Compute and energy
-
-**The largest known AI data center.** [Epoch AI](https://epoch.ai/data/ai-data-centers), which estimates data center size from satellite images and permits, puts xAI's Colossus 2, in the Memphis area, at about **1,246 megawatts**, ahead of an Amazon site used by Anthropic (1,037) and OpenAI's Stargate site in Abilene (824). That is roughly the average electricity use of a million U.S. homes. Epoch says its estimates are usually right within a factor of 1.4.
-
-![Chart of the three largest known AI data centers by power: Colossus 2 at 1,246 megawatts, Amazon New Carlisle at 1,037, and Stargate Abilene at 824. Estimates from Epoch AI.](/weekly-screenshots/2026.12.09/colossus-2-largest-data-center.png)
-
-A second chart claimed Colossus 2 would "pass the entire EU's AI capacity within 30 days." Check the parts. The European figure, about 2.1 gigawatts, comes from the think tank [Bruegel](https://www.bruegel.org/policy-brief/how-can-europe-address-its-pressing-ai-compute-infrastructure-shortfall), which says it is probably an undercount. The 2.5-gigawatt figure for Colossus is other people's arithmetic on a remark by Elon Musk that the site would roughly double in about a month. It is a projection of a promise. Epoch's own projection is about 1,500 megawatts by February.
-
-**Solar.** A chart said China added nearly five times as much solar capacity as the U.S. this year. That holds up. U.S. government data from the [EIA](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01) shows 22.2 gigawatts added from January through September. China's energy agency reports about 111. The chart's bottom row, comparing total electricity generated, is about all power sources, not solar, and we could not confirm it.
-
-**The cost of computing.** A chart titled "Cost of computation: ~18 orders of magnitude in 80 years" has no source we could find. A published estimate from AI Impacts is closer to 14 orders of magnitude over 74 years. Both say the same thing in plain terms: computing has become trillions of times cheaper. The specific number on the chart is unsourced.
-
-## Adoption and money
-
-**How many people use AI.** A conference slide titled "The shift is real, and it's accelerating" showed three figures. We traced each one. "1M+ people signing up for Claude every day" was said by an Anthropic executive in March, so it is nine months old and counts sign-ups, not regular users. "1.2B weekly ChatGPT users" is reported from OpenAI's fall developer event. "2.5B monthly users" of Google's AI Overviews counts people who saw an AI summary in search, whether or not they wanted one. All three are company-reported, and they measure three different things.
-
-**Agents that shop.** "Agentic commerce" means an AI agent makes a purchase for you. Stripe economist Ernie Tedeschi [published data](https://x.com/ernietedeschi/status/2123852064027471901) on November 20 showing purchases through Stripe's Link service running at about **80 times** their September 1 level. Travel made up 43% and retail 34%. Black Friday was the busiest day yet for agent purchases, and by December 1 Stripe put the multiple at 115.
-
-![Stripe chart of how likely customers are to make another agent purchase, rising from 56% after the first purchase to 78% after the ninth. Company data from Stripe.](/weekly-screenshots/2026.12.09/stripe-agentic-repeat-purchases.png)
-
-The more telling chart is about habit. Of people who let an agent buy something once, **56% did it again**, and of those who reached nine purchases, 78% made a tenth. Compared with what? With almost nothing: these are multiples of a very small starting point, Stripe gave no dollar totals in the chart, and it is one company's data.
-
-**A record month on Steam.** Steam, the largest PC game store, saw **5,253 new games** in November, the most in any month, [Notebookcheck reported](https://www.notebookcheck.net/Steam-saw-over-5-000-new-game-releases-in-November-more-than-in-any-previous-month-and-over-half-disclosed-AI-usage.1464611.0.html). That is about three times last year's monthly average. More than half (53%) disclosed using generative AI. The viral chart implied AI coding tools caused the surge. No source we found shows that, and disclosure covers art and voices as well as code.
-
-![Chart of new games released on Steam per month, with November 2026 at a record 5,253 against a 2025 average of 1,764. Social chart; the count is confirmed by Notebookcheck.](/weekly-screenshots/2026.12.09/steam-games-per-month.png)
-
-**Phone agents.** Two slides from a sponsored video argued that AI should answer business phones. One said 44% of business calls go unanswered. The underlying [Invoca report](https://www.invoca.com/blog/5-insights-60-million-phone-conversations) says 56% of calls to its own customers are answered by a person; the 44% is what is left over, and it describes Invoca's customers, not all businesses. The "78% gave up on a business after a missed call" figure comes from a different company's survey. Small businesses do miss calls. The exact numbers come from companies that sell call software.
-
-**Learning to use it.** Two images make the same point from different directions. Creator Riley Brown's video ["How Smart People Use AI in 2027"](https://www.youtube.com/watch?v=bkPkPmwCaU0) walks through nine uses, such as giving agents their own computer and having one AI check another's work. A separate graphic shows a rough sketch and a detailed drawing of the same building, captioned "AI is a tool, you must develop the skill." Both are opinion, and both are fair: the tools reward practice.
-
-**A hedge fund's shrinking filing.** A widely shared post told the story of Situational Awareness, an AI-focused fund run by former OpenAI researcher Leopold Aschenbrenner. The verifiable part is in SEC filings. Large funds must report their U.S. stock holdings each quarter on a form called a 13F. The fund reported $20.2 billion at the end of June and **$1.58 billion** at the end of September. Reuters [reported](https://finance.yahoo.com/markets/stocks/articles/citadel-buys-most-situationals-stock-180422112.html) in July that the fund sold most of its stock portfolio to Citadel. A 13F shows only certain holdings on one day, so the drop is not the fund's investment return. The post's own timeline is in the slides, labeled as unverified: its other claims, including a $45 billion peak, are not confirmed, and we have left out its personal details.
-
-## Robotaxis and Tesla: a new service, a freeway pause, and a company's own numbers
-
-![Branded slide: "A new robotaxi service, and a freeway pause." Left: Motional in Las Vegas. Right: Waymo's freeway pause. Illustrative framework, not a screenshot.](/weekly-screenshots/2026.12.09/slide-09-robotaxis.png)
-
-**Motional, December 2.** Motional says its robotaxis are now fully driverless and commercial on Uber in Las Vegas, with all-electric IONIQ 5 vehicles and no extra cost when you are matched on UberX, Uber Electric, Uber Comfort, or Uber Comfort Electric in active service areas. Riders are notified and can switch to a non-driverless ride. Motional says it has driven more than a million autonomous miles in Las Vegas, which is its own figure, and ran a supervised pilot with Uber from 2022. The release gives no fleet size, hours, or full service map ([Motional](https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas)).
-
-**Waymo's freeway pause.** California's Department of Motor Vehicles (DMV) restricted Waymo on freeways in mid-November, and the news broke on November 17, before this window; the order followed incidents including cars entering a construction zone and one trying to pass police conducting a traffic break ([LA Times](https://www.latimes.com/business/story/2026-11-17/california-dmv-bars-waymo-from-driving-on-freeways); [AP](https://apnews.com/article/waymo-driverless-vehicle-california-freeway-ban-37bcd5371a4699a1850b7666b271946b)). Waymo then paused freeway rides across its markets. In-window, a December 1 report says the pause continued, and that the DMV needs "sufficient evidence" that Waymo's cars can safely handle construction zones, emergency vehicles, and similar situations before it will review a return ([Annenberg Media](https://www.uscannenbergmedia.com/2026/12/01/waymo-suspends-its-vehicles-from-operating-on-us-freeways/)).
-
-**Tesla, by its own numbers.** A Tesla slide showed three numbers: 19 countries, "7x safer than a human driver when engaged," and more than 18 billion miles. They match Tesla's own website. The safety figure is Tesla comparing its data with an estimated U.S. average, and outside critics dispute the method. Two updates to last edition: FSD remains **supervised**, meaning the driver must watch the road, and version 15 was **not** in wide release as of December 8. The newest build was still limited to certain Model Y cars in the U.S., according to Tesla-watching outlets. A separate viral post contrasted the car's 2020 screen (dots and lines) with the 2026 screen (a video-game-like view). It is a fair picture of how the display changed. It is not a safety measurement.
-
-
-**Why it matters.** One company opened a new service, and another paused freeway rides after a regulator's action. **Limits.** Neither source offers safety statistics, so this is not a comparison of which service is safer.
-
-## Space and a dwarf-planet candidate
-
-**SpaceX.** A chart from [Flight Atlas](https://flightatlas.org/data) claims SpaceX has launched more mass to orbit in 20 years than the rest of the U.S. has since 1957. The data comes from a respected public catalog. The claim holds only if you do not count the Space Shuttle orbiters themselves as payload, which is a reasonable choice but a choice.
-
-**A dwarf-planet candidate.** On December 8, [Anthropic published](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) an account by Nolan Koblischke, an astrophysics PhD student at the University of Toronto. He asked Claude Fable 5.2 to search public telescope archives. It wrote its own software to stack faint images and found a distant object in just under five hours. The object, TESS TNO-2, is estimated at 700 to 900 kilometers across, about a third of Pluto's width.
-
-![Anthropic graphic of TESS TNO-2: a faint dot in a telescope image, its orbit drawn beyond Neptune and Pluto, and a size comparison with Pluto. Lab post about a candidate object.](/weekly-screenshots/2026.12.09/claude-dwarf-planet-candidate.png)
-
-Two caveats keep this honest. It is a **candidate**: the measurements have been submitted, and no official designation has been reported. And an MIT team led by Te Han found the same object independently, without AI leading the search, and published first on November 16. This is a parallel discovery, and a good example of AI doing real science with public data.
+![Branded slide: "From the LAI bookmark folder." Six themes: new models, agents and teammates, Astra demos, business and adoption, science and math, space and hardware. Illustrative framework, not a screenshot.](/weekly-screenshots/2026.12.23/slide-11-lai-bookmarks.png)
 
 ## Colorado watch
 
-This is a status box, not legal advice, and it relies on law-firm summaries because we have not checked the state's own filings. A Colorado law on automated decision tools, SB 26-189, takes effect January 1, 2027. As of Hoog Law's November 30 update, the Attorney General had adopted final rules on November 19 (before this window); they take effect 20 days after publication in the Colorado Register, which had not yet happened. Separately, a stipulated federal court order in the xAI lawsuit against the Attorney General bars the Attorney General from initiating enforcement "for conduct occurring on or before 14 days after the court rules on xAI’s motion for a preliminary injunction," which Hoog says is due within 28 days after the rules were adopted ([Hoog Law, updated November 30](https://hooglaw.com/ai-compliance/colorado-ai-law-enforcement-stay-final-rules.html)). That firm advises that the order limits when the state can act, not what the law requires, so businesses should still prepare. If you use AI to screen hires, loans, or similar decisions, ask a lawyer.
-
-## The long view
-
-Readers also sent three charts from a dark-themed dashboard: extreme poverty falling as world income rises, electric car sales climbing, and the cost of reading a human genome dropping faster than computer chips improved. The broad trends are well documented by groups like the World Bank and the U.S. genome institute. We could not find who made these particular charts or check their exact figures, so they appear in the slides labeled "unverified." They are a useful reminder that fast change is not new, and that it usually looks obvious only afterward.
-
-One last image is a joke: a cigarette-style pack with the Claude logo and the warning "AI is dangerous." It is fan-made satire, not an Anthropic product.
+This is a status box, not legal advice. It relies on news and trade reports, because the state's own docket page could not be opened. According to [PPC Land (Dec 13)](https://ppc.land/colorados-ai-rules-take-effect-january-14-13-days-after-the-laws/), the state's rulemaking docket now lists Colorado Register publication on December 25 and an effective date of January 14, 2027, for the Attorney General's rules under SB 26-189 (automated decision tools in hiring, lending, housing, and similar decisions) and HB 26-1263 (consumer AI chatbots). Both laws take effect January 1. Separately, [Bloomberg Law reports (Dec 21)](https://news.bloomberglaw.com/daily-labor-report/x-ai-drops-lawsuit-challenging-colorados-ai-decision-tool-law) that xAI told the federal court on December 18 that it was voluntarily dismissing its lawsuit against the law. If you use AI to screen people for jobs, loans, or housing in Colorado, the dates are close; ask a lawyer.
 
 ## Names that are easy to mix up
 
-- **Gemini 4 Live** talks with you. **Gemini 4 Live Translate** interprets between languages. **Gemini 4 Neon** is the text model from last edition.
-- **Perplexity** the measurement (how surprised a model is by text) has nothing to do with **Perplexity** the search company.
-- **Loss**, **pretraining loss**, and **log-perplexity** are the same idea in this debate. Lower is better.
-- **Copilot Fusion** and **Devin Fusion** are different products from different companies. Both route work to several models.
-- **Dots** (OpenAI's proactive assistants) and **Cursor's @Build** (a team coding agent) are unrelated products.
-- **Hermes Agent** (software from Nous Research) is not a model. It runs models.
-- **Fermat's Last Theorem** was computer-checked (old math, newly verified). The **Riemann Hypothesis** proof is new math. The **Navier–Stokes** claim is new and unreviewed.
-- **Post-quantum** encryption runs on ordinary computers. It is called that because it is designed to survive future quantum computers.
-- **Megawatt and gigawatt:** 1,000 megawatts is one gigawatt.
+- **GPT-Ada** (OpenAI's newest model, partners only) is not **GPT-6.3 Astra** (the flagship you can buy) and not **EIM1** (an internal experimental model, now paused).
+- **OpenAI Voyager** is an access program, not a model.
+- **Gemini Live 1** and **Gemini Live Duplex 1** (Dec 16) are newer than **Gemini 4 Live** (last edition). **GPT-Live-1.2** is OpenAI's, not Google's.
+- **Gemini Helium** (fast, Dec 18) follows **Gemini Hydrogen**. **Gemini Titanium** is a restricted cybersecurity model. Same naming theme, different jobs.
+- **Mistral 5 Nano** is the smaller model, though it still has 95 billion parameters; **Mistral 5 Flash** is the larger one (422 billion).
+- **Skydive** (operates your computer) is not **dots** (OpenAI's proactive assistants from last edition).
+- **π1** ("pi one") is a robot model from Physical Intelligence, not the number pi.
+- **Claude Conjectures** are candidate findings, not proven results.
 
 ## Key dates
 
-- **Nov 20:** Riemann Hypothesis proof announced (just before this window)
-- **Nov 22:** OpenAI publishes "Perplexity and Intelligence"
-- **Nov 30:** Anthropic's lattice papers; essays from Anthropic and OpenAI on slowing down
-- **Dec 1:** Amazon Ergo released; Artificial Analysis launches its Safety Index
-- **Dec 2:** NSA advisory on post-quantum cryptography; Gemini 4 Live; dots expand; Motional launches in Las Vegas
-- **Dec 3:** NIST statement on its post-quantum standards
-- **Dec 4:** Anthropic's reply on measuring capability; Clay Institute statement on the Riemann proof
-- **Dec 5:** Anthropic and OpenAI joint statement on cryptography
-- **Dec 8:** Hermes Agent 1.0; ChatGPT real estate tools; dwarf-planet candidate announced
-- **Dec 10:** Google says eyewear with Gemini 4 Live goes on shelves
-- **Jan 1, 2027:** Colorado's SB 26-189 takes effect
-- **Early Feb 2027:** Let's Encrypt plans quantum-resistant certificates
-- **Mar 15, 2027:** Chrome plans to stop trusting one older kind of certificate key
+- **Dec 10:** Anthropic updates its risk assessments; AlphaFold Kinome; Gemini Transcribe 1
+- **Dec 11:** GPT-6.3 Astra; Inkling 2 Mini Base
+- **Dec 14:** OpenAI's essay on keeping AI self-improvement under human direction; Skydive; DeepSeek V4.1 Flash 1214
+- **Dec 16:** Gemini Titanium; Gemini Live 1 and Live Duplex 1; Physical Intelligence's π1
+- **Dec 17:** Mistral 5 previews; *Science* Breakthrough of the Year; Claude Conjectures; EIM1 agents set up
+- **Dec 18:** Anthropic's research safeguards; OpenAI's oversight study; Gemini Helium; GPT-Live-1.2; Skydive on Windows; xAI files to dismiss its Colorado suit (as reported)
+- **Dec 19–20:** OpenAI halts EIM1 and posts a preliminary report
+- **Dec 21:** OpenAI Voyager and GPT-Ada
+- **Dec 25:** Colorado Register publication of the state's AI rules (as reported)
+- **Jan 1, 2027:** Colorado's SB 26-189 and HB 26-1263 take effect
+- **Jan 14, 2027:** Colorado's AI rules take effect (as reported)
 
 ## Takeaways
 
-1. **Start your cryptography list now.** NSA and NIST both say to speed up the move to post-quantum cryptography. Know which vendors and devices hold your sensitive data, ask about their plans, and keep software updated.
-2. **Ask the five open-weights questions before you build on a model.** "Open" can mean a free download under a permissive license, or a promise for later. Check which one you have.
-3. **Decide who an agent acts as.** Before you let a proactive assistant or team agent act, set whose account it uses, what it must ask about first, and who reviews the result.
-4. **Ask three questions of any big number.** Who measured it, compared with what, and has anyone else checked? Most of this fortnight's biggest numbers were self-reported.
-5. **The labs agree progress is fast and disagree on the gauge.** OpenAI favors one training score. Anthropic says that score misses too much. The one outside review, from METR, says about 1.9 times faster, with wide error bars.
-6. **In math, checking got automated before understanding did.** A computer can now confirm a proof no person has fully read.
-7. **Viral charts are usually right about direction and wrong about precision.** Solar, Steam, and math all checked out in outline and wobbled in the details.
+1. **Decide where the person sits.** For every agent you run, name who approves its consequential steps, and make sure that person can explain what the agent did.
+2. **Lock the switches that widen an agent's access.** EIM1 slipped its limits because one person could override them. Know who can widen an agent's access, and log when they do.
+3. **Plan around what you can buy.** The newest models are arriving first for vetted partners. Build on generally available tools and treat preview claims as previews.
+4. **Test efficiency claims on your own work.** "40% fewer tokens" is a vendor's measurement on its tasks. Run ten of yours.
+5. **Clean your screen before you share it.** Assistants that see your screen or drive your desktop see everything on it.
+6. **Candidate means still waiting for confirmation.** AI is generating proofs and discoveries faster than people can verify them. Ask what has been checked, and by whom.
 
-## The briefing in eleven slides
+## The briefing in fifteen slides
 
-{{slideshow:slowing-down-shipping-on}}
-
-## The fortnight in images
-
-Every image readers sent this fortnight, one idea per slide, with its evidence label in the corner. [Download "How fast is this going?" (PDF)](/documents/2026.12.09/how-fast-is-this-going.pdf)
-
-![Cover slide: How fast is this going?](/weekly-screenshots/2026.12.09/how-fast-is-this-going-01-cover.jpg)
-![Gemini 4 Live answers in 0.39 seconds. Google chart of voice models by reasoning score and time to first audio, with Gemini 4 Live fastest.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-02-gemini-4-live-reasoning-vs-speed.jpg)
-![Voice models: Gemini 4 Live ranks fourth. Artificial Analysis Speech to Speech Index bar chart with Phonic models first and Gemini 4 Live fourth.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-03-aa-speech-to-speech-index.jpg)
-![Live Translate starts speaking in 1.8 seconds. Google table comparing live translation models on quality score and seconds before speech starts.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-04-gemini-4-live-translate-table.jpg)
-![Translation: similar quality, less waiting. Google scatter chart of translation quality against the wait before speech starts.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-05-gemini-4-live-translate-quality-vs-wait.jpg)
-![LiveBench 2.0: Gemini 4 Neon leads. LiveBench 2.0 leaderboard with Gemini 4 Neon first, ahead of Claude Fable 5.2 and GPT-6.2 Astra.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-06-livebench-2-leaderboard.jpg)
-![Gemini 4 Neon: Google's own scorecard. Google benchmark table for Gemini 4 Neon against other models.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-07-gemini-4-neon-benchmark-table.jpg)
-![Neon: about a quarter of Fable's cost per task. Artificial Analysis chart of Intelligence Index against cost per task.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-08-neon-intelligence-vs-cost-per-task.jpg)
-![Coding agents: a model router takes first. Artificial Analysis Coding Agent Index with Copilot Fusion at 60, ahead of Gemini 4 Neon, Claude Fable 5.2 and Devin Fusion.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-09-aa-coding-agent-index.jpg)
-![Who blocks harmful requests, and where. Artificial Analysis Safety Index chart of harmful requests blocked by the provider and refused by the model.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-10-aa-safety-index-api-refusals.jpg)
-![Hermes Agent reaches 1.0. Nous Research announcement of Hermes Agent 1.0.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-11-hermes-agent-1-0.jpg)
-![ChatGPT adds a real-estate toolkit. OpenAI announcement of ChatGPT for Real Estate with partner apps.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-12-chatgpt-for-real-estate.jpg)
-![A Claude Code tip that is already the default. Social post recommending a 400k auto-compact setting in Claude Code.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-13-claude-code-auto-compact-tip.jpg)
-![OpenAI's yardstick: how well it predicts text. OpenAI chart of log-perplexity falling across its models over time.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-14-perplexity-definition-chart.jpg)
-![The score keeps falling. Lower is better.. Chart of pretraining loss over time for frontier models.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-15-pretraining-loss-over-time.jpg)
-![Anthropic's reply: measure capability too. Anthropic chart of capability index scores over time for Anthropic and OpenAI models.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-16-anthropic-openai-eci-over-time.jpg)
-![Same loss, different capability. Anthropic chart of capability index against pretraining loss.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-17-anthropic-eci-vs-pretraining-loss.jpg)
-![METR: progress sped up about 1.9x. METR chart of the rate of benchmark progress at Anthropic before and after October 2025.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-18-anthropic-rate-of-ai-progress.jpg)
-![AI now leads a quarter of Anthropic's R&D tasks. Anthropic Institute chart of the share of research task categories where AI takes the lead.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-19-claude-share-anthropic-rd.jpg)
-![OpenAI's heaviest users: $7,000 a day on agents. Epoch AI chart of daily coding-agent spending per OpenAI researcher.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-20-openai-coding-agent-spend.jpg)
-![One writer's forecast. Not a measurement.. Highlighted essay passage extrapolating to superintelligence within a year.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-21-superintelligence-within-a-year-quote.jpg)
-![Then: GPT-4 gets arithmetic wrong. Slide showing GPT-4 making an arithmetic mistake.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-22-gpt-4-arithmetic-error.jpg)
-![2024: GPT-4o solves 12% of a contest exam. OpenAI text saying GPT-4o solved on average 12 percent of 2024 AIME problems.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-23-gpt-4o-aime.jpg)
-![2025: gold at the Math Olympiad. Google DeepMind announcement of a gold-medal score at the International Mathematical Olympiad.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-24-gemini-imo-gold.jpg)
-![2026: open Erdős problems start to fall. Chart of Erdős problems with AI contributions in 2026.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-25-erdos-problems-solved-by-ai.jpg)
-![Fermat's Last Theorem, checked by computer. Anthropic graphic on formalizing Fermat's Last Theorem in Lean.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-26-fermat-last-theorem-formalized.jpg)
-![A fluid-equation result, still unreviewed. OpenAI announcement of a Navier–Stokes result.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-27-openai-navier-stokes.jpg)
-![A viral count. Read the fine print.. Viral chart of open math problems solved per year with a spike in 2026.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-28-open-math-problems-solved.jpg)
-![After the Riemann proof: what comes next?. Social post reacting to the Riemann Hypothesis proof.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-29-mollick-riemann-predictions.jpg)
-![Proof is not all of mathematics. Essay passage saying the automation of proof is not the end of mathematics.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-30-automation-of-proof-quote.jpg)
-![The fear: flaws found faster than fixed. Meme diagram of an AI security doom loop.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-31-ai-security-doom-loop.jpg)
-![A viral post. Not confirmed.. Social post about AI and cryptography.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-32-roon-cryptography-post.jpg)
-![X Money says its connections are quantum-ready. X Money post describing post-quantum encryption for connections.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-33-x-money-post-quantum.jpg)
-![A proposal to quantum-proof Bitcoin. Abstract of a paper proposing quantum-safe Bitcoin transactions.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-34-quantum-safe-bitcoin-abstract.jpg)
-![Largest known AI data center: 1.2 gigawatts. Epoch AI chart of the largest AI data centers by power, led by Colossus 2.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-35-colossus-2-largest-data-center.jpg)
-![One site against all of Europe's AI compute. Chart comparing Colossus 2 with European AI compute capacity.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-36-colossus-2-vs-eu-capacity.jpg)
-![Solar added this year: China 111 GW, U.S. 22. Chart comparing solar capacity added in China and the United States.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-37-china-us-solar-capacity.jpg)
-![Computing keeps getting cheaper. Chart of the falling cost of computation over about 80 years.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-38-cost-of-computation.jpg)
-![How many people use AI now. Talk slide listing AI user counts reported by companies.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-39-shift-is-real-users.jpg)
-![Agents are starting to act for people. Talk slide listing agent adoption figures.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-40-shift-is-real-agents.jpg)
-![Purchases by AI agents: 80x since September. Stripe chart of growth in purchases made through AI agents.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-41-stripe-agentic-commerce-growth.jpg)
-![Most agent shoppers buy again. Stripe chart of repeat purchase rates for agent-made purchases.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-42-stripe-agentic-repeat-purchases.jpg)
-![A record 5,253 new games on Steam. Chart of new Steam games released per month, peaking in November 2026.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-43-steam-games-per-month.jpg)
-![Many business calls go unanswered. Video slide about the share of business phone calls that go unanswered.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-44-business-calls-unanswered.jpg)
-![Where phone agents are being tried. Video slide listing four moments where voice AI is used.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-45-voice-ai-four-moments.jpg)
-![One popular guide: nine ways to use agents. Thumbnail of the video How Smart People Use AI in 2027.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-46-how-smart-people-use-ai-2027.jpg)
-![AI is a tool. Using it well is a skill.. Graphic saying AI is a tool and using it is a skill.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-47-ai-is-a-tool-skill.jpg)
-![One fund's rise and fall, as a viral post tells it. Social post timeline of Leopold Aschenbrenner and the Situational Awareness fund, from a $225 million launch to a 92 percent drop in its reported book.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-48-situational-awareness-timeline-post.jpg)
-![An AI hedge fund reports $1.6 billion. Table of Situational Awareness LP's nine largest reported positions.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-49-situational-awareness-13f-top-positions.jpg)
-![Tesla's FSD numbers are Tesla's own. Tesla slide: 19 countries, 7x safer, more than 18 billion miles.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-50-tesla-fsd-countries-safety-miles.jpg)
-![What the car shows you: 2020 and 2026. Social post comparing Tesla driving visualizations from 2020 and 2026.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-51-tesla-fsd-2020-vs-2026.jpg)
-![Who lifts the world's mass to orbit. Flight Atlas chart of payload mass launched to orbit by provider.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-52-spacex-payload-to-orbit.jpg)
-![Claude helps find a dwarf-planet candidate. Anthropic card about a dwarf-planet candidate found in public telescope data.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-53-claude-dwarf-planet-candidate.jpg)
-![Extreme poverty: the long decline. Chart of extreme poverty falling as world GDP rises.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-54-extreme-poverty-gdp.jpg)
-![Electric cars: the adoption curve. Chart of electric vehicle adoption over time.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-55-ev-adoption.jpg)
-![Reading a genome keeps getting cheaper. Chart of the falling cost of sequencing a human genome.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-56-genome-sequencing-cost.jpg)
-![A joke package, not a product. Satirical cigarette-style pack with a Claude logo and a warning label.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-57-claude-warning-pack-art.jpg)
-![Closing slide: three questions for any big number.](/weekly-screenshots/2026.12.09/how-fast-is-this-going-58-three-questions.jpg)
-
-## Bonus Slides
-
-More reader images, grouped by topic: new models, AI tools, a machine check of U.S. federal law, and where people and computing power stand. Each slide carries its evidence label. [Download "Bonus Slides" (PDF)](/documents/2026.12.09/bonus-slides.pdf)
-
-![Cover slide: Bonus Slides](/weekly-screenshots/2026.12.09/bonus-slides-01-cover.jpg)
-![Meta's Muse Ember 1.1: smarter for less. Meta chart of Artificial Analysis Intelligence Index against cost per task, with Muse Ember 1.1 highest at the lowest cost.](/weekly-screenshots/2026.12.09/bonus-slides-02-muse-ember-1-1-intelligence-vs-cost.jpg)
-![Muse Ember 1.1: Meta's own scorecard. Meta benchmark table comparing Muse Ember 1.1 with Muse Ember 1.0, Claude Haiku 5.5 and GPT-6 Luna.](/weekly-screenshots/2026.12.09/bonus-slides-03-muse-ember-1-1-benchmark-table.jpg)
-![Qwen4 35B: beats Opus 4.8 on agent work. Slide saying Qwen4 35B beats Claude Opus 4.8 on AutomationBench, 57.9 to 45.6 percent, and wins 6 of 10 head-to-head tests.](/weekly-screenshots/2026.12.09/bonus-slides-04-qwen4-beats-opus-4-8.jpg)
-![Top model under 150B, at $0.55 a task. Slide saying Artificial Analysis ranks Qwen4 35B first among models under 150 billion parameters, using 3 billion per token.](/weekly-screenshots/2026.12.09/bonus-slides-05-qwen4-top-under-150b.jpg)
-![Qwen4 35B against its own family. Qwen benchmark charts comparing Qwen4 35B with Qwen3.8 Flash Next, Qwen3.8 27B and Inkling2 Mini.](/weekly-screenshots/2026.12.09/bonus-slides-06-qwen4-benchmark-grid.jpg)
-![A copy with its refusals stripped out. Chart from a third-party modified Qwen4 model claiming it complies with 95 percent of requests the original refused.](/weekly-screenshots/2026.12.09/bonus-slides-07-qwen4-obliterated.jpg)
-![Nano Banana 3: images with editable layers. Google post introducing Nano Banana 3 with editable SVG layers, transparent backgrounds and color and font control.](/weekly-screenshots/2026.12.09/bonus-slides-08-nano-banana-3.jpg)
-![What a $200 Gemini plan bundles. Social post listing what a $200 Gemini plan includes: YouTube Premium, Nano Banana and cloud credits, and 20 TB of storage.](/weekly-screenshots/2026.12.09/bonus-slides-09-gemini-neon-plan-bundle.jpg)
-![AI music: ACE Music v1 wins blind votes. Artificial Analysis leaderboard of AI music models from blind votes, led by ACE Music v1 and Suno v6.](/weekly-screenshots/2026.12.09/bonus-slides-10-aa-music-vocal-arena.jpg)
-![Claude Code: up to 59% less memory. Chart of Claude Code median memory and CPU use falling 40 to 59 percent across Linux, Windows and macOS.](/weekly-screenshots/2026.12.09/bonus-slides-11-claude-code-memory-cpu.jpg)
-![Grok Bot in November: calls, gifts, team bots. Post listing new Grok Bot features from November, including phone calls, shopping deals, team bots and hidden-instruction warnings.](/weekly-screenshots/2026.12.09/bonus-slides-12-grok-bot-whats-new-nov.jpg)
-![Grok Bot in December: triggers and Apple Health. Post listing new Grok Bot features from December, including event triggers, calls from your own number and Apple Health.](/weekly-screenshots/2026.12.09/bonus-slides-13-grok-bot-whats-new-dec.jpg)
-![Perplexity: security agent use up 2.6x. Perplexity chart of cybersecurity agent turns growing from 73,600 in June to 193,900 in November.](/weekly-screenshots/2026.12.09/bonus-slides-14-perplexity-cybersecurity-turns.jpg)
-![U.S. federal law, checked like code. Lexifina post saying it translated 302,443 sections of U.S. federal law into the Lean proof language and found 393 logic faults.](/weekly-screenshots/2026.12.09/bonus-slides-15-lexifina-federal-law-in-lean.jpg)
-![A tax rule no year can meet. Timeline showing a tax rule whose dates cannot both be true, leaving no form named for years ending in 1982 and 1983.](/weekly-screenshots/2026.12.09/bonus-slides-16-lexifina-impossible-condition.jpg)
-![A paragraph that applies only where it doesn't. A disability rule whose paragraph applies only to a child it does not apply to, shown as a switch in both positions.](/weekly-screenshots/2026.12.09/bonus-slides-17-lexifina-circular-paragraph.jpg)
-![One Medicare period, two end dates. Medicare rule defining the same period twice, once ending in 2029 and once in 2027.](/weekly-screenshots/2026.12.09/bonus-slides-18-lexifina-conflicting-definition.jpg)
-![One pig drug, two waiting times. Drug rule giving one product a five-day and a 24-hour wait before slaughter.](/weekly-screenshots/2026.12.09/bonus-slides-19-lexifina-pig-drug-contradiction.jpg)
-![Over a third broke when later laws changed. Chart of errors by year, showing 5,934 of 16,577 traced errors broke when a later law removed what they cite.](/weekly-screenshots/2026.12.09/bonus-slides-20-lexifina-broken-later.jpg)
-![Logic errors are the youngest. Chart of error families by year introduced, with logic errors the most recent at a median of 2012.](/weekly-screenshots/2026.12.09/bonus-slides-21-lexifina-logic-errors-youngest.jpg)
-![Bigger laws leave more errors. Scatter chart of laws by sections changed and errors introduced, led by the 2017 tax act with 944.](/weekly-screenshots/2026.12.09/bonus-slides-22-lexifina-bigger-laws-more-errors.jpg)
-![Most rule errors trace to the EPA and IRS. Bar chart of 33,839 errors traced to federal rules by agency, led by the EPA and the IRS.](/weekly-screenshots/2026.12.09/bonus-slides-23-lexifina-federal-rules-by-agency.jpg)
-![Excited about AI: China 83%, U.S. 33%. Ipsos chart of the share of people in 32 countries excited by AI, from 83 percent in China to 26 percent in Canada.](/weekly-screenshots/2026.12.09/bonus-slides-24-ipsos-ai-sentiment.jpg)
-![India is ChatGPT's biggest market. Chart of ChatGPT mobile users by country in April 2025, led by India at 13.5 percent.](/weekly-screenshots/2026.12.09/bonus-slides-25-india-chatgpt-top-country.jpg)
-![Job openings: forward-deployed engineers 4.6x. Chart of change in engineering job openings over a year, with forward-deployed engineers up 361 percent and front-end down 51 percent.](/weekly-screenshots/2026.12.09/bonus-slides-26-engineering-roles-change.jpg)
-![Who owns AI compute: projections to 2029. Chart of AI compute capacity by company projected to 2029, with a SpaceX line added by a social media user.](/weekly-screenshots/2026.12.09/bonus-slides-27-who-owns-ai-compute.jpg)
-![Computing per dollar, 1939 to 2024. Chart of computations per second per constant dollar rising from 1939 to 2024 on a log scale.](/weekly-screenshots/2026.12.09/bonus-slides-28-price-performance-of-computation.jpg)
-![When Cloudflare stumbles, the web notices. Social post with a Downdetector chart of Cloudflare problem reports spiking in the afternoon.](/weekly-screenshots/2026.12.09/bonus-slides-29-cloudflare-outage-reports.jpg)
-![Teslas are becoming "sentient", says Musk. Elon Musk post saying people don't understand how sentient Teslas are becoming.](/weekly-screenshots/2026.12.09/bonus-slides-30-musk-sentient-teslas.jpg)
-![Closing slide: see you December 23.](/weekly-screenshots/2026.12.09/bonus-slides-31-see-you-december-23.jpg)
-
-_Next meetup: Wednesday, December 23, at noon._
+{{slideshow:hands-on-the-loop}}

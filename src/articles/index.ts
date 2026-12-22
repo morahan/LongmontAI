@@ -4,6 +4,7 @@ export * from './types';
 import { Edition } from './types';
 
 // Import markdown files as raw text
+import article_2026_12_09_slowing_down_shipping_on from './2026.12.09-slowing-down-shipping-on.md?raw';
 import article_2026_11_25_chatbot_to_teammate from './2026.11.25-chatbot-to-teammate.md?raw';
 import article_2026_11_11_promised_weights_gated_agents from './2026.11.11-promised-weights-gated-agents.md?raw';
 import article_2026_10_28_opening_the_books from './2026.10.28-opening-the-books.md?raw';
@@ -73,6 +74,7 @@ function parseMarkdownToEdition(raw: string): Edition {
 
 // Combined editions array (newest first)
 export const editions: Edition[] = [
+  parseMarkdownToEdition(article_2026_12_09_slowing_down_shipping_on),
   parseMarkdownToEdition(article_2026_11_25_chatbot_to_teammate),
   parseMarkdownToEdition(article_2026_11_11_promised_weights_gated_agents),
   parseMarkdownToEdition(article_2026_10_28_opening_the_books),

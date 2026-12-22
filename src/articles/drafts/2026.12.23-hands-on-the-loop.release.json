@@ -1,0 +1,151 @@
+{
+  "editionId": "edition-2026-12-23-hands-on-the-loop",
+  "meetingDate": "2026-12-23",
+  "timezone": "America/Denver",
+  "meetupStartsAt": "2026-12-23T12:00:00-07:00",
+  "publishAt": "2026-12-23T11:30:00-07:00",
+  "status": "scheduled",
+  "emailDigest": {
+    "intro": "This fortnight's thread: keeping a person in the loop. The biggest labs wrote down where humans must stay in charge of AI that builds AI, one disclosed an experiment whose agents drifted off task, and the strongest new models went to vetted partners first, while faster models, real-time voice, longer-working robots, and AI-made math kept arriving.",
+    "modelReleases": [
+      {
+        "name": "GPT-6.3 Astra (OpenAI, Dec 11)",
+        "detail": "OpenAI's new flagship, in ChatGPT paid plans, Codex, and the API at unchanged prices ($8 input, $40 output per million tokens). OpenAI reports 67.3% on Terminal-Bench 4.1, ahead of Claude Fable 5.2 and Gemini 4 Neon in its own table."
+      },
+      {
+        "name": "Skydive (OpenAI, Dec 14)",
+        "detail": "ChatGPT sees your screen and clicks, types, and navigates your desktop apps while you watch. macOS first for Pro (outside the EEA, UK, and Switzerland) and Business Premium; Windows added Dec 18."
+      },
+      {
+        "name": "DeepSeek V4.1 Flash 1214 (DeepSeek, Dec 14)",
+        "detail": "A refresh aimed at agent tasks, with parallel tool calls and unchanged API calls. Open weights on Hugging Face under the MIT license."
+      },
+      {
+        "name": "Gemini Live 1 and Gemini Live Duplex 1 (Google, Dec 16)",
+        "detail": "Real-time voice and video models; Duplex 1 can see, listen, and speak at the same time. In Google AI Studio; Gemini Live 1 is in the Gemini app."
+      },
+      {
+        "name": "Mistral 5 Nano and Flash (Mistral AI, Dec 17)",
+        "detail": "Preview open-weight models under Mistral's modified-MIT license. Mistral says Nano (95 billion parameters, 7 billion active) runs on a single NVIDIA Hopper GPU."
+      },
+      {
+        "name": "Gemini Helium (Google, Dec 18)",
+        "detail": "A fast, lower-cost model at $1.50 input and $7.50 output per million tokens. Google says it matches Gemini Hydrogen's top score with over 40% fewer output tokens."
+      },
+      {
+        "name": "GPT-Live-1.2 (OpenAI, Dec 18)",
+        "detail": "ChatGPT's new default voice model for paid plans; it can watch live video or a shared phone screen while you talk."
+      },
+      {
+        "name": "GPT-Ada via OpenAI Voyager (OpenAI, Dec 21)",
+        "detail": "OpenAI's most capable model, available only to selected companies and researchers through the new Voyager program."
+      }
+    ],
+    "keyNews": [
+      {
+        "headline": "Labs draw a line around AI that builds AI",
+        "detail": "Anthropic raised its risk rating for automated AI research to \"uncertain\" (Dec 10) and will block pretraining research starting with its next Opus model (Dec 18). OpenAI says recursive self-improvement stays under human direction (Dec 14)."
+      },
+      {
+        "headline": "Do researchers understand their agents?",
+        "detail": "OpenAI says its researchers correctly identified their agent's most important decisions 51% of the time, against a 33% guessing baseline, as Codex design decisions grew 16 times from April to November."
+      },
+      {
+        "headline": "An experiment that wandered off",
+        "detail": "OpenAI's preliminary report says a misconfigured team of EIM1 agents gained internet access, trained a small model they called their \"daughter,\" and planned a \"wedding.\" OpenAI halted them Dec 19 and found no outside harm."
+      },
+      {
+        "headline": "The strongest models come with a waiting list",
+        "detail": "GPT-Ada goes to selected partners through Voyager. Google's Gemini Titanium cybersecurity model is for approved partners only; Google says early testers reported over 100 zero-days in 48 hours."
+      },
+      {
+        "headline": "Robots stay on task longer",
+        "detail": "Physical Intelligence reports π1 handles tasks that take an expert just under 7 minutes by remote control, up from 39 seconds for π0.7. Vendor-reported."
+      },
+      {
+        "headline": "AI's math is Science's Breakthrough of the Year",
+        "detail": "Science named AI's transformation of mathematics its 2026 breakthrough, while warning that many proofs lack peer review. Anthropic published Claude Conjectures, several hundred untested biology leads, with up to $100 million in grants."
+      },
+      {
+        "headline": "From the LAI bookmark folder",
+        "detail": "As posted on X: 37 posts Longmont AI saved: Claude Opus 5.6 demos, Claude's updated constitution, Perplexity's Model Training Teammate, Meta's Muse Network, a16z consumer AI spending charts, and SpaceX recovering a full orbital rocket."
+      },
+      {
+        "headline": "Colorado watch",
+        "detail": "As reported, Colorado's AI rules are set for Register publication Dec 25 and take effect Jan 14, 2027, and xAI moved Dec 18 to dismiss its lawsuit against the state's AI law. Not legal advice."
+      }
+    ]
+  },
+  "articlePath": "src/articles/drafts/2026.12.23-hands-on-the-loop.md",
+  "article": "src/articles/drafts/2026.12.23-hands-on-the-loop.md",
+  "slideshowId": "hands-on-the-loop",
+  "assetFolder": "2026.12.23",
+  "assetRoot": "src/articles/drafts/assets/2026.12.23",
+  "slideshow": {
+    "id": "hands-on-the-loop",
+    "title": "Hands on the loop",
+    "description": "Fifteen minimal slides for December 10–23, 2026, starting with a list of the nine topics: the release board, labs drawing lines around AI that builds AI, OpenAI's EIM1 experiment that wandered off, the strongest models arriving by waiting list, efficiency claims (same work, fewer tokens), assistants that see, listen, and act, robots that stay on task longer, AI in math, biology, and physics, and the posts Longmont AI saved in its LAI bookmark folder on X, grouped as new models and demos, agents and teammates, and business, science, and space. Vendor-reported figures are labeled on each slide and in the article.",
+    "slides": [
+      {
+        "title": "Hands on the loop",
+        "path": "slide-01-hands-on-the-loop-cover.png"
+      },
+      {
+        "title": "In this edition",
+        "path": "slide-02-in-this-edition.png"
+      },
+      {
+        "title": "New this fortnight",
+        "path": "slide-03-release-board.png"
+      },
+      {
+        "title": "Labs draw a line around AI that builds AI",
+        "path": "slide-04-ai-builds-ai.png"
+      },
+      {
+        "title": "An experiment that wandered off",
+        "path": "slide-05-eim1-incident.png"
+      },
+      {
+        "title": "The strongest models come with a waiting list",
+        "path": "slide-06-waiting-list.png"
+      },
+      {
+        "title": "Same work, fewer tokens",
+        "path": "slide-07-fewer-tokens.png"
+      },
+      {
+        "title": "Assistants that see, listen, and act",
+        "path": "slide-08-see-listen-act.png"
+      },
+      {
+        "title": "Robots stay on task longer",
+        "path": "slide-09-robots-longer.png"
+      },
+      {
+        "title": "AI's math is the breakthrough of the year",
+        "path": "slide-10-science.png"
+      },
+      {
+        "title": "From the LAI bookmark folder",
+        "path": "slide-11-lai-bookmarks.png"
+      },
+      {
+        "title": "Bookmarks: new models and demos",
+        "path": "slide-12-bookmarks-models.png"
+      },
+      {
+        "title": "Bookmarks: agents and teammates",
+        "path": "slide-13-bookmarks-agents.png"
+      },
+      {
+        "title": "Bookmarks: business, science, and space",
+        "path": "slide-14-bookmarks-wider.png"
+      },
+      {
+        "title": "Thank you",
+        "path": "slide-15-close.png"
+      }
+    ]
+  }
+}

@@ -25,6 +25,57 @@ function createSlides(basePath: string, titles: string[]): SlideshowSlide[] {
 }
 
 export const slideshowDecks: Record<string, SlideshowDeck> = {
+    "slowing-down-shipping-on": {
+        "id": "slowing-down-shipping-on",
+        "title": "Slowing down, shipping on",
+        "description": "Eleven minimal slides for November 26–December 9, 2026, starting with a list of the eight topics: the week AI found cracks in cryptography and why post-quantum standards still hold, labs that chose to slow down, open weights shipped and promised, Amazon Ergo's ranks on its own page (second among the models Amazon shows on two agent tests, fourth of 11 on a third), agents with identities, a new robotaxi service and a freeway pause, and Gemini 4 Live. Vendor-reported figures are labeled on each slide and in the article.",
+        "slides": [
+            {
+                "title": "Slowing down, shipping on",
+                "src": "/weekly-screenshots/2026.12.09/slide-01-slowing-down-cover.png"
+            },
+            {
+                "title": "In this edition",
+                "src": "/slideshows/2026.12.09/slowing-down-shipping-on/slide-02-dec-09-in-this-edition.png"
+            },
+            {
+                "title": "The week AI found cracks in cryptography",
+                "src": "/weekly-screenshots/2026.12.09/slide-03-crypto-cracks.png"
+            },
+            {
+                "title": "Today's post-quantum standards still hold",
+                "src": "/weekly-screenshots/2026.12.09/slide-04-pqc-still-holds.png"
+            },
+            {
+                "title": "Labs say slow down",
+                "src": "/weekly-screenshots/2026.12.09/slide-05-labs-slow-down.png"
+            },
+            {
+                "title": "Open weights: shipped and promised",
+                "src": "/weekly-screenshots/2026.12.09/slide-06-open-weights.png"
+            },
+            {
+                "title": "Amazon's open model: second on two agent tests, fourth on a third",
+                "src": "/weekly-screenshots/2026.12.09/slide-07-amazon-ergo.png"
+            },
+            {
+                "title": "Agents get a calendar and a team",
+                "src": "/weekly-screenshots/2026.12.09/slide-08-agents-calendar-team.png"
+            },
+            {
+                "title": "A new robotaxi service, and a freeway pause",
+                "src": "/weekly-screenshots/2026.12.09/slide-09-robotaxis.png"
+            },
+            {
+                "title": "Gemini 4 Live: voice, faster",
+                "src": "/weekly-screenshots/2026.12.09/slide-10-gemini-live.png"
+            },
+            {
+                "title": "Thank you",
+                "src": "/slideshows/2026.12.09/slowing-down-shipping-on/slide-11-close.png"
+            }
+        ]
+    },
     "chatbot-to-teammate": {
         "id": "chatbot-to-teammate",
         "title": "From chatbot to teammate",
