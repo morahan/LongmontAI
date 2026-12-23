@@ -887,6 +887,15 @@
           "publishedAt": "2026-08-10T12:00:00.000Z"
         },
         {
+          "id": "a5dbea673ed0b89878dd869ee6aadd2c3275cea7437b4b859f98023c5d3ed712",
+          "sourceId": "openai",
+          "category": "model",
+          "kind": "dated-official-entry",
+          "name": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "publishedAt": "2026-12-22T19:00:00.000Z"
+        },
+        {
           "id": "a8c7ea1311ed619263a9f492a76c92e8d3b1b78422be5866328c902a1316a818",
           "sourceId": "openai",
           "category": "model",
@@ -1904,6 +1913,15 @@
           "publishedAt": null
         },
         {
+          "id": "788bb8beadc02bae345cbb33ce38c3cfe684d8caf1049ac2615f2f1a8feaae4d",
+          "sourceId": "hugging-face",
+          "category": "model",
+          "kind": "undated-detection",
+          "name": "GLM-5.4",
+          "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=100",
+          "publishedAt": null
+        },
+        {
           "id": "b84edf23a7a90505d4ca3962d472839d623709128d2912778eee34028221903c",
           "sourceId": "hugging-face",
           "category": "model",
@@ -2400,6 +2418,15 @@
           "publishedAt": "2026-12-16T19:45:09.000Z"
         },
         {
+          "id": "8bb22c13b1ad9dee72721a1ced361bae5cb5e68c26b7459fedad3f8b3499381d",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.357",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+          "publishedAt": "2026-12-23T03:05:04.000Z"
+        },
+        {
           "id": "8db1024440459ce95588a1c4bf94673112f17993087d9c8047274e14effaa6bb",
           "sourceId": "anthropic-claude-code",
           "category": "tool",
@@ -2679,6 +2706,15 @@
           "publishedAt": "2026-11-16T22:11:05.000Z"
         },
         {
+          "id": "ef48d5c5adb3ea8c2c64f98199e7191c6d8b05178e5dbd661344b56e0e3997e3",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.356",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+          "publishedAt": "2026-12-22T18:45:18.000Z"
+        },
+        {
           "id": "f1d6ca7c3711dd53b46dae0a291fec28961b6fe235b7a74ec086c8bbe47d115b",
           "sourceId": "anthropic-claude-code",
           "category": "tool",
@@ -2838,6 +2874,7 @@
         "75398c51094e77f5abb13a5aee5c4c9e0b94c0629da1a09dcbba2fc4dff6025c",
         "756397dd635b4e7990e5d408c0e61b2be7dd3152f7c62d7f42215f1d99a28817",
         "769ebe131f84169bd1add63da2dc8b136a1cad3dd52f1ff646a4d85f6f6b82f8",
+        "788bb8beadc02bae345cbb33ce38c3cfe684d8caf1049ac2615f2f1a8feaae4d",
         "790e75bf5fc3a8b4ca2df604af1832bfbdb749c5a1eb66662a8ff6dc225543bb",
         "796cbbd1cb1a03bbfd8b2fb2bae73bbf3a197f802cd1d0cef89d3b9b89dd82df",
         "7a5227e8848ec979f944f96e837a40f38a93ac97b952ac5cc9d06e42ad3d27a0",
@@ -2876,6 +2913,7 @@
         "9f24b142a9ae8eaaa9204bdfcbeae64920ac9a2d09f4c1251fa135b3d1a991de",
         "9f91ec5dcb7e1a911a7804f2fc8b7698fcc82e36d44e35a06012affd39ed0d16",
         "a3f8ac87c317ab4a3d88ca6c0a8e17073fbc800e5c9d3825d48913785ae16ca2",
+        "a5dbea673ed0b89878dd869ee6aadd2c3275cea7437b4b859f98023c5d3ed712",
         "a8c7ea1311ed619263a9f492a76c92e8d3b1b78422be5866328c902a1316a818",
         "a99bb5f71544cc66ca114dda81efe1ce1a9bd39b5f4439d794c198b45d7bef09",
         "a9bd44c4f0583d54ca25ee128d9b9e355d1a6b5fb8df73814af1ef7521609dab",
@@ -3043,6 +3081,7 @@
         "75398c51094e77f5abb13a5aee5c4c9e0b94c0629da1a09dcbba2fc4dff6025c",
         "756397dd635b4e7990e5d408c0e61b2be7dd3152f7c62d7f42215f1d99a28817",
         "769ebe131f84169bd1add63da2dc8b136a1cad3dd52f1ff646a4d85f6f6b82f8",
+        "788bb8beadc02bae345cbb33ce38c3cfe684d8caf1049ac2615f2f1a8feaae4d",
         "790e75bf5fc3a8b4ca2df604af1832bfbdb749c5a1eb66662a8ff6dc225543bb",
         "796cbbd1cb1a03bbfd8b2fb2bae73bbf3a197f802cd1d0cef89d3b9b89dd82df",
         "7a5227e8848ec979f944f96e837a40f38a93ac97b952ac5cc9d06e42ad3d27a0",
@@ -3081,6 +3120,7 @@
         "9f24b142a9ae8eaaa9204bdfcbeae64920ac9a2d09f4c1251fa135b3d1a991de",
         "9f91ec5dcb7e1a911a7804f2fc8b7698fcc82e36d44e35a06012affd39ed0d16",
         "a3f8ac87c317ab4a3d88ca6c0a8e17073fbc800e5c9d3825d48913785ae16ca2",
+        "a5dbea673ed0b89878dd869ee6aadd2c3275cea7437b4b859f98023c5d3ed712",
         "a8c7ea1311ed619263a9f492a76c92e8d3b1b78422be5866328c902a1316a818",
         "a99bb5f71544cc66ca114dda81efe1ce1a9bd39b5f4439d794c198b45d7bef09",
         "a9bd44c4f0583d54ca25ee128d9b9e355d1a6b5fb8df73814af1ef7521609dab",
@@ -3289,6 +3329,7 @@
         "756397dd635b4e7990e5d408c0e61b2be7dd3152f7c62d7f42215f1d99a28817",
         "769ebe131f84169bd1add63da2dc8b136a1cad3dd52f1ff646a4d85f6f6b82f8",
         "76a534dd8121e025d653c53b845c64751e65e2a51a59e9a6d2fd30337c63da27",
+        "788bb8beadc02bae345cbb33ce38c3cfe684d8caf1049ac2615f2f1a8feaae4d",
         "790e75bf5fc3a8b4ca2df604af1832bfbdb749c5a1eb66662a8ff6dc225543bb",
         "796cbbd1cb1a03bbfd8b2fb2bae73bbf3a197f802cd1d0cef89d3b9b89dd82df",
         "79b91e3114de950ddb6cf7806b0b609eacc824282b912082f125c4d9402c037a",
@@ -3321,6 +3362,7 @@
         "8a02711e2a7f90529ad43aa9e3d3179c5ac0abdaa948d99db3951e2247052d87",
         "8b8720e646d605f1d642e0f9e952fe4b75c09f2cf205ee6da038ff1dcf1e3151",
         "8ba1bf2931f184b081d49ef0b71d5109f479b9c9a138f5171c6c25ecbc2f584e",
+        "8bb22c13b1ad9dee72721a1ced361bae5cb5e68c26b7459fedad3f8b3499381d",
         "8ce9cb2fbc27a5fa458010686b1f2cb21dbb0f374099642cce0f6d4ba33ae81a",
         "8d5d3411bd1b5a6c42b0dcdaeb93536f65cae0eb4e5a65cb8a868789f83dc71a",
         "8db1024440459ce95588a1c4bf94673112f17993087d9c8047274e14effaa6bb",
@@ -3346,6 +3388,7 @@
         "a169510d65916df0ac663101dcae5a56127391522e14da456f82d1b5b2e84933",
         "a3f8ac87c317ab4a3d88ca6c0a8e17073fbc800e5c9d3825d48913785ae16ca2",
         "a5d9f027dcdb760b0c752091ca85f2eb57335aec4db4b16b0cfadcf99a1b54a7",
+        "a5dbea673ed0b89878dd869ee6aadd2c3275cea7437b4b859f98023c5d3ed712",
         "a8c70ec8f5b7065956a707b99a15a84a14eb2d9c2433a9f6dc2bb2461a41df85",
         "a8c7ea1311ed619263a9f492a76c92e8d3b1b78422be5866328c902a1316a818",
         "a99bb5f71544cc66ca114dda81efe1ce1a9bd39b5f4439d794c198b45d7bef09",
@@ -3423,6 +3466,7 @@
         "ed4240fccced385b19d6ee52d1e2044af6c74450beac8a6e93f85bc19098ca0a",
         "ede5919e49ddc73877a1bb2c0a0cabd2b65d7415e545fe564d37e35e9d869cdb",
         "ee012a221709d5f9de90ac25ec0cfb4dc4098216de0a83e4d9a9f74dc9c08514",
+        "ef48d5c5adb3ea8c2c64f98199e7191c6d8b05178e5dbd661344b56e0e3997e3",
         "f0224534b1e5bee5f9242d31781e41813b81589004a405175a44433ee8ddd31f",
         "f1d6ca7c3711dd53b46dae0a291fec28961b6fe235b7a74ec086c8bbe47d115b",
         "f1e51298d789aefd48624683ee76ec6e15e64f9d9a3702cbafab5ab5cf63530f",
@@ -3542,6 +3586,7 @@
         "75398c51094e77f5abb13a5aee5c4c9e0b94c0629da1a09dcbba2fc4dff6025c",
         "756397dd635b4e7990e5d408c0e61b2be7dd3152f7c62d7f42215f1d99a28817",
         "769ebe131f84169bd1add63da2dc8b136a1cad3dd52f1ff646a4d85f6f6b82f8",
+        "788bb8beadc02bae345cbb33ce38c3cfe684d8caf1049ac2615f2f1a8feaae4d",
         "790e75bf5fc3a8b4ca2df604af1832bfbdb749c5a1eb66662a8ff6dc225543bb",
         "796cbbd1cb1a03bbfd8b2fb2bae73bbf3a197f802cd1d0cef89d3b9b89dd82df",
         "7a5227e8848ec979f944f96e837a40f38a93ac97b952ac5cc9d06e42ad3d27a0",
@@ -3580,6 +3625,7 @@
         "9f24b142a9ae8eaaa9204bdfcbeae64920ac9a2d09f4c1251fa135b3d1a991de",
         "9f91ec5dcb7e1a911a7804f2fc8b7698fcc82e36d44e35a06012affd39ed0d16",
         "a3f8ac87c317ab4a3d88ca6c0a8e17073fbc800e5c9d3825d48913785ae16ca2",
+        "a5dbea673ed0b89878dd869ee6aadd2c3275cea7437b4b859f98023c5d3ed712",
         "a8c7ea1311ed619263a9f492a76c92e8d3b1b78422be5866328c902a1316a818",
         "a99bb5f71544cc66ca114dda81efe1ce1a9bd39b5f4439d794c198b45d7bef09",
         "a9bd44c4f0583d54ca25ee128d9b9e355d1a6b5fb8df73814af1ef7521609dab",
@@ -3747,6 +3793,7 @@
         "75398c51094e77f5abb13a5aee5c4c9e0b94c0629da1a09dcbba2fc4dff6025c",
         "756397dd635b4e7990e5d408c0e61b2be7dd3152f7c62d7f42215f1d99a28817",
         "769ebe131f84169bd1add63da2dc8b136a1cad3dd52f1ff646a4d85f6f6b82f8",
+        "788bb8beadc02bae345cbb33ce38c3cfe684d8caf1049ac2615f2f1a8feaae4d",
         "790e75bf5fc3a8b4ca2df604af1832bfbdb749c5a1eb66662a8ff6dc225543bb",
         "796cbbd1cb1a03bbfd8b2fb2bae73bbf3a197f802cd1d0cef89d3b9b89dd82df",
         "7a5227e8848ec979f944f96e837a40f38a93ac97b952ac5cc9d06e42ad3d27a0",
@@ -3785,6 +3832,7 @@
         "9f24b142a9ae8eaaa9204bdfcbeae64920ac9a2d09f4c1251fa135b3d1a991de",
         "9f91ec5dcb7e1a911a7804f2fc8b7698fcc82e36d44e35a06012affd39ed0d16",
         "a3f8ac87c317ab4a3d88ca6c0a8e17073fbc800e5c9d3825d48913785ae16ca2",
+        "a5dbea673ed0b89878dd869ee6aadd2c3275cea7437b4b859f98023c5d3ed712",
         "a8c7ea1311ed619263a9f492a76c92e8d3b1b78422be5866328c902a1316a818",
         "a99bb5f71544cc66ca114dda81efe1ce1a9bd39b5f4439d794c198b45d7bef09",
         "a9bd44c4f0583d54ca25ee128d9b9e355d1a6b5fb8df73814af1ef7521609dab",
