@@ -1,0 +1,1456 @@
+{
+  "sources": [
+    {
+      "name": "Ookla Speedtest Global Index",
+      "url": "https://www.speedtest.net/global-index"
+    },
+    {
+      "name": "ITU via World Bank, individuals using the internet",
+      "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    }
+  ],
+  "notes": "Speeds are median downloads in Mbps from Ookla's 2026-11 Speedtest Global Index, a rolling three-month aggregate. Ookla ranks only countries with enough tests, so many have no speed. Population online is each country's latest ITU estimate as published by the World Bank, left out when more than 10 years old.",
+  "regions": {
+    "ABW": {
+      "usersPct": 97.2,
+      "usersAsOf": "2017",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "AFG": {
+      "fixedMbps": 5,
+      "mobileMbps": 21.48,
+      "speedAsOf": "2026-11",
+      "usersPct": 16.1,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "AGO": {
+      "fixedMbps": 21.74,
+      "speedAsOf": "2026-11",
+      "usersPct": 40.7,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "ALB": {
+      "fixedMbps": 94.14,
+      "mobileMbps": 149.11,
+      "speedAsOf": "2026-11",
+      "usersPct": 85.9,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "AND": {
+      "fixedMbps": 272.23,
+      "speedAsOf": "2026-11",
+      "usersPct": 94.4,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "ARE": {
+      "fixedMbps": 375.47,
+      "mobileMbps": 691.13,
+      "speedAsOf": "2026-11",
+      "usersPct": 100,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "ARG": {
+      "fixedMbps": 153.37,
+      "mobileMbps": 71.61,
+      "speedAsOf": "2026-11",
+      "usersPct": 89.7,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "ARM": {
+      "fixedMbps": 93.15,
+      "mobileMbps": 76.3,
+      "speedAsOf": "2026-11",
+      "usersPct": 83.4,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "ATG": {
+      "fixedMbps": 46,
+      "speedAsOf": "2026-11",
+      "usersPct": 72.7,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "AUS": {
+      "fixedMbps": 185.69,
+      "mobileMbps": 123.67,
+      "speedAsOf": "2026-11",
+      "usersPct": 96.1,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "AUT": {
+      "fixedMbps": 125.14,
+      "mobileMbps": 121.08,
+      "speedAsOf": "2026-11",
+      "usersPct": 91.9,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "AZE": {
+      "fixedMbps": 94.21,
+      "mobileMbps": 96.13,
+      "speedAsOf": "2026-11",
+      "usersPct": 90.8,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "BDI": {
+      "usersPct": 8.6,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "BEL": {
+      "fixedMbps": 155.32,
+      "mobileMbps": 143.27,
+      "speedAsOf": "2026-11",
+      "usersPct": 96.5,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "BEN": {
+      "fixedMbps": 44,
+      "speedAsOf": "2026-11",
+      "usersPct": 34,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "BFA": {
+      "fixedMbps": 48.83,
+      "speedAsOf": "2026-11",
+      "usersPct": 28.3,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "BGD": {
+      "fixedMbps": 73.46,
+      "mobileMbps": 41.31,
+      "speedAsOf": "2026-11",
+      "usersPct": 53.4,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "BGR": {
+      "fixedMbps": 104.78,
+      "mobileMbps": 220.63,
+      "speedAsOf": "2026-11",
+      "usersPct": 79.7,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "BHR": {
+      "fixedMbps": 188.57,
+      "mobileMbps": 258.95,
+      "speedAsOf": "2026-11",
+      "usersPct": 100,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "BHS": {
+      "fixedMbps": 93.97,
+      "speedAsOf": "2026-11",
+      "usersPct": 92.5,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "BIH": {
+      "fixedMbps": 40.51,
+      "mobileMbps": 28.35,
+      "speedAsOf": "2026-11",
+      "usersPct": 90.1,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "BLR": {
+      "usersPct": 95.5,
+      "usersAsOf": "2025",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "BLZ": {
+      "fixedMbps": 50.34,
+      "speedAsOf": "2026-11",
+      "usersPct": 80,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "BMU": {
+      "usersPct": 98.4,
+      "usersAsOf": "2017",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "BOL": {
+      "fixedMbps": 84.33,
+      "mobileMbps": 26.38,
+      "speedAsOf": "2026-11",
+      "usersPct": 79.7,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "BRA": {
+      "fixedMbps": 247.24,
+      "mobileMbps": 270.97,
+      "speedAsOf": "2026-11",
+      "usersPct": 84.9,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "BRB": {
+      "fixedMbps": 131.49,
+      "speedAsOf": "2026-11",
+      "usersPct": 70.4,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "BRN": {
+      "fixedMbps": 83.75,
+      "mobileMbps": 226.74,
+      "speedAsOf": "2026-11",
+      "usersPct": 96.3,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "BTN": {
+      "usersPct": 91.3,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "BWA": {
+      "fixedMbps": 54.59,
+      "speedAsOf": "2026-11",
+      "usersPct": 57.5,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "CAF": {
+      "usersPct": 13.8,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "CAN": {
+      "fixedMbps": 272.72,
+      "mobileMbps": 95.39,
+      "speedAsOf": "2026-11",
+      "usersPct": 94.4,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "CHE": {
+      "fixedMbps": 307.75,
+      "mobileMbps": 119.91,
+      "speedAsOf": "2026-11",
+      "usersPct": 97.3,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "CHL": {
+      "fixedMbps": 422.1,
+      "mobileMbps": 88.14,
+      "speedAsOf": "2026-11",
+      "usersPct": 95.6,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "CHN": {
+      "fixedMbps": 151.55,
+      "mobileMbps": 159.09,
+      "speedAsOf": "2026-11",
+      "usersPct": 91.8,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "CIV": {
+      "fixedMbps": 71.12,
+      "speedAsOf": "2026-11",
+      "usersPct": 41.4,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "CMR": {
+      "fixedMbps": 16.87,
+      "speedAsOf": "2026-11",
+      "usersPct": 46.3,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "COD": {
+      "fixedMbps": 39.78,
+      "speedAsOf": "2026-11",
+      "usersPct": 19.7,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "COG": {
+      "fixedMbps": 40.4,
+      "speedAsOf": "2026-11",
+      "usersPct": 47.3,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "COL": {
+      "fixedMbps": 229.18,
+      "mobileMbps": 52.95,
+      "speedAsOf": "2026-11",
+      "usersPct": 79.3,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "COM": {
+      "usersPct": 32.5,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "CPV": {
+      "fixedMbps": 51.73,
+      "speedAsOf": "2026-11",
+      "usersPct": 74.7,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "CRI": {
+      "fixedMbps": 186.8,
+      "mobileMbps": 74.62,
+      "speedAsOf": "2026-11",
+      "usersPct": 90,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "CUB": {
+      "usersPct": 70.5,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "CUW": {
+      "usersPct": 68.1,
+      "usersAsOf": "2017",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "CYM": {
+      "usersPct": 81.1,
+      "usersAsOf": "2017",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "CYP": {
+      "fixedMbps": 168.84,
+      "mobileMbps": 116.68,
+      "speedAsOf": "2026-11",
+      "usersPct": 89.6,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "CZE": {
+      "fixedMbps": 94.62,
+      "mobileMbps": 99.32,
+      "speedAsOf": "2026-11",
+      "usersPct": 88.5,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "DEU": {
+      "fixedMbps": 105.5,
+      "mobileMbps": 299.68,
+      "speedAsOf": "2026-11",
+      "usersPct": 94.6,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "DJI": {
+      "usersPct": 65.3,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "DMA": {
+      "usersPct": 82,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "DNK": {
+      "fixedMbps": 302.64,
+      "mobileMbps": 174.14,
+      "speedAsOf": "2026-11",
+      "usersPct": 99.8,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "DOM": {
+      "fixedMbps": 75.6,
+      "mobileMbps": 119.88,
+      "speedAsOf": "2026-11",
+      "usersPct": 91,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "DZA": {
+      "fixedMbps": 94.52,
+      "mobileMbps": 90.09,
+      "speedAsOf": "2026-11",
+      "usersPct": 77.4,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "ECU": {
+      "fixedMbps": 213.8,
+      "mobileMbps": 73.32,
+      "speedAsOf": "2026-11",
+      "usersPct": 80.1,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "EGY": {
+      "fixedMbps": 110.53,
+      "mobileMbps": 52.29,
+      "speedAsOf": "2026-11",
+      "usersPct": 74.6,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "ERI": {
+      "usersPct": 14.3,
+      "usersAsOf": "2020",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "ESP": {
+      "fixedMbps": 278.96,
+      "mobileMbps": 103.1,
+      "speedAsOf": "2026-11",
+      "usersPct": 96.3,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "EST": {
+      "fixedMbps": 98.38,
+      "mobileMbps": 171.24,
+      "speedAsOf": "2026-11",
+      "usersPct": 92.2,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "ETH": {
+      "fixedMbps": 13.95,
+      "speedAsOf": "2026-11",
+      "usersPct": 21.9,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "FIN": {
+      "fixedMbps": 189.93,
+      "mobileMbps": 142.22,
+      "speedAsOf": "2026-11",
+      "usersPct": 94.1,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "FJI": {
+      "fixedMbps": 51.52,
+      "speedAsOf": "2026-11",
+      "usersPct": 74.7,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "FRA": {
+      "fixedMbps": 376.71,
+      "mobileMbps": 156.66,
+      "speedAsOf": "2026-11",
+      "usersPct": 89.6,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "FRO": {
+      "usersPct": 97.6,
+      "usersAsOf": "2017",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "FSM": {
+      "usersPct": 39.5,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "GAB": {
+      "fixedMbps": 49.1,
+      "speedAsOf": "2026-11",
+      "usersPct": 68.7,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "GBR": {
+      "fixedMbps": 209.75,
+      "mobileMbps": 86.83,
+      "speedAsOf": "2026-11",
+      "usersPct": 95.5,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "GEO": {
+      "fixedMbps": 51.82,
+      "mobileMbps": 155.65,
+      "speedAsOf": "2026-11",
+      "usersPct": 83.8,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "GHA": {
+      "fixedMbps": 60.85,
+      "mobileMbps": 31.02,
+      "speedAsOf": "2026-11",
+      "usersPct": 72.2,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "GIN": {
+      "fixedMbps": 18.21,
+      "speedAsOf": "2026-11",
+      "usersPct": 33.3,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "GMB": {
+      "usersPct": 57.1,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "GNB": {
+      "usersPct": 29.8,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "GNQ": {
+      "usersPct": 63.3,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "GRC": {
+      "fixedMbps": 100.84,
+      "mobileMbps": 156.16,
+      "speedAsOf": "2026-11",
+      "usersPct": 89.2,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "GRD": {
+      "fixedMbps": 92.3,
+      "speedAsOf": "2026-11",
+      "usersPct": 70.2,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "GRL": {
+      "usersPct": 69.5,
+      "usersAsOf": "2017",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "GTM": {
+      "fixedMbps": 99.4,
+      "mobileMbps": 68.02,
+      "speedAsOf": "2026-11",
+      "usersPct": 60.2,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "GUM": {
+      "usersPct": 80.5,
+      "usersAsOf": "2017",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "GUY": {
+      "fixedMbps": 172.71,
+      "speedAsOf": "2026-11",
+      "usersPct": 83,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "HKG": {
+      "fixedMbps": 377.39,
+      "mobileMbps": 98.08,
+      "speedAsOf": "2026-11",
+      "usersPct": 95.8,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "HND": {
+      "fixedMbps": 102.48,
+      "mobileMbps": 43.72,
+      "speedAsOf": "2026-11",
+      "usersPct": 58.6,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "HRV": {
+      "fixedMbps": 138.01,
+      "mobileMbps": 162.62,
+      "speedAsOf": "2026-11",
+      "usersPct": 85.9,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "HTI": {
+      "fixedMbps": 47.55,
+      "speedAsOf": "2026-11",
+      "usersPct": 47.9,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "HUN": {
+      "fixedMbps": 260.54,
+      "mobileMbps": 102.14,
+      "speedAsOf": "2026-11",
+      "usersPct": 92.8,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "IDN": {
+      "fixedMbps": 56.21,
+      "mobileMbps": 77.11,
+      "speedAsOf": "2026-11",
+      "usersPct": 77.6,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "IND": {
+      "fixedMbps": 65.99,
+      "mobileMbps": 133.42,
+      "speedAsOf": "2026-11",
+      "usersPct": 70,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "IRL": {
+      "fixedMbps": 220.94,
+      "mobileMbps": 91.38,
+      "speedAsOf": "2026-11",
+      "usersPct": 97.2,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "IRN": {
+      "usersPct": 85.3,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "IRQ": {
+      "fixedMbps": 54.9,
+      "mobileMbps": 71.84,
+      "speedAsOf": "2026-11",
+      "usersPct": 81.5,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "ISL": {
+      "fixedMbps": 335.78,
+      "speedAsOf": "2026-11",
+      "usersPct": 98.2,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "ISR": {
+      "fixedMbps": 301.75,
+      "mobileMbps": 74.74,
+      "speedAsOf": "2026-11",
+      "usersPct": 88.2,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "ITA": {
+      "fixedMbps": 133.2,
+      "mobileMbps": 93.14,
+      "speedAsOf": "2026-11",
+      "usersPct": 90.3,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "JAM": {
+      "fixedMbps": 99.62,
+      "speedAsOf": "2026-11",
+      "usersPct": 90.1,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "JOR": {
+      "fixedMbps": 204.95,
+      "mobileMbps": 52.16,
+      "speedAsOf": "2026-11",
+      "usersPct": 95.6,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "JPN": {
+      "fixedMbps": 247.73,
+      "mobileMbps": 71.51,
+      "speedAsOf": "2026-11",
+      "usersPct": 85.5,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "KAZ": {
+      "fixedMbps": 90.81,
+      "mobileMbps": 98.8,
+      "speedAsOf": "2026-11",
+      "usersPct": 93.4,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "KEN": {
+      "fixedMbps": 23.4,
+      "mobileMbps": 41.01,
+      "speedAsOf": "2026-11",
+      "usersPct": 35,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "KGZ": {
+      "fixedMbps": 90.77,
+      "mobileMbps": 49.94,
+      "speedAsOf": "2026-11",
+      "usersPct": 92,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "KHM": {
+      "fixedMbps": 56.14,
+      "mobileMbps": 140.87,
+      "speedAsOf": "2026-11",
+      "usersPct": 68.5,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "KIR": {
+      "usersPct": 89.4,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "KNA": {
+      "fixedMbps": 92.92,
+      "speedAsOf": "2026-11",
+      "usersPct": 76.9,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "KOR": {
+      "fixedMbps": 254.51,
+      "mobileMbps": 267.4,
+      "speedAsOf": "2026-11",
+      "usersPct": 96.1,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "KWT": {
+      "fixedMbps": 268.62,
+      "mobileMbps": 427.38,
+      "speedAsOf": "2026-11",
+      "usersPct": 100,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "LAO": {
+      "fixedMbps": 60.33,
+      "mobileMbps": 50,
+      "speedAsOf": "2026-11",
+      "usersPct": 65.6,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "LBN": {
+      "fixedMbps": 23.6,
+      "mobileMbps": 45.96,
+      "speedAsOf": "2026-11",
+      "usersPct": 80.6,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "LBR": {
+      "usersPct": 32.2,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "LBY": {
+      "fixedMbps": 10.64,
+      "mobileMbps": 21.05,
+      "speedAsOf": "2026-11",
+      "usersPct": 82,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "LCA": {
+      "usersPct": 68.2,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "LIE": {
+      "usersPct": 98.3,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "LKA": {
+      "fixedMbps": 40.11,
+      "mobileMbps": 62.14,
+      "speedAsOf": "2026-11",
+      "usersPct": 49.9,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "LSO": {
+      "usersPct": 51.8,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "LTU": {
+      "fixedMbps": 209.36,
+      "mobileMbps": 134.57,
+      "speedAsOf": "2026-11",
+      "usersPct": 89.2,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "LUX": {
+      "fixedMbps": 236.09,
+      "speedAsOf": "2026-11",
+      "usersPct": 99.1,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "LVA": {
+      "fixedMbps": 148.09,
+      "mobileMbps": 142.19,
+      "speedAsOf": "2026-11",
+      "usersPct": 94.4,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "MAC": {
+      "fixedMbps": 349.11,
+      "speedAsOf": "2026-11",
+      "usersPct": 89.8,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "MAR": {
+      "fixedMbps": 58.48,
+      "mobileMbps": 75.51,
+      "speedAsOf": "2026-11",
+      "usersPct": 91.2,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "MCO": {
+      "usersPct": 99,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "MDA": {
+      "fixedMbps": 157.1,
+      "mobileMbps": 72.44,
+      "speedAsOf": "2026-11",
+      "usersPct": 77.4,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "MDG": {
+      "fixedMbps": 30.99,
+      "speedAsOf": "2026-11",
+      "usersPct": 18.7,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "MDV": {
+      "usersPct": 85.2,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "MEX": {
+      "fixedMbps": 136.72,
+      "mobileMbps": 47.47,
+      "speedAsOf": "2026-11",
+      "usersPct": 83.1,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "MHL": {
+      "usersPct": 65.9,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "MKD": {
+      "fixedMbps": 73.35,
+      "mobileMbps": 212.58,
+      "speedAsOf": "2026-11",
+      "usersPct": 93.1,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "MLI": {
+      "fixedMbps": 33.32,
+      "speedAsOf": "2026-11",
+      "usersPct": 36.8,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "MLT": {
+      "fixedMbps": 213.26,
+      "speedAsOf": "2026-11",
+      "usersPct": 93.9,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "MMR": {
+      "fixedMbps": 23.18,
+      "speedAsOf": "2026-11",
+      "usersPct": 45.4,
+      "usersAsOf": "2020",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "MNE": {
+      "fixedMbps": 130.81,
+      "speedAsOf": "2026-11",
+      "usersPct": 94.1,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "MNG": {
+      "fixedMbps": 84.93,
+      "speedAsOf": "2026-11",
+      "usersPct": 85.1,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "MOZ": {
+      "fixedMbps": 47.87,
+      "speedAsOf": "2026-11",
+      "usersPct": 20.5,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "MRT": {
+      "fixedMbps": 58.36,
+      "speedAsOf": "2026-11",
+      "usersPct": 45.8,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "MUS": {
+      "fixedMbps": 68.21,
+      "speedAsOf": "2026-11",
+      "usersPct": 73.3,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "MWI": {
+      "usersPct": 19,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "MYS": {
+      "fixedMbps": 190.06,
+      "mobileMbps": 167.44,
+      "speedAsOf": "2026-11",
+      "usersPct": 98.3,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "NAM": {
+      "fixedMbps": 19.05,
+      "speedAsOf": "2026-11",
+      "usersPct": 64.9,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "NCL": {
+      "usersPct": 82,
+      "usersAsOf": "2017",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "NER": {
+      "usersPct": 39.5,
+      "usersAsOf": "2025",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "NGA": {
+      "fixedMbps": 39.42,
+      "mobileMbps": 44.75,
+      "speedAsOf": "2026-11",
+      "usersPct": 41.2,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "NIC": {
+      "fixedMbps": 105.46,
+      "mobileMbps": 29.93,
+      "speedAsOf": "2026-11",
+      "usersPct": 61.4,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "NLD": {
+      "fixedMbps": 247.31,
+      "mobileMbps": 162.86,
+      "speedAsOf": "2026-11",
+      "usersPct": 97,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "NOR": {
+      "fixedMbps": 176.64,
+      "mobileMbps": 151.9,
+      "speedAsOf": "2026-11",
+      "usersPct": 99,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "NPL": {
+      "fixedMbps": 84.73,
+      "speedAsOf": "2026-11",
+      "usersPct": 46.3,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "NRU": {
+      "usersPct": 83,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "NZL": {
+      "fixedMbps": 212.12,
+      "mobileMbps": 150.24,
+      "speedAsOf": "2026-11",
+      "usersPct": 93.5,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "OMN": {
+      "fixedMbps": 113.78,
+      "mobileMbps": 169.09,
+      "speedAsOf": "2026-11",
+      "usersPct": 95.3,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "PAK": {
+      "fixedMbps": 19.98,
+      "mobileMbps": 32.67,
+      "speedAsOf": "2026-11",
+      "usersPct": 57.3,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "PAN": {
+      "fixedMbps": 232.94,
+      "mobileMbps": 35.51,
+      "speedAsOf": "2026-11",
+      "usersPct": 72.8,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "PER": {
+      "fixedMbps": 267.07,
+      "mobileMbps": 64.62,
+      "speedAsOf": "2026-11",
+      "usersPct": 82,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "PHL": {
+      "fixedMbps": 124.02,
+      "mobileMbps": 71,
+      "speedAsOf": "2026-11",
+      "usersPct": 67.3,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "PLW": {
+      "usersPct": 83.9,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "PNG": {
+      "fixedMbps": 69.07,
+      "speedAsOf": "2026-11",
+      "usersPct": 18.8,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "POL": {
+      "fixedMbps": 242.07,
+      "mobileMbps": 125.46,
+      "speedAsOf": "2026-11",
+      "usersPct": 89.7,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "PRI": {
+      "usersPct": 87.3,
+      "usersAsOf": "2022",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "PRT": {
+      "fixedMbps": 278.83,
+      "mobileMbps": 146.01,
+      "speedAsOf": "2026-11",
+      "usersPct": 89.5,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "PRY": {
+      "fixedMbps": 166.17,
+      "mobileMbps": 24.72,
+      "speedAsOf": "2026-11",
+      "usersPct": 85.4,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "PSE": {
+      "fixedMbps": 92.92,
+      "speedAsOf": "2026-11",
+      "usersPct": 86.6,
+      "usersAsOf": "2023",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "PYF": {
+      "usersPct": 72.7,
+      "usersAsOf": "2017",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "QAT": {
+      "fixedMbps": 236.31,
+      "mobileMbps": 559.84,
+      "speedAsOf": "2026-11",
+      "usersPct": 98.1,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "ROU": {
+      "fixedMbps": 291.11,
+      "mobileMbps": 87.39,
+      "speedAsOf": "2026-11",
+      "usersPct": 93.2,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "RUS": {
+      "usersPct": 95.6,
+      "usersAsOf": "2025",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "RWA": {
+      "fixedMbps": 39.34,
+      "speedAsOf": "2026-11",
+      "usersPct": 31.7,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "SAU": {
+      "fixedMbps": 186.09,
+      "mobileMbps": 225.17,
+      "speedAsOf": "2026-11",
+      "usersPct": 100,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "SDN": {
+      "usersPct": 18.6,
+      "usersAsOf": "2017",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "SEN": {
+      "fixedMbps": 51.72,
+      "speedAsOf": "2026-11",
+      "usersPct": 62.3,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "SGP": {
+      "fixedMbps": 487.82,
+      "mobileMbps": 172.9,
+      "speedAsOf": "2026-11",
+      "usersPct": 97.4,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "SLB": {
+      "usersPct": 29,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "SLE": {
+      "usersPct": 25.1,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "SLV": {
+      "fixedMbps": 145.11,
+      "mobileMbps": 39.36,
+      "speedAsOf": "2026-11",
+      "usersPct": 82.2,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "SMR": {
+      "usersPct": 97.4,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "SOM": {
+      "fixedMbps": 34.37,
+      "speedAsOf": "2026-11",
+      "usersPct": 27.9,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "SRB": {
+      "fixedMbps": 129.91,
+      "mobileMbps": 171.6,
+      "speedAsOf": "2026-11",
+      "usersPct": 90,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "SSD": {
+      "usersPct": 6.7,
+      "usersAsOf": "2019",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "STP": {
+      "usersPct": 59.1,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "SUR": {
+      "fixedMbps": 206.88,
+      "speedAsOf": "2026-11",
+      "usersPct": 87.4,
+      "usersAsOf": "2023",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "SVK": {
+      "fixedMbps": 138.89,
+      "mobileMbps": 133.33,
+      "speedAsOf": "2026-11",
+      "usersPct": 89.8,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "SVN": {
+      "fixedMbps": 225.8,
+      "mobileMbps": 150.42,
+      "speedAsOf": "2026-11",
+      "usersPct": 91.6,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "SWE": {
+      "fixedMbps": 219.35,
+      "mobileMbps": 161.67,
+      "speedAsOf": "2026-11",
+      "usersPct": 95.8,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "SWZ": {
+      "usersPct": 63.4,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "SYC": {
+      "usersPct": 87.8,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "SYR": {
+      "usersPct": 33.8,
+      "usersAsOf": "2018",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "TCD": {
+      "usersPct": 12.6,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "TGO": {
+      "fixedMbps": 34.24,
+      "speedAsOf": "2026-11",
+      "usersPct": 39.5,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "THA": {
+      "fixedMbps": 303.95,
+      "mobileMbps": 133.12,
+      "speedAsOf": "2026-11",
+      "usersPct": 92.3,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "TJK": {
+      "fixedMbps": 58.86,
+      "speedAsOf": "2026-11",
+      "usersPct": 55.8,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "TKM": {
+      "usersPct": 18,
+      "usersAsOf": "2016",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "TLS": {
+      "usersPct": 35,
+      "usersAsOf": "2021",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "TON": {
+      "usersPct": 67.4,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "TTO": {
+      "fixedMbps": 180.25,
+      "speedAsOf": "2026-11",
+      "usersPct": 82.2,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "TUN": {
+      "fixedMbps": 25.2,
+      "mobileMbps": 60.28,
+      "speedAsOf": "2026-11",
+      "usersPct": 77.7,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "TUR": {
+      "fixedMbps": 92.15,
+      "mobileMbps": 144.28,
+      "speedAsOf": "2026-11",
+      "usersPct": 89.8,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "TWN": {
+      "fixedMbps": 303.97,
+      "mobileMbps": 111.66,
+      "speedAsOf": "2026-11",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "TZA": {
+      "fixedMbps": 41.61,
+      "mobileMbps": 32.2,
+      "speedAsOf": "2026-11",
+      "usersPct": 31.2,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "UGA": {
+      "fixedMbps": 42.53,
+      "speedAsOf": "2026-11",
+      "usersPct": 8.9,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "UKR": {
+      "fixedMbps": 93.39,
+      "mobileMbps": 69.24,
+      "speedAsOf": "2026-11",
+      "usersPct": 82.5,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "URY": {
+      "fixedMbps": 191.76,
+      "speedAsOf": "2026-11",
+      "usersPct": 92,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "USA": {
+      "fixedMbps": 326.84,
+      "mobileMbps": 204.16,
+      "speedAsOf": "2026-11",
+      "usersPct": 94.7,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "UZB": {
+      "fixedMbps": 95.46,
+      "mobileMbps": 68.66,
+      "speedAsOf": "2026-11",
+      "usersPct": 89.5,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "VCT": {
+      "usersPct": 76.2,
+      "usersAsOf": "2024",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "VEN": {
+      "fixedMbps": 138.16,
+      "mobileMbps": 29.14,
+      "speedAsOf": "2026-11",
+      "usersPct": 76.7,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "VGB": {
+      "usersPct": 77.7,
+      "usersAsOf": "2017",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "VIR": {
+      "usersPct": 64.4,
+      "usersAsOf": "2017",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "VNM": {
+      "fixedMbps": 341.93,
+      "mobileMbps": 205.36,
+      "speedAsOf": "2026-11",
+      "usersPct": 87.1,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "VUT": {
+      "usersPct": 22.4,
+      "usersAsOf": "2015",
+      "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    },
+    "XKX": {
+      "fixedMbps": 93.93,
+      "mobileMbps": 189.76,
+      "speedAsOf": "2026-11",
+      "usersPct": 89.4,
+      "usersAsOf": "2018",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "YEM": {
+      "fixedMbps": 14.79,
+      "speedAsOf": "2026-11",
+      "usersPct": 17.5,
+      "usersAsOf": "2019",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "ZAF": {
+      "fixedMbps": 51.25,
+      "mobileMbps": 65.89,
+      "speedAsOf": "2026-11",
+      "usersPct": 78.4,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "ZMB": {
+      "fixedMbps": 35.51,
+      "speedAsOf": "2026-11",
+      "usersPct": 29.7,
+      "usersAsOf": "2025",
+      "source": "https://www.speedtest.net/global-index"
+    },
+    "ZWE": {
+      "fixedMbps": 23.85,
+      "speedAsOf": "2026-11",
+      "usersPct": 41.6,
+      "usersAsOf": "2024",
+      "source": "https://www.speedtest.net/global-index"
+    }
+  }
+}
