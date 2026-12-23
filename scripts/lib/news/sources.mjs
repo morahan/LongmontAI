@@ -28,7 +28,11 @@ export function publishedDay(value) {
   let day = null;
   if (iso) day = `${iso[1]}-${iso[2]}-${iso[3]}`;
   else if (printed) day = `${printed[3]}-${String(MONTHS.indexOf(printed[1].toLowerCase()) + 1).padStart(2, '0')}-${printed[2].padStart(2, '0')}`;
-  else if (/^\w{3}, \d{1,2} \w{3} \d{4} /.test(text) && Number.isFinite(Date.parse(text))) day = new Date(text).toISOString().slice(0, 10);
+  else {
+    // RSS: keep the day as written instead of converting it to UTC.
+    const [, dayOfMonth, month, year] = text.match(/^\w{3}, (\d{1,2}) (\w{3}) (20\d\d) \d\d:/) ?? [];
+    if (MONTHS.includes(month?.toLowerCase())) day = `${year}-${String(MONTHS.indexOf(month.toLowerCase()) + 1).padStart(2, '0')}-${dayOfMonth.padStart(2, '0')}`;
+  }
   if (!day) return null;
   const check = new Date(`${day}T00:00:00Z`);
   return Number.isFinite(check.getTime()) && check.toISOString().startsWith(day) ? day : null;
@@ -36,8 +40,17 @@ export function publishedDay(value) {
 
 const tagValue = (text, tag) => text.match(new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)</${tag}>`, 'i'))?.[1];
 
+/** Elements by tag, found by splitting so a broken multi-megabyte page stays cheap to scan. */
+export function elements(body, tag) {
+  return body.split(new RegExp(`<${tag}(?=[\\s>])`, 'i')).slice(1).flatMap((chunk) => {
+    const open = chunk.indexOf('>');
+    const close = chunk.search(new RegExp(`</${tag}>`, 'i'));
+    return open >= 0 && close > open ? [{ attributes: chunk.slice(0, open), inner: chunk.slice(open + 1, close) }] : [];
+  });
+}
+
 function rss(body) {
-  return [...body.matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)].map(([, item]) => ({
+  return elements(body, 'item').map(({ inner: item }) => ({
     title: tagValue(item, 'title'),
     url: decodeText(tagValue(item, 'link')),
     date: decodeText(tagValue(item, 'pubDate')),
@@ -48,7 +61,7 @@ function rss(body) {
 
 // Listings whose cards are one <a> holding a heading, a date and maybe a teaser.
 function cardLinks(body) {
-  return [...body.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)].flatMap(([, attributes, inner]) => {
+  return elements(body, 'a').flatMap(({ attributes, inner }) => {
     const url = attributes.match(/\bhref="([^"]+)"/i)?.[1];
     const date = inner.match(/<time\b[^>]*datetime="([^"]+)"/i)?.[1] ?? decodeText(inner).match(PRINTED_DATE)?.[0];
     if (!url || !date) return [];
@@ -102,7 +115,7 @@ function kimi(body) {
 }
 
 function microsoftAi(body) {
-  return [...body.matchAll(/<article\b[\s\S]*?<\/article>/gi)].map(([card]) => ({
+  return elements(body, 'article').map(({ inner: card }) => ({
     title: tagValue(card, 'h2') ?? tagValue(card, 'h3'),
     url: card.match(/\bhref="(https:\/\/microsoft\.ai\/[^"]+)"/i)?.[1],
     date: card.match(/<time\b[^>]*datetime="([^"]+)"/i)?.[1],
@@ -175,7 +188,7 @@ export const newsSources = [
   { id: 'kimi-news', company: 'Moonshot AI (Kimi)', name: 'Kimi News', url: 'https://www.kimi.ai/news/', parse: kimi },
   { id: 'zai', company: 'Z.ai (GLM)', name: 'Z.ai Release Notes', url: 'https://docs.z.ai/release-notes/new-released.md', home: 'https://docs.z.ai/release-notes/new-released', parse: zaiReleases },
   { id: 'minimax', company: 'MiniMax', name: 'MiniMax Research', url: 'https://www.minimax.io/blog', parse: cardLinks },
-  { id: 'bytedance-seed', company: 'ByteDance (Seed)', name: 'ByteDance Seed', url: 'https://seed.bytedance.com/en/research', parse: cardLinks },
+  { id: 'bytedance-seed', company: 'ByteDance (Seed)', name: 'ByteDance Seed', url: 'https://seed.bytedance.com/en/research', parse: (body) => cardLinks(body.replaceAll('ReleasedToward', 'Released Toward')) },
   { id: 'tencent-hy', company: 'Tencent (Hunyuan)', name: 'Tencent Hy Research', url: 'https://api.hunyuan.tencent.com/api/blog/publicList', home: 'https://hy.tencent.com/research', body: { pageNumber: 1, pageSize: 10 }, parse: tencentHy, linkHosts: ['hy.tencent.com'] },
   { id: 'baidu-ernie', company: 'Baidu (ERNIE)', name: 'ERNIE Blog', url: 'https://ernie.baidu.com/blog/', parse: cardLinks },
 ].map((source) => ({

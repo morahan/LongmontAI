@@ -19,10 +19,11 @@ function fail(response, error, fallback) {
 }
 
 /**
- * Vercel crons are UTC only, so vercel.json calls this at 06:00 and 07:00 UTC.
- * Exactly one of those is midnight in Denver on any day; the other is a no-op.
- * The day claim then makes duplicate deliveries harmless. `?force=1` (still
- * authenticated) skips both checks for a first fill or a manual retry.
+ * Vercel crons are UTC only, so vercel.json calls this at 06:00, 07:00 and
+ * 08:00 UTC. On any day one of those is midnight in Denver and the next is 1am.
+ * The first to succeed claims the day, so 1am acts only if midnight failed or
+ * arrived late. `?force=1` (still authenticated) skips both checks for a first
+ * fill or a manual retry.
  */
 export function createNewsRefreshHandler({ env = process.env, fetchImpl = fetch, now = () => new Date(), sources } = {}) {
   return async function newsRefreshHandler(request, response) {
@@ -32,7 +33,7 @@ export function createNewsRefreshHandler({ env = process.env, fetchImpl = fetch,
       const startedAt = now();
       const { day, hour } = denverClock(startedAt);
       const force = request.query?.force === '1';
-      if (!force && hour !== 0) return sendJson(response, 200, { ok: true, skipped: true, reason: 'not_midnight', day });
+      if (!force && hour > 1) return sendJson(response, 200, { ok: true, skipped: true, reason: 'outside_window', day });
 
       const store = createNewsStore({ env, fetchImpl });
       if (!force && !await store.claimDay(day)) {

@@ -84,14 +84,17 @@ test('a duplicate or late cron delivery on the same local day does not refresh a
   assert.equal((await call(handler, { query: { force: '1' } })).body.skipped, undefined);
 });
 
-test('a total outage keeps the last good feed and frees the day for a retry', async () => {
+test('a total outage keeps the last good feed and lets the 1am call retry the same day', async () => {
   let up = false;
+  let clock;
   const { redis, fetchImpl } = world({ listing: () => (up ? new Response(rssBody(rssItem('Back', 'Tue, 22 Dec 2026 12:00:00 GMT'))) : new Response('', { status: 500 })) });
   redis.set('longmontai:news:feed', JSON.stringify({ checkedAt: 'old', sources: [], items: [] }));
-  const handler = createNewsRefreshHandler({ env, fetchImpl, now: () => now, sources: [openai] });
+  const handler = createNewsRefreshHandler({ env, fetchImpl, now: () => clock, sources: [openai] });
+  clock = now;
   assert.equal((await call(handler)).code, 500);
   assert.equal(JSON.parse(redis.get('longmontai:news:feed')).checkedAt, 'old');
   up = true;
+  clock = new Date(now.getTime() + HOUR);
   assert.equal((await call(handler)).body.items, 1);
 });
 
@@ -121,6 +124,42 @@ test('entries without a real date, title or official link are dropped, never rep
   assert.equal(publishedDay('2026-02-30'), null);
   assert.equal(publishedDay('Jul 2026'), null);
   assert.throws(() => parseListing('<html>redesigned</html>', openai, { now }), /layout may have changed/);
+});
+
+test('a busy day is kept whole, and a title reused weeks later is a separate post', () => {
+  const busy = Array.from({ length: 14 }, (_, index) => rssItem(`Post ${index}`, 'Tue, 22 Dec 2026 12:00:00 GMT'));
+  assert.equal(parseListing(rssBody(...busy), openai, { now }).length, 14);
+  const older = Array.from({ length: 14 }, (_, index) => rssItem(`Post ${index}`, 'Tue, 01 Dec 2026 12:00:00 GMT'));
+  assert.equal(parseListing(rssBody(...older), openai, { now }).length, 8);
+  const update = (date) => ({ title: 'V4 Update', date, url: `https://openai.com/#${date}`, company: 'OpenAI' });
+  assert.equal(mergeNews([update('2026-08-13')], [update('2026-12-22')], { now }).length, 2);
+});
+
+test('RSS days stay as printed, and a broken multi-megabyte page parses quickly', () => {
+  assert.equal(publishedDay('Mon, 21 Dec 2026 20:00:00 -0500'), '2026-12-21');
+  assert.equal(publishedDay('Tue, 22 Dec 2026 03:00:00 +0800'), '2026-12-22');
+  const started = performance.now();
+  assert.throws(() => parseListing('<item>'.repeat(400_000), openai, { now }));
+  assert.throws(() => parseListing('<a href="x">'.repeat(200_000), source('cohere'), { now }));
+  assert.ok(performance.now() - started < 5000);
+});
+
+test('site-wide boilerplate never becomes a post summary, and work stops at the deadline', async () => {
+  const post = { title: 'Keyrings watermark', url: 'https://mistral.ai/news/k', sourceId: 'mistral', company: 'Mistral AI', description: '' };
+  const page = (text) => async () => new Response(`<meta name="description" content="The most powerful AI platform for enterprises."><p>Try adjusting your search or filters to find what you are looking for today.</p><p>${text}</p>`);
+  const summary = async (text, options) => (await summarizeNews([post], { env: {}, fetchImpl: page(text), ...options })).items[0].summary;
+  const real = 'Keyrings is a new way to mark generated text without distorting it.';
+  assert.equal(await summary(real), real);
+  assert.equal(await summary('Nothing here is about the post, so there is no usable excerpt.'), undefined);
+  assert.equal(await summary(real, { deadline: 0 }), undefined);
+});
+
+test('an unreadable stored feed is repaired by the next refresh', async () => {
+  const { redis, fetchImpl } = world();
+  redis.set('longmontai:news:feed', '{broken');
+  assert.equal((await call(createNewsFeedHandler({ env, fetchImpl }))).body.items.length, seed.items.length);
+  await call(createNewsRefreshHandler({ env, fetchImpl, now: () => now, sources: [openai] }));
+  assert.equal(JSON.parse(redis.get('longmontai:news:feed')).checkedAt, now.toISOString());
 });
 
 test('a modification date is labelled as updated, not published', () => {

@@ -4,13 +4,13 @@
 
 ## How it refreshes
 
-1. Vercel cron calls `/api/news/refresh` at 06:00 and 07:00 UTC. Vercel crons only run in UTC, so both hours are needed to cover daylight saving time.
-2. The handler checks the clock in `America/Denver` and continues only when the hour is midnight. That is 06:00 UTC in summer and 07:00 UTC in winter. The other call does nothing. Clocks change at 2am, so every local day has one midnight, including the two change days.
-3. It claims the local day in Redis. A duplicate delivery finds the claim and does nothing.
+1. Vercel cron calls `/api/news/refresh` at 06:00, 07:00 and 08:00 UTC. Vercel crons only run in UTC, so several hours are needed to cover daylight saving time.
+2. The handler checks the clock in `America/Denver` and continues only from midnight to 1:59am. Midnight is 06:00 UTC in summer and 07:00 UTC in winter. The 1am call is a retry, and does nothing if midnight worked. The third call does nothing. Clocks change at 2am, so every local day has one midnight, including the two change days.
+3. It claims the local day in Redis. A later or duplicate call finds the claim and does nothing.
 4. It fetches each listing in `scripts/lib/news/sources.mjs`, merges new posts into the stored feed, summarizes posts that have no summary, and saves the result.
 5. The page loads `/api/news/feed`, which is cached for five minutes. No deployment is needed for new posts to appear.
 
-If one source fails, the rest still update and its older posts stay. If every source fails, the last good feed stays and the day's claim is released so a manual retry works. Vercel does not retry a failed cron.
+If one source fails, the rest still update and its older posts stay. If every source fails, the last good feed stays and the day's claim is released so the 1am call or a manual retry can run.
 
 ## Setup
 
@@ -21,7 +21,7 @@ If one source fails, the rest still update and its older posts stay. If every so
 | `OPENAI_API_KEY` | Nightly summaries. Without it a new post shows one short sentence from the publisher, quoted and labelled. |
 | `NEWS_SUMMARY_MODEL` | Optional. Defaults to `NEWSLETTER_CURATOR_MODEL`, then `gpt-5-mini`. |
 
-Crons run on production deployments only. The two daily calls need a Vercel plan that allows more than one run a day, as the existing edition email cron already does.
+Crons run on production deployments only. The three daily calls need a Vercel plan that allows more than one run a day, as the existing edition email cron already does.
 
 After the first production deploy, fill the store without waiting for midnight:
 
@@ -29,7 +29,7 @@ After the first production deploy, fill the store without waiting for midnight:
 curl -H "Authorization: Bearer $CRON_SECRET" "https://longmontai.com/api/news/refresh?force=1"
 ```
 
-The response names any source that failed. `force=1` skips the midnight check and the daily claim, so it also works for a retry.
+The response names any source that failed. `force=1` skips the time check and the daily claim, so it also works for a retry.
 
 ## Storage
 

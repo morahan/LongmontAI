@@ -1,5 +1,5 @@
 import { readBoundedResponseJson } from '../newsletter/shared.mjs';
-import { articleEvidence } from './collect.mjs';
+import { articleEvidence, mentionsTitle } from './collect.mjs';
 
 export const SUMMARY_MAX = 220;
 const EXCERPT_MAX = 140;
@@ -12,10 +12,16 @@ function clip(text, max) {
   return `${cut.slice(0, cut.lastIndexOf(' ')).replace(/[\s,;:.–—-]+$/, '')}…`;
 }
 
-/** The publisher's own first sentence, kept short and shown as a quote. */
-export function publisherExcerpt(evidence) {
-  const sentence = evidence.match(/^.{20,}?[.!?](?=\s|$)/)?.[0] ?? evidence;
-  return clip(sentence.trim(), EXCERPT_MAX);
+/**
+ * One short sentence in the publisher's words, shown as a quote. A listing
+ * teaser is about the post by definition. Text read from the article page must
+ * mention the title, or there is no excerpt.
+ */
+export function publisherExcerpt(item, evidence) {
+  const teaser = item.description.length >= 40 ? item.description : null;
+  const sentences = (teaser ?? evidence).match(/.{20,}?(?:[.!?](?=\s|$)|$)/g) ?? [];
+  const sentence = teaser ? sentences[0] : sentences.find((text) => mentionsTitle(text, item.title));
+  return sentence ? clip(sentence.trim(), EXCERPT_MAX) : null;
 }
 
 const responseText = (json) => (json?.output ?? [])
@@ -48,17 +54,19 @@ async function summarizeBatch(batch, { env, fetchImpl }) {
 /**
  * Summarize entries that have no written summary yet. Without a key, or when a
  * request fails, an entry falls back to a short labelled publisher excerpt and
- * is tried again on the next refresh.
+ * is tried again on the next refresh, as is anything left at the deadline.
  */
-export async function summarizeNews(items, { env = process.env, fetchImpl = fetch } = {}) {
+export async function summarizeNews(items, { env = process.env, fetchImpl = fetch, deadline = Infinity } = {}) {
   const pending = items.filter((item) => !item.summary || (item.summaryBy === 'publisher' && env.OPENAI_API_KEY));
   const written = new Map();
   let failures = 0;
-  for (let index = 0; index < pending.length; index += BATCH) {
+  for (let index = 0; index < pending.length && Date.now() < deadline; index += BATCH) {
     const batch = await Promise.all(pending.slice(index, index + BATCH)
-      .map(async (item) => ({ item, evidence: await articleEvidence({ description: '', ...item }, { fetchImpl }) })));
+      .map((item) => ({ description: '', ...item }))
+      .map(async (item) => ({ item, evidence: await articleEvidence(item, { fetchImpl }) })));
     for (const { item, evidence } of batch) {
-      if (!item.summary && evidence) written.set(item.url, { summary: publisherExcerpt(evidence), summaryBy: 'publisher' });
+      const excerpt = !item.summary && publisherExcerpt(item, evidence);
+      if (excerpt) written.set(item.url, { summary: excerpt, summaryBy: 'publisher' });
     }
     if (!env.OPENAI_API_KEY) continue;
     try {

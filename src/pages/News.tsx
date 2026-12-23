@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight, Newspaper } from 'lucide-react';
 import bundledFeed from '../data/newsFeed.generated.json';
 
@@ -40,6 +40,16 @@ export default function News() {
   const [company, setCompany] = useState(ALL);
   const [topic, setTopic] = useState(ALL);
   const [visible, setVisible] = useState(PAGE_SIZE);
+
+  const listRef = useRef<HTMLOListElement>(null);
+  const firstNew = useRef<number | null>(null);
+
+  // Keyboard and screen reader users continue from the first post just added.
+  useEffect(() => {
+    if (firstNew.current === null) return;
+    listRef.current?.children[firstNew.current]?.querySelector('a')?.focus({ preventScroll: true });
+    firstNew.current = null;
+  }, [visible]);
 
   // The bundled copy renders at once; the nightly copy replaces it when newer.
   useEffect(() => {
@@ -96,11 +106,11 @@ export default function News() {
             {companies.map((name) => <option key={name}>{name}</option>)}
           </select>
         </label>
-        <p role="status">{matches.length} {matches.length === 1 ? 'post' : 'posts'}</p>
+        <p role="status">Showing {Math.min(visible, matches.length)} of {matches.length}</p>
       </section>
 
       {matches.length === 0 && <p className="news-empty">No recent posts match these filters.</p>}
-      <ol className="news-list">
+      <ol ref={listRef} className="news-list">
         {matches.slice(0, visible).map((item) => (
           <li key={item.url}>
             <article>
@@ -122,7 +132,7 @@ export default function News() {
         ))}
       </ol>
       {matches.length > visible && (
-        <button type="button" className="news-more" onClick={() => setVisible(visible + PAGE_SIZE)}>Show more posts</button>
+        <button type="button" className="news-more" onClick={() => { firstNew.current = visible; setVisible(visible + PAGE_SIZE); }}>Show more posts</button>
       )}
 
       <section className="news-sources" aria-labelledby="news-sources-title">

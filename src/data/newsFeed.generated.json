@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T20:00:45.890Z",
+  "checkedAt": "2026-12-23T20:11:33.253Z",
   "sources": [
     {
       "id": "openai",
@@ -336,7 +336,7 @@
       "source": "Amazon Science",
       "sourceId": "amazon-science",
       "topic": "Research",
-      "summary": "Amazon named its latest research award winners: academics at more than 33 universities in five countries, who get funding and AWS credits.",
+      "summary": "Amazon named 46 research award winners at 33 universities in five countries. They get funding, AWS credits and access to Amazon data and tools.",
       "summaryBy": "editor"
     },
     {
@@ -433,6 +433,18 @@
       "sourceId": "openai",
       "topic": "Research",
       "summary": "In two preprints, physicists describe using GPT-Ada to model an accelerating universe and get closer to simulating the Standard Model in real time.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "date": "2026-12-21",
+      "dateType": "published",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "sourceId": "openai",
+      "topic": "Product",
+      "summary": "OpenAI says Hebbia's finance research tool reaches correct answers in 40% fewer steps after moving to GPT-6.3 Astra.",
       "summaryBy": "editor"
     },
     {
@@ -556,6 +568,90 @@
       "summaryBy": "editor"
     },
     {
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "date": "2026-12-18",
+      "dateType": "published",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "sourceId": "openai",
+      "topic": "Company",
+      "summary": "OpenAI models helped tune AI software for Etched's chips, reaching 97% of the estimated speed limit for one core routine in 28 hours.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "date": "2026-12-18",
+      "dateType": "published",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "sourceId": "openai",
+      "topic": "Company",
+      "summary": "A small wealth management firm describes using ChatGPT and Codex to handle paperwork, build its own tools and catch problems early.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "date": "2026-12-18",
+      "dateType": "published",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "sourceId": "openai",
+      "topic": "Product",
+      "summary": "OpenAI engineers explain how ChatGPT builds interactive answers that show up as native controls on each device.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "date": "2026-12-18",
+      "dateType": "published",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "sourceId": "openai",
+      "topic": "Product",
+      "summary": "OpenAI's new live model can watch shared video while it listens and talks, in both ChatGPT and the API.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "date": "2026-12-18",
+      "dateType": "published",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "sourceId": "openai",
+      "topic": "Product",
+      "summary": "A new Marketing plugin for ChatGPT turns customer research into campaign briefs, emails, ads and videos.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "date": "2026-12-18",
+      "dateType": "published",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "sourceId": "openai",
+      "topic": "Company",
+      "summary": "Code review company Qodo reports faster reviews with half the tokens on GPT-5.6, and more useful bug findings with GPT-6.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "date": "2026-12-18",
+      "dateType": "published",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "sourceId": "openai",
+      "topic": "Research",
+      "summary": "OpenAI measured which research decisions its Codex agent makes on its own, and how often the researchers can spot them.",
+      "summaryBy": "editor"
+    },
+    {
       "title": "Introducing Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
       "date": "2026-12-17",
@@ -676,6 +772,30 @@
       "summaryBy": "editor"
     },
     {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "date": "2026-12-17",
+      "dateType": "published",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "sourceId": "openai",
+      "topic": "Safety & policy",
+      "summary": "OpenAI looks back at the 2026 elections: how ChatGPT pointed voters to reliable information and how it tried to curb misuse.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "date": "2026-12-17",
+      "dateType": "published",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "sourceId": "openai",
+      "topic": "Company",
+      "summary": "Matcha brand PerfectTed describes how its team uses ChatGPT, Codex and the OpenAI API to automate work as it grows.",
+      "summaryBy": "editor"
+    },
+    {
       "title": "Trusting the bytes: Automated formal verification at the machine code level",
       "url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
       "date": "2026-12-16",
@@ -793,6 +913,30 @@
       "sourceId": "minimax",
       "topic": "Research",
       "summary": "MiniMax explains the reinforcement learning methods behind its roughly 3-trillion-parameter M4 model, and argues simple ones held up.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "date": "2026-12-16",
+      "dateType": "published",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "sourceId": "openai",
+      "topic": "Safety & policy",
+      "summary": "Brex shares early lessons from testing OpenAI's Daybreak to help its engineers decide which security alerts matter most.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "date": "2026-12-16",
+      "dateType": "published",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "sourceId": "openai",
+      "topic": "Company",
+      "summary": "Deutsche Telekom is using OpenAI models to build live translation into ordinary phone calls.",
       "summaryBy": "editor"
     },
     {
@@ -1152,7 +1296,7 @@
       "source": "MiniMax Research",
       "sourceId": "minimax",
       "topic": "Product",
-      "summary": "MiniMax open-sourced the storage layer behind M4, which it says cuts the cost of a model's working memory by about 99%.",
+      "summary": "MiniMax open-sourced M4's storage layer. It says using SSDs cuts the cost of storing a model's working memory by about 99% per gigabyte.",
       "summaryBy": "editor"
     },
     {
@@ -1200,7 +1344,7 @@
       "source": "MiniMax Research",
       "sourceId": "minimax",
       "topic": "Product",
-      "summary": "MiniMax's biggest model yet has 2.74 trillion parameters, handles multiple media types and takes in up to 1 million tokens.",
+      "summary": "MiniMax calls M4 its most intelligent model yet: 2.74 trillion parameters, multimodal input and a context window of 1 million tokens.",
       "summaryBy": "editor"
     },
     {
@@ -2020,7 +2164,7 @@
       "summaryBy": "editor"
     },
     {
-      "title": "SeedRealtime Audio-Visual Full-Duplex LLM ReleasedToward Omni-Modal Natural Interaction",
+      "title": "SeedRealtime Audio-Visual Full-Duplex LLM Released Toward Omni-Modal Natural Interaction",
       "url": "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
       "date": "2026-08-05",
       "dateType": "published",

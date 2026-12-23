@@ -34,7 +34,14 @@ export function createNewsStore({ env = process.env, fetchImpl = fetch } = {}) {
   return {
     async readFeed() {
       const raw = await command('GET', `${PREFIX}feed`);
-      return raw ? JSON.parse(raw) : null;
+      // An unreadable value counts as empty, so the next refresh repairs it.
+      try {
+        const feed = JSON.parse(raw);
+        return Array.isArray(feed?.items) && Array.isArray(feed.sources) ? feed : null;
+      } catch {
+        console.error('news: stored feed is unreadable, using the bundled copy');
+        return null;
+      }
     },
     writeFeed: (feed) => command('SET', `${PREFIX}feed`, JSON.stringify(feed)),
     claimDay: async (day) => await command('SET', `${PREFIX}run:${day}`, '1', 'NX', 'EX', CLAIM_SECONDS) === 'OK',
