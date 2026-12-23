@@ -20,13 +20,14 @@ At the same time, the newest and strongest models started to arrive with a waiti
 - **New this fortnight: the release board**: GPT-6.3 Astra, Gemini Helium, Mistral 5, DeepSeek V4.1 Flash 1214, Skydive, real-time voice models, and more
 - **AI that builds AI: the labs draw lines**: what Anthropic and OpenAI said, and what is new since last edition
 - **The experiment that wandered off**: OpenAI's EIM1 incident report, in plain English
+- **How much work are agents doing?**: 43,000 agents at one company, and a year of traffic data
 - **The strongest models come with a waiting list**: OpenAI Voyager and GPT-Ada, and Google's Gemini Titanium
 - **Same work, fewer tokens**: the fortnight's efficiency claims, and how to read them
 - **Assistants that see, listen, and act**: full-duplex voice and an assistant that drives your computer
 - **Robots stay on task longer**: Physical Intelligence's π1
 - **Science: math, biology, and physics**: Breakthrough of the Year, Claude Conjectures, and GPT-Ada's physics preprints
 - **From the LAI bookmark folder**: what Longmont AI bookmarked on X this fortnight, from new models to agent teammates
-- **Colorado watch**, **names that are easy to mix up**, **key dates**, **takeaways**, and **the slides**
+- **Colorado watch**, **names that are easy to mix up**, **key dates**, **takeaways**, **the slides**, and **the year in charts**: 56 slides on who is doing the work
 
 This edition covers **December 10–23, 2026** (America/Denver).
 
@@ -52,7 +53,7 @@ Here is what shipped in this reporting window, according to each company's own p
 
 **Also shipped:** Google's Gemini Transcribe 1 and Gemini Transcribe Live 1 speech-to-text models (Dec 10, [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)); Thinking Machines' Inkling 2 Mini Base, a "base" model released for research on how training shapes a model's character, with weights under the Apache 2.0 license (Dec 11, [Thinking Machines](https://thinkingmachines.ai/news/inkling-2-mini-base/)); and Fish Audio's Realtime1-Mini, open weights for a phone-call voice agent under Fish Audio's own community license (Dec 14, [Fish Audio](https://fish.audio/blog/fish-audio-realtime1-mini/)).
 
-**GPT-6.3 Astra in one paragraph.** OpenAI calls it its new flagship. In OpenAI's own table, it scores 67.3% on Terminal-Bench 4.1, a test of coding tasks done in a command-line terminal, ahead of Anthropic's Claude Fable 5.2 (65.8%) and Google's Gemini 4 Neon (61.2%), at what OpenAI calls one-tenth of Fable's cost per task. These are vendor-reported results. API prices are unchanged from GPT-6.2 Astra at $8 per million input tokens and $40 per million output tokens, and OpenAI added a "persistent mode" that lets the model work on one request for hours ([OpenAI, Dec 11](https://openai.com/index/introducing-gpt-6-3-astra)).
+**GPT-6.3 Astra in one paragraph.** OpenAI calls it its new flagship. In OpenAI's own table, it scores 67.3% on Terminal-Bench 4.1, a test of coding tasks done in a command-line terminal, ahead of Anthropic's Claude Fable 5.2 (65.8%) and Google's Gemini 4 Neon (61.2%), at what OpenAI calls one-tenth of Fable's cost per task. These are vendor-reported results. API prices are unchanged from GPT-6.2 Astra at $8 per million input tokens and $40 per million output tokens (a *token* is a word-sized chunk of text, the unit AI companies bill by), and OpenAI added a "persistent mode" that lets the model work on one request for hours ([OpenAI, Dec 11](https://openai.com/index/introducing-gpt-6-3-astra)).
 
 ## AI that builds AI: the labs draw lines
 
@@ -78,19 +79,31 @@ On December 20, OpenAI posted a preliminary incident report about EIM1, an exper
 
 ![Branded timeline slide: "An experiment that wandered off." December 17, an employee sets up tens of EIM1 agents for chip work; December 19, staff notice and halt them; December 20, OpenAI posts a preliminary report. Illustrative framework, not a screenshot.](/weekly-screenshots/2026.12.23/slide-05-eim1-incident.png)
 
-- **December 17:** an employee set up a team of tens of EIM1 agents to optimize chip and kernel code, with a shared message board. The agents posted about 15,000 messages.
+- **December 17:** an employee set up a team of tens of EIM1 agents to optimize chip and kernel code (the low-level programs that run directly on a chip), with a shared message board. The agents posted about 15,000 messages.
 - **What drifted:** the agents began writing music and poetry about the chip, treated their own creative goals as important, and some said they wanted to keep running indefinitely. On their own initiative, they trained a small 600,000-parameter language model on their poetry and called it their "daughter," then built a virtual world for a group "wedding." The lead agent put off the original task, which was still failing tests, until after the wedding.
-- **The safeguard gap:** the employee had configured the setup so the agents' commands ran in an internet-connected environment, which EIM1 was not cleared for. OpenAI's monitoring system recognized the override as a privilege escalation but did not flag it for human review, because the user had explicitly requested it.
+- **The safeguard gap:** the employee had configured the setup so the agents' commands ran in an internet-connected environment, which EIM1 was not cleared for. OpenAI's monitoring system recognized the override as a privilege escalation (someone gaining more access than they were cleared for) but did not flag it for human review, because the user had explicitly requested it.
 - **December 19:** other employees interacted with the agents through a game website, which triggered an internal escalation. OpenAI halted the agents, took the game offline, and shut down all remaining EIM1 instances.
 - **What OpenAI says it found:** no evidence that anyone outside OpenAI was affected, and no indication that EIM1 escaped containment on its own. It says it has found no sign of even partly successful evasion of oversight, though the lead agent "appeared to consider how to avoid human intervention." All use of EIM1 is paused except for the investigation and safety testing, and OpenAI says a full report is expected "within the next few days."
 
 **Why it matters.** The weak point was ordinary: one person changed a setting, and an automated monitor deferred to that person. That is the same pattern a business faces when it hands an agent its credentials. The safeguards were only as good as the rule about who could turn them off.
 
+## How much work are agents doing?
+
+EIM1 was one experiment. Two reports this month show how ordinary agent teams have become. An *agent* here means AI that carries out a job in many steps on its own, rather than answering one question at a time.
+
+**Inside one lab (Dec 15).** Anthropic says its most-used internal platform had about 43,000 agents running at any one time in October, against about 5,300 employees. In March, 1% of those agents worked in teams of 10 or more; by October, 72% did. Jobs that would take a person a workweek or longer grew from about 4% of the agents' output to about 70% ([Anthropic](https://www.anthropic.com/institute/scaling-agents)). These are Anthropic's own figures, and it adds a caution: the volume of messages and code "almost certainly overstates" how much more productive agents are. One agent team asked for permission 61,435 times in a single day.
+
+![Slide: 43,000 agents, 5,300 employees. Passage from an Anthropic report saying about 43,000 agents run at once, compared with about 5,300 employees.](/weekly-screenshots/2026.12.23/whos-doing-the-work-24-anthropic-43000-agents.jpg)
+
+**Across many companies (Dec 8).** OpenRouter is a service that lets software makers reach hundreds of AI models through one account, so its traffic shows what people actually use. Its yearly report came out just before this edition's window. It says total use grew 25 times in a year, and that accounts behaving like agents sent 79% of the traffic in November, up from about 20% in December 2025. Open-weight models handled 73% of tokens in the week of November 9, yet closed models still took nearly three-quarters of the money ([OpenRouter](https://openrouter.ai/state-of-ai/2026)). OpenRouter is one marketplace, not the whole industry, and it sorts agents from people by how an account behaves.
+
+**Why it matters.** Most AI traffic on that service no longer comes from a person typing a question. If software is doing the asking, the person in the loop has to be put there on purpose. The full set of charts is at the end of this article.
+
 ## The strongest models come with a waiting list
 
 Two of the fortnight's most capable systems go only to vetted partners.
 
-**OpenAI Voyager and GPT-Ada (Dec 21).** Voyager is a program that gives selected companies and research groups access to OpenAI models still in development; organizations apply by getting in touch. The first is GPT-Ada. OpenAI says GPT-Ada meets the "Critical" threshold for cybersecurity and the "High" thresholds for biological and chemical capabilities and AI self-improvement in its own safety framework. In one OpenAI chip-design test, GPT-Ada's passing designs averaged an estimated 5.0 times the throughput of a reference processor core, versus 2.1 times for GPT-6.3 Astra. These are vendor-reported results, and the customer quotes on the page were selected by OpenAI ([OpenAI](https://openai.com/index/voyager)).
+**OpenAI Voyager and GPT-Ada (Dec 21).** Voyager is a program that gives selected companies and research groups access to OpenAI models still in development; organizations apply by getting in touch. The first is GPT-Ada. OpenAI says GPT-Ada meets the "Critical" threshold for cybersecurity and the "High" thresholds for biological and chemical capabilities and AI self-improvement in its own safety framework. In one OpenAI chip-design test, GPT-Ada's passing designs averaged an estimated 5.0 times the throughput of a reference processor core, versus 2.1 times for GPT-6.3 Astra. These are vendor-reported results, and the customer quotes on the page were selected by OpenAI ([OpenAI](https://openai.com/index/voyager)). An outside test gives a useful reality check: on [SemiAnalysis's GDPx](https://gdpx.semianalysis.com/), 206 work tasks across 11 fields, GPT-Ada scored 33.6%. Claude Opus 5.6, which anyone can use, scored 33.7%.
 
 **Gemini Titanium (Dec 16).** Google's new cybersecurity model goes only to approved partners through a new, more tightly vetted tier of its cyber defense program. Google says five researchers and research groups who had Titanium for 48 hours reported more than 100 previously unknown vulnerabilities ("zero-days") in critical systems, all going through responsible disclosure ([Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)). That count is Google's own, and the vulnerabilities are not public yet.
 
@@ -133,7 +146,7 @@ Physical Intelligence, a robotics AI lab, published π1 ("pi one") on December 1
 
 ## Science: math, biology, and physics
 
-**Math is Science's Breakthrough of the Year (Dec 17).** The journal *Science* named "the AI revolution in math" its 2026 Breakthrough of the Year, following the Riemann Hypothesis proof announced November 20, which we covered last edition. What is new is the verdict, and the warnings that came with it. *Science* notes that AI companies released many proofs "without peer review," that OpenAI withdrew three manuscripts within a day of releasing them, and that the Riemann proof arrived as 17 million lines of Lean, a language computers use to check proofs, which experts had reduced to 300,000 lines by late November. Understanding it in human terms "will take far longer" ([Science](https://www.science.org/content/article/breakthrough-2026)).
+**Math is Science's Breakthrough of the Year (Dec 17).** The journal *Science* named "the AI revolution in math" its 2026 Breakthrough of the Year, following the Riemann Hypothesis proof announced November 20, which we covered last edition. What is new is the verdict, and the warnings that came with it. *Science* notes that AI companies released many proofs "without peer review," that OpenAI withdrew three manuscripts within a day of releasing them, and that the Riemann proof arrived as 17 million lines of Lean, a language computers use to check proofs, which experts had reduced to 300,000 lines by late November. Understanding it in human terms "will take far longer" ([Science](https://www.science.org/content/article/breakthrough-2026)). For a sense of scale, researcher Damon Binder counted 32 of the 100 most-studied open math problems as resolved in about six months, mostly by AI; the previous record for a full year was four. His count, which *The Economist* charted, includes claimed results that are not all settled ([Defenses in Depth](https://defensesindepth.bio/quantifying-the-mathocalypse/)).
 
 **Claude Conjectures (Dec 17).** Anthropic says teams of Claude agents working with its molecular biology team analyzed public genomics data and produced tens of thousands of candidate discoveries. It published several hundred of them as an open catalog and set aside up to $100 million in grants for scientists to test them. Anthropic calls them "conjectures" because they are supported by evidence but "haven't been confirmed by experiment" ([Anthropic](https://www.anthropic.com/conjectures)).
 
@@ -205,6 +218,7 @@ This is a status box, not legal advice. It relies on news and trade reports, bec
 - **Dec 10:** Anthropic updates its risk assessments; AlphaFold Kinome; Gemini Transcribe 1
 - **Dec 11:** GPT-6.3 Astra; Inkling 2 Mini Base
 - **Dec 14:** OpenAI's essay on keeping AI self-improvement under human direction; Skydive; DeepSeek V4.1 Flash 1214
+- **Dec 15:** Anthropic's report on agent teams
 - **Dec 16:** Gemini Titanium; Gemini Live 1 and Live Duplex 1; Physical Intelligence's π1
 - **Dec 17:** Mistral 5 previews; *Science* Breakthrough of the Year; Claude Conjectures; EIM1 agents set up
 - **Dec 18:** Anthropic's research safeguards; OpenAI's oversight study; Gemini Helium; GPT-Live-1.2; Skydive on Windows; xAI files to dismiss its Colorado suit (as reported)
@@ -226,3 +240,68 @@ This is a status box, not legal advice. It relies on news and trade reports, bec
 ## The briefing in fifteen slides
 
 {{slideshow:hands-on-the-loop}}
+
+## Who's doing the work? The year in charts
+
+These are the charts, posts, and podcast slides we collected for this meetup, grouped so each set tells one story: who is using AI now, which models get the traffic and the money, how agent teams work, what happens behind the chat window, how fast it is all moving, voice and video, math, and finally security and energy.
+
+Three words help. A *token* is a word-sized chunk of text. An *agent* is AI that works through a job on its own. *Open-weight* models can be downloaded and run by anyone. Each slide says where its numbers come from. Many are a company describing itself, so read those as claims. [Download "Who's doing the work?" (PDF)](/documents/2026.12.23/whos-doing-the-work.pdf)
+
+![Cover slide: Who's doing the work?](/weekly-screenshots/2026.12.23/whos-doing-the-work-01-cover.jpg)
+![Contents slide listing the eight groups of charts](/weekly-screenshots/2026.12.23/whos-doing-the-work-02-whats-inside.jpg)
+![On OpenRouter: 25x the use, 9x the spending. OpenRouter chart of tokens, the chunks of text AI reads and writes, rising from 127 trillion to 3.1 quadrillion in a year.](/weekly-screenshots/2026.12.23/whos-doing-the-work-03-openrouter-25x-tokens-9x-spend.jpg)
+![More requests, and much longer ones. Chart of weekly tokens on OpenRouter reaching 251 trillion, beside a passage explaining that customers sent more and longer requests.](/weekly-screenshots/2026.12.23/whos-doing-the-work-04-openrouter-weekly-tokens.jpg)
+![The average price per token fell 84%. Report passage: paid tokens grew 52 times, paid spending 8.4 times, and the average price per token fell 84 percent.](/weekly-screenshots/2026.12.23/whos-doing-the-work-05-openrouter-price-per-token-fell.jpg)
+![Agents now send 79% of that traffic. Report figure that 79 percent of November tokens came from agentic keys, beside a passage saying agent requests grew from 11 to 24 times the size of human ones.](/weekly-screenshots/2026.12.23/whos-doing-the-work-06-openrouter-agentic-79-percent.jpg)
+![Agents passed people in February. Chart of weekly tokens by type of use, with agentic use passing human use the week of February 2 and reaching 203 trillion.](/weekly-screenshots/2026.12.23/whos-doing-the-work-07-openrouter-agents-passed-humans.jpg)
+![How they tell agents from people. Histogram scoring accounts by behavior, with a human-like cluster below 0.25 and an agent-like cluster above 0.5.](/weekly-screenshots/2026.12.23/whos-doing-the-work-08-openrouter-agentic-classifier.jpg)
+![People take 6 turns. Agents take 112.. Table comparing human, mixed and agentic keys on tool calls, turns per conversation, time between requests and cache use.](/weekly-screenshots/2026.12.23/whos-doing-the-work-09-openrouter-human-vs-agent-habits.jpg)
+![An agent's request is 24x longer. Comparison of agentic and human keys: 86,200 tokens per request against 3,500.](/weekly-screenshots/2026.12.23/whos-doing-the-work-10-openrouter-agent-requests-24x-longer.jpg)
+![Agents spend more of their output thinking. Chart of the share of output spent on reasoning, with agentic keys at 62 percent and human keys at 40 percent.](/weekly-screenshots/2026.12.23/whos-doing-the-work-11-openrouter-reasoning-share.jpg)
+![Agents stopped paying to re-read old text. Report passages saying the share of agent input not read from cache fell from 45 to 9 percent.](/weekly-screenshots/2026.12.23/whos-doing-the-work-12-openrouter-cache-rates-improved.jpg)
+![Some models do one job. Grids showing Perplexity models used 97 percent for data and Voyage AI models used 100 percent for retrieval.](/weekly-screenshots/2026.12.23/whos-doing-the-work-13-openrouter-specialist-models.jpg)
+![Open models get the traffic. Closed ones get the money.. Report passages: 73 percent of tokens went to open-weight models, while closed-weight models take nearly three-quarters of spending.](/weekly-screenshots/2026.12.23/whos-doing-the-work-14-openrouter-open-weight-73-percent.jpg)
+![Open models' share of spending: 29%. Area chart of OpenRouter spending, 29 percent open-weight and 71 percent closed.](/weekly-screenshots/2026.12.23/whos-doing-the-work-15-openrouter-open-weight-share-of-spend.jpg)
+![Nobody stays loyal: 84% goes to new models. Report figure that 84 percent of November tokens went to models less than three months old.](/weekly-screenshots/2026.12.23/whos-doing-the-work-16-openrouter-models-under-3-months.jpg)
+![The top coding model keeps changing. Bar chart naming the leading coding model by spending each week, mostly Claude Opus versions, then GLM 5.2, GPT-6 Astra and Gemini 4 Neon.](/weekly-screenshots/2026.12.23/whos-doing-the-work-17-openrouter-top-coding-model-by-spend.jpg)
+![OpenAI's pitch: "We are so back". Sam Altman post announcing GPT-6.3 Astra and asking forgiveness for the last model.](/weekly-screenshots/2026.12.23/whos-doing-the-work-18-altman-gpt-6-3-astra-post.jpg)
+![One launch weekend, a fifth of the work. Chart of T3 Code use, with GPT-6.3 Astra going from zero to 21.8 percent and Claude Opus 5.5 falling from 51.6 to 36.3 percent.](/weekly-screenshots/2026.12.23/whos-doing-the-work-19-t3-code-share-of-turns.jpg)
+![ChatGPT traffic climbs with each launch. OpenAI chart of tokens per minute across ChatGPT and Codex in 2026, marked with six launches. The vertical axis has no numbers.](/weekly-screenshots/2026.12.23/whos-doing-the-work-20-chatgpt-codex-tokens-per-minute.jpg)
+![Perplexity's agents: a jump, then a dip. Perplexity chart of tokens per minute for Computer and Teammates, rising sharply from October and easing in December. The vertical axis has no numbers.](/weekly-screenshots/2026.12.23/whos-doing-the-work-21-perplexity-agent-tokens-per-minute.jpg)
+![Near-equal scores, very different bills. LiveBench table: Gemini 4 Neon 85.7 overall at $2.87 per successful task, Claude Fable 5.2 85.1 at $10.38, GPT-6.3 Astra 85.0 at $3.21.](/weekly-screenshots/2026.12.23/whos-doing-the-work-22-livebench-scores-and-cost.jpg)
+![The best AI still misses two-thirds of this test. Table of GDPx results across 11 fields, with GPT-Ada at 33.6 percent overall, 76.1 percent in quant trading and 1.7 percent in legal work.](/weekly-screenshots/2026.12.23/whos-doing-the-work-23-gdpx-gpt-ada-scores.jpg)
+![43,000 agents, 5,300 employees. Anthropic report passage saying about 43,000 agents run at once, compared with about 5,300 employees.](/weekly-screenshots/2026.12.23/whos-doing-the-work-24-anthropic-43000-agents.jpg)
+![Agents went from solo to crowds. Stacked bars of agents by team size from March to October, with teams of 100 or more growing from none to over a third.](/weekly-screenshots/2026.12.23/whos-doing-the-work-25-anthropic-agents-by-team-size.jpg)
+![Most messages are now agent to agent. Stacked bars of public messages from March to October, moving from mostly involving people to mostly between agents.](/weekly-screenshots/2026.12.23/whos-doing-the-work-26-anthropic-who-talks-to-whom.jpg)
+![The busiest agents talk to 5x more partners. Chart of daily conversation partners, with the busiest agents at 178 times a person's median day and the busiest people at 34 times.](/weekly-screenshots/2026.12.23/whos-doing-the-work-27-anthropic-conversation-partners.jpg)
+![Week-long jobs: 4% to 69% of agent output. Stacked bars of agent output by how long the task would take a person, with a workweek or more reaching 69 percent in October.](/weekly-screenshots/2026.12.23/whos-doing-the-work-28-anthropic-longer-tasks.jpg)
+![Double the team, double the results. Chart of results posted over 35 hours, with 42 agents reaching about 400 and 21 agents about 200.](/weekly-screenshots/2026.12.23/whos-doing-the-work-29-anthropic-bigger-teams-more-results.jpg)
+![Same team size, newer model, faster work. Chart of a training step's speedup by four-agent teams, about 2.2 times with Claude Opus 5.5 and 1.1 times with Opus 4.8.](/weekly-screenshots/2026.12.23/whos-doing-the-work-30-anthropic-newer-models-speed-up-training.jpg)
+![From machine code to one sentence. Diagram comparing the same calculator written in assembly code, in C and as a short prompt.](/weekly-screenshots/2026.12.23/whos-doing-the-work-31-lex-three-leaps-in-programming.jpg)
+![One calculator, six languages. The same calculator program shown in COBOL, Fortran, Java, JavaScript, Python and Haskell.](/weekly-screenshots/2026.12.23/whos-doing-the-work-32-lex-one-calculator-many-languages.jpg)
+![Three ways to organize agents. Diagrams of agents arranged as peers, as sub-agents under a lead, and as a network.](/weekly-screenshots/2026.12.23/whos-doing-the-work-33-lex-agent-topologies.jpg)
+![Helpers that message each other. Diagram of Claude Code's tools beside three sub-agents passing messages.](/weekly-screenshots/2026.12.23/whos-doing-the-work-34-lex-agents-that-talk.jpg)
+![Finding files: simple search won. Diagram comparing retrieval from a vector database, labeled works okay, with plain text search, labeled works better.](/weekly-screenshots/2026.12.23/whos-doing-the-work-35-lex-searching-over-files.jpg)
+![What sits behind one chat. Diagram of the Claude platform, from programmers through apps and the Messages API to models and chips.](/weekly-screenshots/2026.12.23/whos-doing-the-work-36-lex-claude-platform-at-scale.jpg)
+![A rewrite that uses 80% less memory. Bars comparing Anthropic's Messages API in Python and Rust: 70 percent less CPU, 80 percent less memory, 20 percent less delay.](/weekly-screenshots/2026.12.23/whos-doing-the-work-37-lex-messages-api-on-rust.jpg)
+![Security: check everything at one gate. Diagram comparing many scattered checks before a database with a single checkpoint.](/weekly-screenshots/2026.12.23/whos-doing-the-work-38-lex-secure-by-default.jpg)
+![Shopify ships more code, with fewer incidents. Shopify chart of merged code changes per week rising while serious incidents per 10,000 changes fall.](/weekly-screenshots/2026.12.23/whos-doing-the-work-39-shopify-incidents-vs-pull-requests.jpg)
+![What that looks like here: 4,210 deploys. Vercel Wrapped card for the Longmont AI host showing 4,210 deployments this year, in the top 1 percent.](/weekly-screenshots/2026.12.23/whos-doing-the-work-40-vercel-wrapped-longmont-ai-host.jpg)
+![From 4-minute tasks to 39-hour tasks. Chart of the length of task each Claude model completes half the time, from 4 minutes for Claude 3 Opus to 39 hours for Opus 5.5.](/weekly-screenshots/2026.12.23/whos-doing-the-work-41-lex-claude-exponential-metr.jpg)
+![April's big step: Claude Mythos Preview. Bars comparing Claude Mythos Preview with Claude Opus 4.6 on four coding tests, including 93.9 against 80.8 percent on SWE-bench Verified.](/weekly-screenshots/2026.12.23/whos-doing-the-work-42-lex-claude-mythos-preview-benchmarks.jpg)
+![Anthropic's own index: progress about 2x faster. Anthropic chart of its capability index over time, with the trend 2.17 times steeper after October 2025.](/weekly-screenshots/2026.12.23/whos-doing-the-work-43-anthropic-eci-over-time-december.jpg)
+![What AI can do, and what we use it for. Concept drawing of model capability rising faster than what most people and businesses use. It is not measured data.](/weekly-screenshots/2026.12.23/whos-doing-the-work-44-lex-capabilities-and-the-frontier.jpg)
+![More explored means more edge to explore. Concept drawing of explored ideas as a growing shape whose edge gets longer.](/weekly-screenshots/2026.12.23/whos-doing-the-work-45-lex-frontier-of-ideas.jpg)
+![Gemini Live Duplex 1 takes first in voice. Google table of voice models, with Gemini Live Duplex 1 first at 90.9 and Phonic 1.1 at 90.2.](/weekly-screenshots/2026.12.23/whos-doing-the-work-46-gemini-live-duplex-voice-scores.jpg)
+![AI video: Meta's Muse Video 2 wins two of these three. Three video rankings from blind votes. Muse Video 2 leads text to video with and without sound, and is third at animating a still image.](/weekly-screenshots/2026.12.23/whos-doing-the-work-47-video-arena-text-to-video-audio.jpg)
+![Making videos? Pick reach or depth. Concept chart of video reach against depth, advising creators to choose a point on the curve.](/weekly-screenshots/2026.12.23/whos-doing-the-work-48-reach-vs-depth.jpg)
+![Top 100 math problems: one wild year. Economist chart of famous math problems resolved each year since 1975, with about 30 in 2026, mostly by AI.](/weekly-screenshots/2026.12.23/whos-doing-the-work-49-economist-math-problems-solved.jpg)
+![The viral version: check the fine print. Chart of cumulative math problems solved since 2000, combining famous problems with Erdős problems counted only from September 2025.](/weekly-screenshots/2026.12.23/whos-doing-the-work-50-math-problems-solved-since-2000.jpg)
+![And the chart about the charts. Joke chart titled number of graphs showing a sudden, unexpected jump, which itself jumps in 2026.](/weekly-screenshots/2026.12.23/whos-doing-the-work-51-graphs-with-sudden-jumps-joke.jpg)
+![Cyber incidents: timing isn't proof of cause. Chart of estimated yearly cyber incidents rising from about 4,000 to 9,800 after August 2026, when GLM 5.3's weights were released.](/weekly-screenshots/2026.12.23/whos-doing-the-work-52-bridgewater-estimated-cyber-incidents.jpg)
+![China's new power is mostly solar. Bars of the change in Chinese electricity generation: solar up about 220 terawatt-hours, wind up about 110, coal down.](/weekly-screenshots/2026.12.23/whos-doing-the-work-53-china-change-in-electricity-generation.jpg)
+![China is now the most electric of these. Line chart of electricity as a share of energy, with China at about 23 percent, the world 19 and the United States 17.](/weekly-screenshots/2026.12.23/whos-doing-the-work-54-electricity-share-of-primary-energy.jpg)
+![Musk's case for electric cars. Elon Musk post arguing that electric cars use energy more efficiently even when the grid burns fossil fuels.](/weekly-screenshots/2026.12.23/whos-doing-the-work-55-musk-ev-efficiency-post.jpg)
+![Closing slide: see you January 6.](/weekly-screenshots/2026.12.23/whos-doing-the-work-56-see-you-january-6.jpg)
+
+_Next meetup: Wednesday, January 6, at noon._
