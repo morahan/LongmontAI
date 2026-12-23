@@ -140,6 +140,22 @@
    "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
   },
   {
+   "id": "dc-am-aib-moore-duncan-highway-spartanburg",
+   "kind": "data-center",
+   "name": "AIB Data Centers Moore Duncan Highway (Spartanburg County)",
+   "operator": "AIB Data Centers",
+   "lat": 34.9496,
+   "lon": -81.932,
+   "precision": "town",
+   "place": "Spartanburg, South Carolina",
+   "country": "USA",
+   "status": "proposed",
+   "mw": 165,
+   "mwBasis": "planned",
+   "detail": "Spartanburg County Council gave final approval to three AIB Data Centers projects on Moore Duncan Highway and Anderson Mill Road; one facility uses 65 megawatts and the other two 50 megawatts each.",
+   "source": "https://usdatacenterprojects.com/south-carolina/spartanburg-council-clears-aibs-165-mw-trio-of-data-centers-on-moore-duncan-highway"
+  },
+  {
    "id": "dc-am-aligned-ashburn",
    "kind": "data-center",
    "name": "Aligned Ashburn",
@@ -229,11 +245,11 @@
    "precision": "site",
    "place": "Abernathy, Texas",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 540,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 540 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/texas/aligned-project-caprock-552"
   },
   {
    "id": "dc-am-aligned-dfw-plano-data-center-campus-plano",
@@ -325,11 +341,11 @@
    "precision": "site",
    "place": "Gilroy, California",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 98,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 98 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/california/aws-gilroy-296"
   },
   {
    "id": "dc-am-amazon-data-center-heppner-heppner",
@@ -469,11 +485,11 @@
    "precision": "site",
    "place": "Boyce, Louisiana",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 430,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 430 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/louisiana/applied-digital-delta-forge-1-121"
   },
   {
    "id": "dc-am-applied-digital-polaris-forge-1-coreweave",
@@ -533,11 +549,11 @@
    "precision": "site",
    "place": "Midlothian, Texas",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 1800,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 1800 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/texas/grand-prairie-data-center-campus-604"
   },
   {
    "id": "dc-am-ascenty-sumar-3",
@@ -694,9 +710,9 @@
    "place": "Boardman, Oregon",
    "country": "USA",
    "status": "operational",
-   "mw": 690,
+   "mw": 753,
    "mwBasis": "live",
-   "detail": "Cleanview lists the Lewis & Clark campus at 690 MW operating, plus two more Boardman campuses of 200+ MW each.",
+   "detail": "Cleanview lists the Lewis & Clark campus at 753 MW operating, plus two more Boardman campuses of 200+ MW each.",
    "source": "https://cleanview.co/data-centers/us"
   },
   {
@@ -854,9 +870,9 @@
    "place": "New Albany, Ohio",
    "country": "USA",
    "status": "operational",
-   "mw": 386,
+   "mw": 461,
    "mwBasis": "live",
-   "detail": "Cleanview lists 386 MW operating as of November 2026.",
+   "detail": "Cleanview lists 461 MW operating.",
    "source": "https://cleanview.co/data-centers/ohio"
   },
   {
@@ -892,6 +908,22 @@
    "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
   },
   {
+   "id": "dc-am-bedrock-thunderbasin-campbell-county",
+   "kind": "data-center",
+   "name": "Bedrock Thunderbasin I and II (Campbell County)",
+   "operator": "Bedrock Infrastructure Group",
+   "lat": 44.2911,
+   "lon": -105.5022,
+   "precision": "town",
+   "place": "Gillette, Wyoming",
+   "country": "USA",
+   "status": "proposed",
+   "mw": 2000,
+   "mwBasis": "planned",
+   "detail": "Two proposed power generation and data center campuses in Campbell County, Thunderbasin I and Thunderbasin II, targeting a combined initial 2 GW anchored by dedicated natural gas-fired generation; industrial rezoning applications have been submitted for about 2,800 acres.",
+   "source": "https://www.newswire.com/newsroom/en/oil-gas-and-energy/bedrock-infrastructure-group-advances-two-gigawatt-scale-power-generation-and-data-cen-1551954"
+  },
+  {
    "id": "dc-am-bell-ai-fabric-saskatchewan",
    "kind": "data-center",
    "name": "Bell AI Fabric Saskatchewan",
@@ -917,11 +949,11 @@
    "precision": "site",
    "place": "Birmingham, Alabama",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 300,
    "mwBasis": "planned",
-   "detail": "Listed as proposed in FracTracker's tracker at 300 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/alabama/nebius-birmingham-data-center-campus-bhm01-2007"
   },
   {
    "id": "dc-am-bitdeer-ai-rockdale-rockdale",
@@ -938,6 +970,22 @@
    "mwBasis": "planned",
    "detail": "Listed as proposed in FracTracker's tracker at 742 MW.",
    "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+  },
+  {
+   "id": "dc-am-bitdeer-brazoria-county",
+   "kind": "data-center",
+   "name": "Bitdeer Brazoria County",
+   "operator": "Bitdeer",
+   "lat": 29.0389,
+   "lon": -95.6986,
+   "precision": "town",
+   "place": "Sweeny, Texas",
+   "country": "USA",
+   "status": "proposed",
+   "mw": 620,
+   "mwBasis": "planned",
+   "detail": "Bitdeer acquired a 163-acre site in Brazoria County from Nightpeak Energy to develop 620 MW of grid capacity for high-performance computing and AI, in two phases each targeting 310 MW.",
+   "source": "https://usdatacenterprojects.com/texas/bitdeer-acquires-nightpeak-energy-site-for-620-mw-ai-infrastructure-project-in-brazoria-county-texas"
   },
   {
    "id": "dc-am-bitdeer-technologies-data-center-mantua-mantua",
@@ -1061,11 +1109,11 @@
    "precision": "site",
    "place": "Wink, Texas",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 300,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 300 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/texas/aws-cipher-black-pearl-359"
   },
   {
    "id": "dc-am-cleanarc-va1-data-center-campus-ruther-glen-ruther-glen",
@@ -1452,6 +1500,22 @@
    "source": "https://epoch.ai/data/data-centers"
   },
   {
+   "id": "dc-am-coreweave-ellisville",
+   "kind": "data-center",
+   "name": "CoreWeave Ellisville",
+   "operator": "CoreWeave",
+   "lat": 31.6041,
+   "lon": -89.1959,
+   "precision": "town",
+   "place": "Ellisville, Mississippi",
+   "country": "USA",
+   "status": "proposed",
+   "mw": 140,
+   "mwBasis": "planned",
+   "detail": "CoreWeave plans a 140-megawatt AI data center in the I-59 South Industrial Site, investing more than $6.1 billion in phases tied to project milestones under a multiyear agreement with Mississippi.",
+   "source": "https://governorreeves.ms.gov/coreweave-plans-more-than-6-1-billion-multiyear-investment-in-ellisville/"
+  },
+  {
    "id": "dc-am-coreweave-indiantown",
    "kind": "data-center",
    "name": "CoreWeave Indiantown campus (Project Growler)",
@@ -1590,9 +1654,9 @@
    "place": "Chandler, Arizona",
    "country": "USA",
    "status": "operational",
-   "mw": 237,
+   "mw": 248,
    "mwBasis": "live",
-   "detail": "Cleanview lists 237 MW operating as of November 2026.",
+   "detail": "Cleanview lists 248 MW operating.",
    "source": "https://cleanview.co/data-centers/arizona"
   },
   {
@@ -1781,11 +1845,11 @@
    "precision": "site",
    "place": "Conyers, Georgia",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 216,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 216 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/georgia/dc-blox-atlanta-east-data-center-campus-atl2-1834"
   },
   {
    "id": "dc-am-dc-blox-atlanta-west-campus-lithia-springs-lithia-springs",
@@ -1829,11 +1893,11 @@
    "precision": "site",
    "place": "Aurora, Colorado",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 177,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 177 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/colorado/qts-denver-394"
   },
   {
    "id": "dc-am-dickerson-data-centers-dickerson",
@@ -1850,6 +1914,22 @@
    "mwBasis": "planned",
    "detail": "Listed as proposed in FracTracker's tracker at 1000 MW.",
    "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+  },
+  {
+   "id": "dc-am-digi-power-x-columbiana",
+   "kind": "data-center",
+   "name": "Digi Power X Columbiana",
+   "operator": "Digi Power X",
+   "lat": 33.1782,
+   "lon": -86.6072,
+   "precision": "town",
+   "place": "Columbiana, Alabama",
+   "country": "USA",
+   "status": "construction",
+   "mw": 40,
+   "mwBasis": "planned",
+   "detail": "Campus being developed for 40 MW of IT capacity in two phases. The tenant received early access to the 15 MW first phase to install and commission servers, and construction of the 25 MW second phase is underway.",
+   "source": "https://www.digipowerx.com/press-releases/digi-power-x-achieves-key-milestone-successfully-providing-early-access-to-tenant-today-at-its-alabama-ai-data-center-gcgmgibyc4ft75is0gtiq1n5"
   },
   {
    "id": "dc-am-digital-dulles",
@@ -1878,9 +1958,9 @@
    "place": "Ashburn, Virginia",
    "country": "USA",
    "status": "operational",
-   "mw": 1158,
+   "mw": 1156,
    "mwBasis": "live",
-   "detail": "Round Table Plaza (523 MW), Loudoun 1 & 2 (326 MW) and Ashburn Corporate Center (309 MW) per Cleanview; combined.",
+   "detail": "Round Table Plaza (523 MW), Loudoun 1 & 2 (324 MW) and Ashburn Corporate Center (309 MW) per Cleanview; combined.",
    "source": "https://cleanview.co/data-centers/virginia"
   },
   {
@@ -1909,11 +1989,11 @@
    "precision": "site",
    "place": "Garland, Texas",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 80,
    "mwBasis": "planned",
-   "detail": "Listed as proposed in FracTracker's tracker at 80 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/texas/digital-realty-garland-541"
   },
   {
    "id": "dc-am-digital-realty-east-cermak-campus",
@@ -1958,9 +2038,9 @@
    "place": "Franklin Park, Illinois",
    "country": "USA",
    "status": "operational",
-   "mw": 103,
+   "mw": 152,
    "mwBasis": "live",
-   "detail": "Cleanview lists 103 MW operating as of November 2026.",
+   "detail": "Cleanview lists 152 MW operating.",
    "source": "https://cleanview.co/data-centers/illinois"
   },
   {
@@ -2069,11 +2149,11 @@
    "precision": "town",
    "place": "Cedar Creek, Texas",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 96,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 96 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/texas/edgeconnex-bastrop-cedar-creek-campus-556"
   },
   {
    "id": "dc-am-edgeconnex-microsoft-data-center-union-city-union-city",
@@ -2101,11 +2181,11 @@
    "precision": "site",
    "place": "Johnstown, Ohio",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 766,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 766 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/ohio/edgeconnex-new-albany-161"
   },
   {
    "id": "dc-am-edgecore-data-center-kents-store-kents-store",
@@ -2405,11 +2485,11 @@
    "precision": "site",
    "place": "Parker, Colorado",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 50,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 50 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/colorado/flexential-denver-parker-data-center-2838"
   },
   {
    "id": "dc-am-flexential-hillsboro-5-hillsboro",
@@ -2426,6 +2506,22 @@
    "mwBasis": "live",
    "detail": "Listed as operating in FracTracker's tracker at 36 MW.",
    "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+  },
+  {
+   "id": "dc-am-fluidstack-abernathy",
+   "kind": "data-center",
+   "name": "Fluidstack Abernathy",
+   "operator": "Fluidstack",
+   "lat": 33.8323,
+   "lon": -101.8429,
+   "precision": "town",
+   "place": "Abernathy, Texas",
+   "country": "USA",
+   "status": "construction",
+   "mw": 240,
+   "mwBasis": "planned",
+   "detail": "Under construction; Epoch AI tracks a planned 240 MW of facility power.",
+   "source": "https://epoch.ai/data/data-centers"
   },
   {
    "id": "dc-am-fluidstack-cameron-county",
@@ -2666,6 +2762,22 @@
    "mwBasis": "live",
    "detail": "Epoch AI estimates about 286 MW of facility power live.",
    "source": "https://epoch.ai/data/data-centers"
+  },
+  {
+   "id": "dc-am-google-canelones",
+   "kind": "data-center",
+   "name": "Google Canelones (Los Teros)",
+   "operator": "Google",
+   "lat": -34.8123,
+   "lon": -56.0028,
+   "precision": "site",
+   "place": "Parque de las Ciencias, Canelones",
+   "country": "URY",
+   "status": "operational",
+   "mw": 50,
+   "mwBasis": "planned",
+   "detail": "Google said on 17 December 2026 that its Canelones data center, at Parque de las Ciencias, is officially operating. Google has not disclosed the capacity; Baxtel tracks the site at 50 MW.",
+   "source": "https://blog.google/intl/es-419/actualizaciones-de-producto/en-la-nube/centro-de-datos-en-canelones-uruguay-operacional/"
   },
   {
    "id": "dc-am-google-cedar-rapids",
@@ -3205,11 +3317,11 @@
    "precision": "site",
    "place": "West Feliciana Parish, Louisiana",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 330,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 330 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Under construction per Cleanview; Epoch AI's satellite review found Building 1 well underway with roughly 90% of the roof in place.",
+   "source": "https://cleanview.co/data-centers/louisiana/river-bend-campus-142"
   },
   {
    "id": "dc-am-hyperscale-data-michigan-data-center-dowagiac-dowagiac",
@@ -3276,6 +3388,22 @@
    "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
   },
   {
+   "id": "dc-am-iren-roscoe",
+   "kind": "data-center",
+   "name": "IREN Roscoe",
+   "operator": "IREN",
+   "lat": 32.4459,
+   "lon": -100.5387,
+   "precision": "town",
+   "place": "Roscoe, Texas",
+   "country": "USA",
+   "status": "proposed",
+   "mw": 600,
+   "mwBasis": "planned",
+   "detail": "New 0.6 GW West Texas project disclosed by IREN as one of four Texas projects placed in the Base Load category of ERCOT's Batch Zero process.",
+   "source": "https://usdatacenterprojects.com/texas/iren-secures-base-load-classification-for-3-2-gw-texas-capacity-in-ercot-batch-zero"
+  },
+  {
    "id": "dc-am-iren-sweetwater-hub-sweetwater",
    "kind": "data-center",
    "name": "IREN Sweetwater Hub",
@@ -3302,9 +3430,9 @@
    "place": "Manassas, Virginia",
    "country": "USA",
    "status": "operational",
-   "mw": 318,
+   "mw": 337,
    "mwBasis": "live",
-   "detail": "Cleanview lists 318 MW operating, rising to 677 MW at full build-out.",
+   "detail": "Cleanview lists 337 MW operating, rising to 677 MW at full build-out.",
    "source": "https://cleanview.co/data-centers/virginia"
   },
   {
@@ -3589,11 +3717,11 @@
    "precision": "site",
    "place": "Phoenix, Arizona",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 180,
    "mwBasis": "planned",
-   "detail": "Listed as proposed in FracTracker's tracker at 180 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/arizona/menlo-digital-md-phx1-1980"
   },
   {
    "id": "dc-am-menlo-equities-data-centere-sunnyvale-sunnyvale",
@@ -3942,9 +4070,9 @@
    "place": "New Albany, Ohio",
    "country": "USA",
    "status": "operational",
-   "mw": 878,
+   "mw": 1083,
    "mwBasis": "live",
-   "detail": "Epoch AI estimates about 878 MW of facility power live, rising to 1328 MW at tracked build-out.",
+   "detail": "Epoch AI estimates about 1083 MW of facility power live, rising to 1848 MW at tracked build-out.",
    "source": "https://epoch.ai/data/data-centers"
   },
   {
@@ -3990,9 +4118,9 @@
    "place": "Social Circle, Georgia",
    "country": "USA",
    "status": "operational",
-   "mw": 384,
+   "mw": 504,
    "mwBasis": "live",
-   "detail": "Cleanview lists 384 MW operating as of November 2026.",
+   "detail": "Cleanview lists 504 MW operating.",
    "source": "https://cleanview.co/data-centers/georgia"
   },
   {
@@ -4168,7 +4296,7 @@
    "status": "operational",
    "mw": 442,
    "mwBasis": "live",
-   "detail": "Epoch AI estimates about 442 MW of facility power live, rising to 2715 MW at tracked build-out.",
+   "detail": "Epoch AI estimates about 442 MW of facility power live, rising to 2816 MW at tracked build-out.",
    "source": "https://epoch.ai/data/data-centers"
   },
   {
@@ -4437,11 +4565,11 @@
    "precision": "site",
    "place": "Gainesville, Virginia",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 96,
    "mwBasis": "planned",
-   "detail": "Listed as proposed in FracTracker's tracker at 96 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/virginia/ntt-the-grove-at-gainesville-147"
   },
   {
    "id": "dc-am-ntt-data-center-mesa-mesa",
@@ -4620,6 +4748,22 @@
    "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
   },
   {
+   "id": "dc-am-panattoni-harrodsburg",
+   "kind": "data-center",
+   "name": "Panattoni Harrodsburg (Bluegrass Innovation Gateway)",
+   "operator": "Panattoni Development Company",
+   "lat": 37.7623,
+   "lon": -84.8433,
+   "precision": "town",
+   "place": "Harrodsburg, Kentucky",
+   "country": "USA",
+   "status": "proposed",
+   "mw": 1300,
+   "mwBasis": "planned",
+   "detail": "Panattoni received preliminary approval to pursue a 1.3-gigawatt data center on a 958-acre site; the industrial development authority approved a letter of intent allowing 180 days of due diligence, and no purchase agreement exists yet.",
+   "source": "https://usdatacenterprojects.com/kentucky/cincinnati-based-panattoni-eyes-1-3-gw-data-center-at-harrodsburg-site"
+  },
+  {
    "id": "dc-am-patmos-nebius-data-center-independence-independence",
    "kind": "data-center",
    "name": "Patmos Nebius Data Center (Independence)",
@@ -4629,11 +4773,27 @@
    "precision": "site",
    "place": "Independence, Missouri",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 880,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 880 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/missouri/nebius-independence-data-center-campus-561"
+  },
+  {
+   "id": "dc-am-power-upp-bravo-andrews-county",
+   "kind": "data-center",
+   "name": "Power Upp Bravo (Andrews County)",
+   "operator": "Power Upp Holdings",
+   "lat": 32.3187,
+   "lon": -102.5457,
+   "precision": "town",
+   "place": "Andrews, Texas",
+   "country": "USA",
+   "status": "proposed",
+   "mw": 200,
+   "mwBasis": "planned",
+   "detail": "Power Upp bought a 320-acre site in Andrews County for a 200MW AI campus designed to run islanded from the grid; the first 150MW is planned for 2028 and no customer agreements are signed.",
+   "source": "https://baxtel.com/news/power-upp-acquires-320-acre-andrews-county-site-for-200mw-ai-campus"
   },
   {
    "id": "dc-am-powerhouse-95",
@@ -5189,11 +5349,11 @@
    "precision": "site",
    "place": "Temple, Texas",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 300,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 300 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/texas/rowan-project-temple-642"
   },
   {
    "id": "dc-am-rowan-north-east-data-center-llc-lytle-lytle",
@@ -5429,11 +5589,11 @@
    "precision": "town",
    "place": "Clarksville, Arkansas",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 432,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 432 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/arkansas/serverfarm-clarksville-data-center-campus-ark-project-ironwood-2095"
   },
   {
    "id": "dc-am-serverfarm-data-center-ctx-1-ctx-2-houston-houston",
@@ -5494,10 +5654,10 @@
    "place": "Shippingport, Pennsylvania",
    "country": "USA",
    "status": "construction",
-   "mw": 3600,
+   "mw": 2000,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 3600 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Aligned announced the groundbreaking of Project Phoenix, a new 2 GW data center campus in Shippingport.",
+   "source": "https://aligneddc.com/press-release/project-phoenix-data-center-shippingport-pa/"
   },
   {
    "id": "dc-am-skybox-atlantic-station-plano-plano",
@@ -5596,6 +5756,22 @@
    "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
   },
   {
+   "id": "dc-am-spacex-colossus-3-cochise-county",
+   "kind": "data-center",
+   "name": "SpaceX Colossus 3 (Cochise County)",
+   "operator": "SpaceX",
+   "lat": 32.2529,
+   "lon": -109.832,
+   "precision": "town",
+   "place": "Willcox, Arizona",
+   "country": "USA",
+   "status": "proposed",
+   "mw": 6000,
+   "mwBasis": "planned",
+   "detail": "Proposed 6-gigawatt AI data center bordering Willcox Playa. Cochise County planning and zoning commissioners voted 7-2 on Dec. 9, 2026 to approve the land use request; a development agreement and state and federal reviews are still required.",
+   "source": "https://www.kjzz.org/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback"
+  },
+  {
    "id": "dc-am-spotsytech-campus-spotsylvania-courthouse-spotsylvania-court",
    "kind": "data-center",
    "name": "SpotsyTech Campus (Spotsylvania Courthouse)",
@@ -5621,11 +5797,11 @@
    "precision": "site",
    "place": "Lithia Springs, Georgia",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 160,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 160 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/georgia/stack-atl02-482"
   },
   {
    "id": "dc-am-stack-data-center-danville-danville",
@@ -5750,9 +5926,9 @@
    "place": "San Jose, California",
    "country": "USA",
    "status": "operational",
-   "mw": 131,
+   "mw": 85,
    "mwBasis": "live",
-   "detail": "Cleanview lists 131 MW operating as of November 2026.",
+   "detail": "Cleanview lists 85 MW operating.",
    "source": "https://cleanview.co/data-centers/california"
   },
   {
@@ -5774,18 +5950,18 @@
   {
    "id": "dc-am-stargate-lordstown",
    "kind": "data-center",
-   "name": "Stargate Lordstown",
-   "operator": "SoftBank / OpenAI",
+   "name": "Lordstown SkyVault pilot (former Stargate site)",
+   "operator": "SkyVault",
    "lat": 41.1499,
    "lon": -80.8864,
    "precision": "site",
    "place": "Lordstown, Ohio",
    "country": "USA",
    "status": "construction",
-   "mw": 300,
+   "mw": 42,
    "mwBasis": "planned",
-   "detail": "Under construction; Epoch AI tracks a planned 300 MW of facility power.",
-   "source": "https://epoch.ai/data/data-centers"
+   "detail": "The Wall Street Journal reported that OpenAI withdrew from the site and that SoftBank sold SkyVault back to its founders. The only data center there is a 42 MW proof-of-concept building whose zoning permit is disputed under Lordstown's data center moratorium.",
+   "source": "https://baxtel.com/news/openai-s-lordstown-stargate-site-is-down-to-a-42-mw-pilot-and-that-is-in-doubt"
   },
   {
    "id": "dc-am-stargate-michigan-saline-township",
@@ -6421,11 +6597,11 @@
    "precision": "site",
    "place": "Goodyear, Arizona",
    "country": "USA",
-   "status": "proposed",
+   "status": "construction",
    "mw": 176,
    "mwBasis": "planned",
-   "detail": "Listed as approved, permitted or under construction in FracTracker's tracker at 176 MW.",
-   "source": "https://fractracker.org/2026/04/open-u-s-data-centers-tracker/"
+   "detail": "Cleanview lists the campus as under construction; the power figure is the one listed in FracTracker's tracker.",
+   "source": "https://cleanview.co/data-centers/arizona/vantage-goodyear-az2-3292"
   },
   {
    "id": "dc-am-vantage-data-centers-westlake-south-fulton-south-fulton",
@@ -7606,10 +7782,10 @@
    "place": "Makarewa, Southland",
    "country": "NZL",
    "status": "proposed",
-   "mw": 280,
+   "mw": 300,
    "mwBasis": "planned",
-   "detail": "280 MW campus with full resource consent (March 2026) and a 140 MW Mercury power option.",
-   "source": "https://w.media/datagrid-secures-approval-for-new-zealands-first-ai-factory-in-southland/"
+   "detail": "Planned 300 MW campus at Makarewa with full resource consent (March 2026). Datagrid signed a development agreement with Transpower for a grid substation with a design capacity of 360 MVA; construction on site is expected to begin in early 2027.",
+   "source": "https://w.media/datagrid-signs-transpower-agreement-for-360mva-grid-connection/"
   },
   {
    "id": "dc-apac-dayone-batam-kabil",
@@ -7786,6 +7962,22 @@
    "mwBasis": "planned",
    "detail": "Powered land bought in 2026 with a 90 MVA agreement for a planned 60 MW data center.",
    "source": "https://baxtel.com/news/digital-edge-secures-land-in-seoul-for-new-60mw-data-center"
+  },
+  {
+   "id": "dc-apac-digital-realty-cgk11",
+   "kind": "data-center",
+   "name": "Digital Realty Bersama CGK11",
+   "operator": "Digital Realty Bersama",
+   "lat": -6.2629,
+   "lon": 106.8822,
+   "precision": "town",
+   "place": "East Jakarta, Jakarta",
+   "country": "IDN",
+   "status": "construction",
+   "mw": 32,
+   "mwBasis": "planned",
+   "detail": "Phase 2 broke ground on 8 December 2026: an eight-storey building with 16 data halls adding 27 MW of IT capacity, lifting CGK11 from 5 MW to 32 MW, with completion targeted for 2028.",
+   "source": "https://industri.kontan.co.id/news/digital-realty-bersama-tambah-kapasitas-data-center-cgk11-jadi-32-mw-pada-2028"
   },
   {
    "id": "dc-apac-digital-realty-waterloo-road",
@@ -7994,6 +8186,22 @@
    "mwBasis": "planned",
    "detail": "Stage 1 is 90 MW of AI infrastructure starting with a 44 MW phase; a 300 MW stage 2 is planned.",
    "source": "https://w.media/firmus-raises-aud-330-million-for-tasmania-ai-factory/"
+  },
+  {
+   "id": "dc-apac-fpg-fubon-yilan",
+   "kind": "data-center",
+   "name": "Formosa Plastics / Fubon Longde AI data center",
+   "operator": "Formosa Plastics Group, Fubon Financial Holdings",
+   "lat": 24.6297,
+   "lon": 121.8192,
+   "precision": "town",
+   "place": "Longde, Yilan County",
+   "country": "TWN",
+   "status": "proposed",
+   "mw": 80,
+   "mwBasis": "planned",
+   "detail": "Formosa Plastics Group plans to develop an 80 MW AI data center with Fubon Financial Holdings at its Longde plant in Yilan County, with operations targeted to begin by the end of 2027.",
+   "source": "https://w.media/title-formosa-plastics-group-plans-to-invest-us-4-5-billion-in-an-80-mw-ai-data-center/"
   },
   {
    "id": "dc-apac-gateway-st-leonards",
@@ -8344,8 +8552,8 @@
    "status": "proposed",
    "mw": 700,
    "mwBasis": "planned",
-   "detail": "20 ha set aside for a low-carbon data centre park of up to 700 MW; 200 MW allocated in 2026.",
-   "source": "https://w.media/singapore-to-build-700-mw-green-data-center-park-on-jurong-island/"
+   "detail": "20 ha set aside for a low-carbon data centre park of up to 700 MW; 200 MW allocated in 2026. Sea Limited signed a Memorandum of Intent with EDB on 10 December 2026 for a 40 MW AI data center in the park, with construction expected from early 2027 and operations by 2029.",
+   "source": "https://w.media/sea-ltd-to-develop-a-40-mw-ai-data-center-in-singapore/"
   },
   {
    "id": "dc-apac-keppel-ansan",
@@ -8463,17 +8671,17 @@
    "id": "dc-apac-macquarie-ic3-super-west",
    "kind": "data-center",
    "name": "Macquarie IC3 Super West",
-   "operator": "Macquarie Data Centres",
+   "operator": "Macquarie Data Centres (Anthropic as tenant)",
    "lat": -33.7815,
    "lon": 151.1257,
    "precision": "town",
    "place": "Macquarie Park, New South Wales",
    "country": "AUS",
    "status": "construction",
-   "mw": 47,
+   "mw": 55,
    "mwBasis": "planned",
-   "detail": "47 MW AI data centre topped out December 2025, with opening scheduled for September 2026.",
-   "source": "https://w.media/macquarie-data-centres-tops-out-47-mw-ic3-super-west/"
+   "detail": "Anthropic signed a 15-year lease for the full capacity of the building, reported to be 55 MW. The core and shell and an initial 7 MW fitout were completed in September 2026, with billing for that first phase expected to begin in June 2027.",
+   "source": "https://w.media/anthropic-signs-15-year-lease-for-all-of-macquaries-ic3-superwest-data-centre/"
   },
   {
    "id": "dc-apac-mcdr-nrt",
@@ -8917,11 +9125,11 @@
    "precision": "site",
    "place": "Cikarang, Bekasi Regency, West Java",
    "country": "IDN",
-   "status": "construction",
+   "status": "operational",
    "mw": 120,
    "mwBasis": "planned",
-   "detail": "US$1bn AI-ready campus in the Greenland International Industrial Center; broke ground Nov 2025.",
-   "source": "https://w.media/princeton-digital-group-breaks-ground-on-usd-1-billion-120-mw-jakarta-campus/"
+   "detail": "US$1bn AI-ready campus in the Greenland International Industrial Center; broke ground Nov 2025. Phase 1 of the 120 MW campus is ready for service (reported 21 Dec 2026).",
+   "source": "https://w.media/phase-1-of-pdgs-us-1-billion-jc3-campus-in-greater-jakarta-ready-for-service/"
   },
   {
    "id": "dc-apac-pdg-jc4",
@@ -9098,6 +9306,22 @@
    "mwBasis": "planned",
    "detail": "300 MW AI data center with a 40 MW first phase; construction due to start by end 2026.",
    "source": "https://w.media/sgc-energy-to-build-300-mw-ai-data-center-in-south-korea/"
+  },
+  {
+   "id": "dc-apac-sgc-mid-west",
+   "kind": "data-center",
+   "name": "Sovereign Green Compute Mid West AI campus",
+   "operator": "Sovereign Green Compute",
+   "lat": -28.783,
+   "lon": 114.6239,
+   "precision": "town",
+   "place": "near Geraldton, Western Australia",
+   "country": "AUS",
+   "status": "proposed",
+   "mw": 1200,
+   "mwBasis": "planned",
+   "detail": "Proposed AI data centre campus with potential IT capacity of up to 1.2 GW and an initial 135 MW stage targeted for 2029. The precise location is undisclosed, though ABC reports it is near Geraldton, and the 1.2 GW figure is potential capacity, not approved or under construction.",
+   "source": "https://w.media/sovereign-green-compute-plans-up-to-1-2gw-ai-campus-in-western-australia/"
   },
   {
    "id": "dc-apac-sgi-hcm-campus",
@@ -9770,6 +9994,22 @@
    "mwBasis": "planned",
    "detail": "Azora campus near Zaragoza with an initial 150 MW grid concession and room to expand to 300 MW.",
    "source": "https://www.blackridgeresearch.com/blog/largest-latest-top-upcoming-data-centers-in-europe-list"
+  },
+  {
+   "id": "dc-emea-brinell-titan-plovdiv",
+   "kind": "data-center",
+   "name": "Brinell Compute Titan campus",
+   "operator": "Brinell Compute (developer Industrial Zone Stryama)",
+   "lat": 42.2873,
+   "lon": 24.966,
+   "precision": "town",
+   "place": "Rakovski, Plovdiv",
+   "country": "BGR",
+   "status": "proposed",
+   "mw": 1050,
+   "mwBasis": "planned",
+   "detail": "Planned power for the Titan project in the Rakovski Industrial Zone north of Plovdiv has risen to 1,050 MW: a 120 MW first phase plus three additional buildings of 310 MW each. Industrial Zone Stryama is named as developer, with ownership expected to transfer to Brinell Compute.",
+   "source": "https://baxtel.com/news/brinell-compute-s-titan-campus-near-plovdiv-reaches-1-05gw"
   },
   {
    "id": "dc-emea-brookfield-strangnas",
@@ -10796,6 +11036,22 @@
    "source": "https://baxtel.com/data-center/cairo"
   },
   {
+   "id": "dc-emea-khazna-mafraq",
+   "kind": "data-center",
+   "name": "Khazna AUH4 Mafraq",
+   "operator": "Khazna Data Centers",
+   "lat": 24.3288,
+   "lon": 54.6062,
+   "precision": "town",
+   "place": "Mafraq, Abu Dhabi",
+   "country": "ARE",
+   "status": "construction",
+   "mw": 50,
+   "mwBasis": "planned",
+   "detail": "Khazna has broken ground on AUH4 in Mafraq and closed a financing facility of up to AED 650 million for the Mafraq project, which has an initial 30 MW with expansion plans to 50 MW.",
+   "source": "https://baxtel.com/news/khazna-closes-up-to-1-3b-in-adcb-financing-for-two-uae-ai-data-centers"
+  },
+  {
    "id": "dc-emea-mega-dc-beit-shemesh",
    "kind": "data-center",
    "name": "Mega DC Beit Shemesh (MDCIL-4)",
@@ -10924,6 +11180,22 @@
    "source": "https://epoch.ai/data/ai-data-centers/directory/nebius-mantsala"
   },
   {
+   "id": "dc-emea-nscale-bjerkreim",
+   "kind": "data-center",
+   "name": "North Sea Energy Park (Nscale)",
+   "operator": "Nscale (right to acquire)",
+   "lat": 58.6546,
+   "lon": 6.1589,
+   "precision": "town",
+   "place": "Hetlandsskogen, Bjerkreim",
+   "country": "NOR",
+   "status": "proposed",
+   "mw": 360,
+   "mwBasis": "planned",
+   "detail": "Nscale has an agreement giving it the right to acquire the planned data centre project at North Sea Energy Park, which holds 360 MW in Statnett's regional capacity queue. Construction depends on access to power, a grid connection from Statnett and a final investment decision.",
+   "source": "https://baxtel.com/news/nscale-gains-right-to-acquire-360mw-campus-at-north-sea-energy-park"
+  },
+  {
    "id": "dc-emea-nscale-loughton",
    "kind": "data-center",
    "name": "Nscale Loughton AI Campus",
@@ -11034,6 +11306,22 @@
    "mwBasis": "live",
    "detail": "Nvidia-built 30 MW data centre in the Mevo Carmel park; a further 64 MW building is under negotiation.",
    "source": "https://en.globes.co.il/en/article-1001529459"
+  },
+  {
+   "id": "dc-emea-omantel-salalah",
+   "kind": "data-center",
+   "name": "Omantel Salalah AI data center",
+   "operator": "Omantel, OQAE, Radiant",
+   "lat": 17.0175,
+   "lon": 54.1011,
+   "precision": "town",
+   "place": "Salalah, Dhofar",
+   "country": "OMN",
+   "status": "proposed",
+   "mw": 150,
+   "mwBasis": "planned",
+   "detail": "Omantel announced a consortium to develop a 150 MW AI data center in Salalah, with a first phase planned at 50 MW. The consortium includes OQAE and an Omani sovereign fund, with Radiant envisaged as a strategic co-investor.",
+   "source": "https://w.media/omantel-leads-consortium-for-ai-data-center-development-in-oman/"
   },
   {
    "id": "dc-emea-polar-dc-heroya",
@@ -11356,6 +11644,22 @@
    "source": "https://baxtel.com/data-center/warsaw"
   },
   {
+   "id": "dc-emea-telekom-schweinfurt",
+   "kind": "data-center",
+   "name": "Deutsche Telekom AI gigafactory Schweinfurt",
+   "operator": "Deutsche Telekom, Free State of Bavaria",
+   "lat": 50.0451,
+   "lon": 10.2341,
+   "precision": "town",
+   "place": "Schweinfurt, Bavaria",
+   "country": "DEU",
+   "status": "proposed",
+   "mw": 220,
+   "mwBasis": "planned",
+   "detail": "Deutsche Telekom and the Free State of Bavaria signed a Memorandum of Understanding to build an AI gigafactory at the former Conn Barracks site near Schweinfurt, with a first phase expected to begin operations in 2027. Plans for the campus draw around 220 MW at full load.",
+   "source": "https://w.media/deutsche-telekom-and-bavaria-plan-ai-gigafactory-in-germany/"
+  },
+  {
    "id": "dc-emea-teraco-bredell",
    "kind": "data-center",
    "name": "Teraco Bredell Campus (JB2/JB4)",
@@ -11404,6 +11708,22 @@
    "source": "https://techcentral.co.za/south-africas-biggest-data-centres-ranked/"
   },
   {
+   "id": "dc-emea-tritax-manor-farm",
+   "kind": "data-center",
+   "name": "Tritax Manor Farm data centre",
+   "operator": "Tritax Big Box REIT (pre-let to a listed global data centre operator)",
+   "lat": 51.5105,
+   "lon": -0.595,
+   "precision": "town",
+   "place": "Manor Farm, Slough Availability Zone, London",
+   "country": "GBR",
+   "status": "proposed",
+   "mw": 107,
+   "mwBasis": "planned",
+   "detail": "Tritax Big Box REIT signed a 25-year pre-let with a listed global data centre operator for its 107 MW powered-shell data centre at Manor Farm. Planning consent was granted in July 2026 and final energisation details are expected by the end of the second quarter of 2027.",
+   "source": "https://proptechconnect.com/tritax-big-box-reit-signs-25-year-pre-let-for-107mw-london-data-centre/"
+  },
+  {
    "id": "dc-emea-vantage-johannesburg",
    "kind": "data-center",
    "name": "Vantage Johannesburg Campus (JNB1)",
@@ -11416,8 +11736,8 @@
    "status": "operational",
    "mw": 80,
    "mwBasis": "planned",
-   "detail": "30-acre Waterfall City campus opened in 2022; three data centres and 80 MW IT once fully developed.",
-   "source": "https://vantage-dc.com/news/vantage-data-centers-opens-johannesburg-data-center-campus-breaks-ground-on-additional-data-center-in-frankfurt/"
+   "detail": "30-acre Waterfall City campus opened in 2022; three data centres and 80 MW IT once fully developed. The 16 MW JNB11 building was sold to AIIM's IDEAS Fund in a transaction that closed on 30 November 2026; Vantage continues to operate it.",
+   "source": "https://w.media/vantage-sells-johannesburg-data-center-to-african-private-equity-firm/"
   },
   {
    "id": "dc-emea-vantage-milan-mxp1",
