@@ -21,7 +21,7 @@
    "url": "https://corporate.walmart.com/news/2026/11/walmart-expands-drone-delivery-network-with-zipline"
   },
   {
-   "name": "Drone Authority: Part 108 BVLOS rule status (2026-12-09)",
+   "name": "Drone Authority: Part 108 BVLOS rule status (2026-12-23)",
    "url": "https://droneauthority.org/laws/part-108"
   },
   {
@@ -99,9 +99,29 @@
   {
    "name": "Unmanned Airspace: Speedbird authorised for urban BVLOS in Portugal (2026-12-04)",
    "url": "https://www.unmannedairspace.info/uncategorized/speedbird-authorised-for-commercial-bvlos-operations-in-urban-portugal/"
+  },
+  {
+   "name": "OIRA: review of the Part 108 final rule, RIN 2120-AL82, concluded 2026-12-22",
+   "url": "https://www.reginfo.gov/public/do/eoDetails?rrid=1460211"
+  },
+  {
+   "name": "Drone Authority: White House finishes its Part 108 review (2026-12-23)",
+   "url": "https://droneauthority.org/news/part-108-final-rule-white-house-review-complete-december-22"
+  },
+  {
+   "name": "Wing: A Great British Delivery, Wing and Tesco plan a Chorley pilot (2026-12-14)",
+   "url": "https://wing.com/news/a-great-british-delivery"
+  },
+  {
+   "name": "CBS Chicago: Amazon Prime Air opens drone delivery facility in Matteson (2026-12-14)",
+   "url": "https://www.cbsnews.com/chicago/news/amazon-prime-air-drone-delivery-warehouse-opens-matteson/"
+  },
+  {
+   "name": "NBC12: Amazon launches drone delivery in Richmond area (2026-12-22)",
+   "url": "https://www.12onyourside.com/2026/12/22/amazon-launches-drone-delivery-richmond-area/"
   }
  ],
- "notes": "One marker per metro or hub town per operator, drawn mainly from the DroneXL and Drone Authority trackers and operator pages. Most coordinates are town centres, not launch pads. Services that ended or paused are left off: DroneUp, Wing Australia, Manna Ireland, and four suspended Zipline hubs in Ghana and Nigeria. The FAA had not finalised its Part 108 long-range rule as of this snapshot.",
+ "notes": "One marker per metro or hub town per operator, drawn mainly from the DroneXL and Drone Authority trackers and operator pages. Most coordinates are town centres, not launch pads. Services that ended or paused are left off: DroneUp, Wing Australia, Manna Ireland, and four suspended Zipline hubs in Ghana and Nigeria. The White House finished its review of the FAA's final Part 108 long-range rule on 22 December 2026, but the FAA had not published the rule as of this snapshot.",
  "regions": {
   "ARE": {
    "level": "commercial",
@@ -315,8 +335,8 @@
   },
   "US-IL": {
    "level": "commercial",
-   "summary": "Amazon Prime Air flies from Markham in Chicago's south suburbs.",
-   "source": "https://www.wbez.org/business/2026/11/10/amazon-drone-delivery-center-in-markham-set-for-takeoff"
+   "summary": "Amazon Prime Air flies from Markham and, since 14 December 2026, from Matteson, both in Chicago's south suburbs.",
+   "source": "https://www.cbsnews.com/chicago/news/amazon-prime-air-drone-delivery-warehouse-opens-matteson/"
   },
   "US-KS": {
    "level": "commercial",
@@ -365,12 +385,12 @@
   },
   "US-VA": {
    "level": "commercial",
-   "summary": "Wing has flown from Christiansburg since 2019; DoorDash lists drone checkout in Southwest Virginia.",
-   "source": "https://droneauthority.org/guides/drone-delivery-availability"
+   "summary": "Wing has flown from Christiansburg since 2019; DoorDash lists drone checkout in Southwest Virginia. Amazon Prime Air began flying in the Richmond area on 22 December 2026.",
+   "source": "https://dronexl.co/2026/12/23/amazon-prime-air-richmond-virginia-drone-delivery-launch/"
   },
   "USA": {
    "level": "commercial",
-   "summary": "Federal law. Carriers fly BVLOS delivery under FAA Part 135 and exemptions; the Part 108 BVLOS rule is still in White House review, not final.",
+   "summary": "Federal law. Carriers fly BVLOS delivery under FAA Part 135 and exemptions; the White House finished its review of the final Part 108 BVLOS rule on 22 December 2026, but the rule is not yet published or in effect.",
    "source": "https://droneauthority.org/laws/part-108"
   },
   "ZAF": {
@@ -424,8 +444,8 @@
    "place": "Darlington, England",
    "country": "GBR",
    "status": "pilot",
-   "detail": "Amazon's first site outside the US; a CAA trial capped at 100 flights a day runs through December 2026.",
-   "source": "https://dronexl.co/2026/08/07/amazon-prime-air-uk-darlington-december-caa-verdict/"
+   "detail": "Amazon's first site outside the US. A CAA SAIL 4 operating authorisation, announced on 10 November 2026, lifts eligible households from about 600 to roughly 8,000, Amazon says.",
+   "source": "https://dronexl.co/2026/11/11/amazon-prime-air-darlington-sail-4-caa-8000-homes/"
   },
   {
    "id": "drone-amazon-etna",
@@ -440,6 +460,20 @@
    "status": "commercial",
    "detail": "Eastern Columbus deliveries within 7.5 miles of the CMH1 fulfilment centre, reported live on 17 November 2026.",
    "source": "https://spectrumnews1.com/oh/dayton/news/2026/11/17/amazon-air-in-columbus"
+  },
+  {
+   "id": "drone-amazon-fort-wayne",
+   "kind": "drone-hub",
+   "name": "Amazon Prime Air Fort Wayne",
+   "operator": "Amazon Prime Air",
+   "lat": 41.0793,
+   "lon": -85.1394,
+   "precision": "town",
+   "place": "Fort Wayne, Indiana",
+   "country": "USA",
+   "status": "announced",
+   "detail": "Amazon said on 15 December 2026 that it hopes to launch drone delivery from its fulfillment center at 5510 Flaugh Road before the end of the year; it would be the company's first Indiana site.",
+   "source": "https://www.21alivenews.com/2026/12/15/amazon-bringing-drone-delivery-fort-wayne/"
   },
   {
    "id": "drone-amazon-hazel-park",
@@ -482,6 +516,20 @@
    "status": "commercial",
    "detail": "Amazon's first Illinois drone delivery centre, serving Chicago's south suburbs; official launch 10 November 2026.",
    "source": "https://www.wbez.org/business/2026/11/10/amazon-drone-delivery-center-in-markham-set-for-takeoff"
+  },
+  {
+   "id": "drone-amazon-matteson",
+   "kind": "drone-hub",
+   "name": "Amazon Prime Air Matteson",
+   "operator": "Amazon Prime Air",
+   "lat": 41.5039,
+   "lon": -87.7131,
+   "precision": "town",
+   "place": "Matteson, Illinois",
+   "country": "USA",
+   "status": "commercial",
+   "detail": "Amazon's second drone delivery centre in Chicago's south suburbs, launched 14 December 2026; it delivers within a 7.5-mile radius of the warehouse at 7001 Vollmer Road.",
+   "source": "https://www.cbsnews.com/chicago/news/amazon-prime-air-drone-delivery-warehouse-opens-matteson/"
   },
   {
    "id": "drone-amazon-memphis",
@@ -596,6 +644,20 @@
    "source": "https://www.aboutamazon.com/news/transportation/amazon-prime-air-drone-delivery-expansion"
   },
   {
+   "id": "drone-amazon-richmond-va",
+   "kind": "drone-hub",
+   "name": "Amazon Prime Air Richmond",
+   "operator": "Amazon Prime Air",
+   "lat": 37.5407,
+   "lon": -77.436,
+   "precision": "town",
+   "place": "Richmond, Virginia",
+   "country": "USA",
+   "status": "commercial",
+   "detail": "Amazon's first Virginia site, launched 22 December 2026 from its fulfillment center off Richmond Henrico Turnpike near Richmond Raceway; it serves eligible customers within 7.5 miles.",
+   "source": "https://www.12onyourside.com/2026/12/22/amazon-launches-drone-delivery-richmond-area/"
+  },
+  {
    "id": "drone-amazon-rossford",
    "kind": "drone-hub",
    "name": "Amazon Prime Air Rossford",
@@ -636,6 +698,20 @@
    "status": "commercial",
    "detail": "Prime Air site on Amazon's list of 11 active US locations.",
    "source": "https://www.aboutamazon.com/news/transportation/amazon-prime-air-drone-delivery-expansion"
+  },
+  {
+   "id": "drone-amazon-suffolk",
+   "kind": "drone-hub",
+   "name": "Amazon Prime Air Suffolk",
+   "operator": "Amazon Prime Air",
+   "lat": 36.7282,
+   "lon": -76.5836,
+   "precision": "town",
+   "place": "Suffolk, Virginia",
+   "country": "USA",
+   "status": "announced",
+   "detail": "Amazon told residents at information sessions on 14 December 2026 that Prime Air will fly 12 MK30 drones from its ORF3 fulfillment center starting in 2027.",
+   "source": "https://dronexl.co/2026/12/15/amazon-prime-air-suffolk-virginia-drone-delivery-2027/"
   },
   {
    "id": "drone-amazon-syracuse",
@@ -1026,8 +1102,8 @@
    "place": "Khalifa City, Abu Dhabi, United Arab Emirates",
    "country": "ARE",
    "status": "pilot",
-   "detail": "First Abu Dhabi parcel drone trial in June 2025, flying from a post office to a drop zone by winch.",
-   "source": "https://www.mediaoffice.abudhabi/en/economy/with-the-support-of-abu-dhabi-investment-office-lodd-and-7x-conduct-first-parcel-delivery-trial-by-drone-in-abu-dhabi/"
+   "detail": "First Abu Dhabi parcel drone trial in June 2025, flying from a post office to a drop zone by winch. LODD and PureLab now plan a clinical sample service on Abu Dhabi routes from early 2027.",
+   "source": "https://www.unmannedairspace.info/uncategorized/lodd-and-purelab-to-start-healthcare-drone-delivery-service-in-abu-dhabi/"
   },
   {
    "id": "drone-manna-espoo",
@@ -1068,8 +1144,8 @@
    "place": "Tulsa, Oklahoma",
    "country": "USA",
    "status": "commercial",
-   "detail": "Manna's first full-scale US metro operation, launched July 2026 alongside a planned factory.",
-   "source": "https://dronelife.com/?p=110333"
+   "detail": "Manna's first full-scale US metro operation, launched July 2026 alongside a planned factory. Its first base, on Cherry Street, has been paused since 21 October 2026 to make room for emergency helicopter traffic; Manna says its other Tulsa bases are unaffected.",
+   "source": "https://dronexl.co/2026/12/19/manna-pauses-tulsa-cherry-street-base-emergency-helicopters/"
   },
   {
    "id": "drone-matternet-london",
@@ -1434,6 +1510,20 @@
    "status": "commercial",
    "detail": "Walmart and DoorDash orders in the Charlotte area, FAA-authorised for up to 25 hubs.",
    "source": "https://dronexl.co/tracker/drone-delivery/"
+  },
+  {
+   "id": "drone-wing-chorley",
+   "kind": "drone-hub",
+   "name": "Wing and Tesco, Chorley",
+   "operator": "Wing, Tesco",
+   "lat": 53.6531,
+   "lon": -2.6327,
+   "precision": "town",
+   "place": "Chorley, England",
+   "country": "GBR",
+   "status": "announced",
+   "detail": "Wing and Tesco plan a pilot flying grocery orders to homes in Chorley, pending final approvals from the local council; it would be Wing's first retail delivery operation in the UK.",
+   "source": "https://wing.com/news/a-great-british-delivery"
   },
   {
    "id": "drone-wing-christiansburg",
