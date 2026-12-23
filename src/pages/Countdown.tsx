@@ -31,11 +31,11 @@ const MEETUP_DAY = 27;
 const MEETUP_DURATION_HOURS = 1;
 const INTERVAL_DAYS = 14;
 // Update these together when rotating Discord invites (match Discord expires_at).
-// Invite rU9JxSmXj expires 2026-12-11T17:47:58Z (Dec 11, 2026 10:47 AM MST), so
-// valid for Nov 11, Nov 25, and Dec 9 — Dec 23 noon Denver is after expiry.
+// Invite DdUPNYqkf expires 2027-01-22T01:46:42Z (Jan 21, 2027 6:46 PM MST), so
+// valid for Dec 23, Jan 6, and Jan 20 — Feb 3 noon Denver is after expiry.
 // The QR code and its click-through link both derive from this one URL (quickchart).
-const DISCORD_INVITE_URL = 'https://discord.gg/rU9JxSmXj';
-const DISCORD_INVITE_FIRST_MEETUP: CalendarDate = { year: 2026, month: 11, day: 11 };
+const DISCORD_INVITE_URL = 'https://discord.gg/DdUPNYqkf';
+const DISCORD_INVITE_FIRST_MEETUP: CalendarDate = { year: 2026, month: 12, day: 23 };
 const DISCORD_INVITE_VALID_FOR_MEETUPS = 3;
 const DISCORD_QR_OPENING_WINDOW_MINUTES = 10;
 const DISCORD_QR_POST_MEETUP_WINDOW_MINUTES = 30;
