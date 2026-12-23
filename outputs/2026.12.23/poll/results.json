@@ -1,0 +1,278 @@
+{
+  "id": "9e90bb0ed0",
+  "openedAt": 1798052223954,
+  "endsAt": 1798095600000,
+  "endedAt": 1798053029644,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which 2026 promise actually held up in your own work?",
+      "kind": "multi",
+      "options": [
+        {
+          "id": "agents",
+          "label": "Agents that do real work",
+          "detail": "tools and harnesses that run longer tasks end to end"
+        },
+        {
+          "id": "open-weights",
+          "label": "Open weights you can actually run",
+          "detail": "capable models you can host and fine-tune yourself"
+        },
+        {
+          "id": "physical-ai",
+          "label": "Physical AI",
+          "detail": "robotics and embodied models leaving the demo stage"
+        },
+        {
+          "id": "cheaper-inference",
+          "label": "Cheaper, faster inference",
+          "detail": "chip and serving gains that changed what is affordable"
+        },
+        {
+          "id": "multimodal",
+          "label": "Multimodal by default",
+          "detail": "audio, video, and image understanding in everyday workflows"
+        }
+      ],
+      "results": {
+        "voters": 6,
+        "counts": {
+          "agents": 5,
+          "open-weights": 1,
+          "physical-ai": 0,
+          "cheaper-inference": 5,
+          "multimodal": 4
+        }
+      },
+      "closedAt": 1798052729982
+    },
+    {
+      "id": "q2",
+      "prompt": "Which model have you found most helpful?",
+      "kind": "multi",
+      "options": [
+        {
+          "id": "claude",
+          "label": "Claude"
+        },
+        {
+          "id": "openai",
+          "label": "OpenAI"
+        },
+        {
+          "id": "muse",
+          "label": "Muse"
+        },
+        {
+          "id": "grok",
+          "label": "Grok"
+        },
+        {
+          "id": "open-weight",
+          "label": "Open weight models"
+        }
+      ],
+      "results": {
+        "voters": 7,
+        "counts": {
+          "claude": 5,
+          "openai": 3,
+          "muse": 0,
+          "grok": 0,
+          "open-weight": 1
+        }
+      },
+      "closedAt": 1798052823783
+    },
+    {
+      "id": "q3",
+      "prompt": "For returning attendees: what have you found most helpful at these meetups?",
+      "kind": "multi",
+      "options": [
+        {
+          "id": "demos",
+          "label": "Demos"
+        },
+        {
+          "id": "weekly-recaps",
+          "label": "Weekly recaps"
+        },
+        {
+          "id": "trajectory",
+          "label": "AI trajectory discussions"
+        },
+        {
+          "id": "evals",
+          "label": "Evals"
+        },
+        {
+          "id": "general-discussion",
+          "label": "General discussion"
+        }
+      ],
+      "results": {
+        "voters": 8,
+        "counts": {
+          "demos": 6,
+          "weekly-recaps": 6,
+          "trajectory": 3,
+          "evals": 3,
+          "general-discussion": 4
+        }
+      },
+      "closedAt": 1798052863183
+    },
+    {
+      "id": "q4",
+      "prompt": "How are you personally using AI?",
+      "kind": "multi",
+      "options": [
+        {
+          "id": "productivity",
+          "label": "Personal productivity"
+        },
+        {
+          "id": "health",
+          "label": "Health"
+        },
+        {
+          "id": "finances",
+          "label": "Finances"
+        },
+        {
+          "id": "business",
+          "label": "Business"
+        },
+        {
+          "id": "creative",
+          "label": "Creative projects"
+        },
+        {
+          "id": "learning",
+          "label": "Learning & curiosity"
+        }
+      ],
+      "results": {
+        "voters": 8,
+        "counts": {
+          "productivity": 7,
+          "health": 4,
+          "finances": 2,
+          "business": 4,
+          "creative": 7,
+          "learning": 8
+        }
+      },
+      "closedAt": 1798052900452
+    },
+    {
+      "id": "q5",
+      "prompt": "AI's future: doom or abundance — where do you land?",
+      "kind": "single",
+      "options": [
+        {
+          "id": "pessimistic",
+          "label": "Pessimistic"
+        },
+        {
+          "id": "nervous",
+          "label": "Nervous"
+        },
+        {
+          "id": "optimistic",
+          "label": "Optimistic"
+        },
+        {
+          "id": "excited",
+          "label": "Excited"
+        }
+      ],
+      "results": {
+        "voters": 8,
+        "counts": {
+          "pessimistic": 0,
+          "nervous": 1,
+          "optimistic": 2,
+          "excited": 5
+        }
+      },
+      "closedAt": 1798052934415
+    },
+    {
+      "id": "q6",
+      "prompt": "How can I improve the meetups?",
+      "subtitle": "Or what did you enjoy about the meetups?",
+      "kind": "multi",
+      "options": [
+        {
+          "id": "more-demos",
+          "label": "More demos"
+        },
+        {
+          "id": "less-demos",
+          "label": "Less demos"
+        },
+        {
+          "id": "more-discussion",
+          "label": "More discussion"
+        },
+        {
+          "id": "less-discussion",
+          "label": "Less discussion"
+        },
+        {
+          "id": "more-charts",
+          "label": "More charts"
+        },
+        {
+          "id": "less-charts",
+          "label": "Less charts"
+        },
+        {
+          "id": "weekly",
+          "label": "Meet every week",
+          "detail": "increase the cadence from once every other week to weekly"
+        },
+        {
+          "id": "guest-speakers",
+          "label": "More guest speakers"
+        },
+        {
+          "id": "hands-on",
+          "label": "Hands-on build time"
+        },
+        {
+          "id": "show-and-tell",
+          "label": "Attendee show-and-tell"
+        },
+        {
+          "id": "technical-dives",
+          "label": "Deeper technical dives"
+        },
+        {
+          "id": "social-time",
+          "label": "More social / networking time"
+        }
+      ],
+      "results": {
+        "voters": 8,
+        "counts": {
+          "more-demos": 5,
+          "less-demos": 0,
+          "more-discussion": 3,
+          "less-discussion": 0,
+          "more-charts": 1,
+          "less-charts": 1,
+          "weekly": 3,
+          "guest-speakers": 2,
+          "hands-on": 3,
+          "show-and-tell": 2,
+          "technical-dives": 2,
+          "social-time": 1
+        }
+      },
+      "closedAt": 1798053004838
+    }
+  ]
+}
