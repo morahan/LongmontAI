@@ -4,7 +4,7 @@ const release = Object.freeze({
   "editionId": "edition-2026-12-23-hands-on-the-loop",
   "publishAt": "2026-12-23T11:30:00-07:00",
   "publishAtMs": 1798050600000,
-  "releaseRevision": "d02b7c38dd787d482df4227b",
+  "releaseRevision": "299f7851f3f9fa26f8917c84",
   "source": {
     "manifest": "src/articles/drafts/2026.12.23-hands-on-the-loop.release.json",
     "article": "src/articles/drafts/2026.12.23-hands-on-the-loop.md",
@@ -12,7 +12,7 @@ const release = Object.freeze({
   },
   "article": {
     "file": "article.md",
-    "sha256": "9fb4f358f6696d73c7d469e3cd856d7759b88616a50fb1dcb2f7d01a4bc33591"
+    "sha256": "a80ec5ca7031ea6ed5a18479b856619b395e0c618d7296c63fcea24f374f95e7"
   },
   "slideshow": {
     "id": "hands-on-the-loop",
@@ -171,6 +171,348 @@ const release = Object.freeze({
       "sourceUrl": null,
       "contentType": "image/png",
       "sha256": "8d2a409433738cac3cf4cf04a7dff0087cf566c9eeadac29b8656ba5b2ed606c"
+    },
+    "whos-doing-the-work-01-cover.jpg": {
+      "file": "media/whos-doing-the-work-01-cover.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-01-cover.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "5c1175ec390a292ac261d02da2c6656bf71939e76e0b4205b057240ecb824cb8"
+    },
+    "whos-doing-the-work-02-whats-inside.jpg": {
+      "file": "media/whos-doing-the-work-02-whats-inside.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-02-whats-inside.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "28e6a120123ba54712952f8d10af80949cb7ed608343e3f409481380a3e2764d"
+    },
+    "whos-doing-the-work-03-openrouter-25x-tokens-9x-spend.jpg": {
+      "file": "media/whos-doing-the-work-03-openrouter-25x-tokens-9x-spend.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-03-openrouter-25x-tokens-9x-spend.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "a96a3723efdd09ae2fc6400bb266875aad46a6f82689cbcab45205f8bb141c3e"
+    },
+    "whos-doing-the-work-04-openrouter-weekly-tokens.jpg": {
+      "file": "media/whos-doing-the-work-04-openrouter-weekly-tokens.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-04-openrouter-weekly-tokens.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "a6153c972a2b61c7701951136b4331240b010a5df255fe5433b148a7002a7e13"
+    },
+    "whos-doing-the-work-05-openrouter-price-per-token-fell.jpg": {
+      "file": "media/whos-doing-the-work-05-openrouter-price-per-token-fell.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-05-openrouter-price-per-token-fell.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "9c0f56849d335bb2db9e52d80f585f854ed2e17a9760bfe89006d6877b50d936"
+    },
+    "whos-doing-the-work-06-openrouter-agentic-79-percent.jpg": {
+      "file": "media/whos-doing-the-work-06-openrouter-agentic-79-percent.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-06-openrouter-agentic-79-percent.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "2e433838da349f19cf833f3c741d97be9acc7321a01563387efee7a8094b98dd"
+    },
+    "whos-doing-the-work-07-openrouter-agents-passed-humans.jpg": {
+      "file": "media/whos-doing-the-work-07-openrouter-agents-passed-humans.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-07-openrouter-agents-passed-humans.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "73247162f82f1e94546b528fd554015aef4bde4af47e8b80db9739bb5f997681"
+    },
+    "whos-doing-the-work-08-openrouter-agentic-classifier.jpg": {
+      "file": "media/whos-doing-the-work-08-openrouter-agentic-classifier.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-08-openrouter-agentic-classifier.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "af5af58b60299aae6961586dae1223e414618ef780db7e0fe91b652791c0239b"
+    },
+    "whos-doing-the-work-09-openrouter-human-vs-agent-habits.jpg": {
+      "file": "media/whos-doing-the-work-09-openrouter-human-vs-agent-habits.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-09-openrouter-human-vs-agent-habits.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "f76bb9ac3b92234fc20fc4ba0d84a5fb29c4c5968943105e98146af99baee68e"
+    },
+    "whos-doing-the-work-10-openrouter-agent-requests-24x-longer.jpg": {
+      "file": "media/whos-doing-the-work-10-openrouter-agent-requests-24x-longer.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-10-openrouter-agent-requests-24x-longer.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "2aac65e25d3e1a44b0e3f1351f2242cefd852a8fdb7680b43a07579c8dba0d3a"
+    },
+    "whos-doing-the-work-11-openrouter-reasoning-share.jpg": {
+      "file": "media/whos-doing-the-work-11-openrouter-reasoning-share.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-11-openrouter-reasoning-share.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "c72d3ba01dab987433926e453f059dcdd9adf0583cb0de15132968f691df95a7"
+    },
+    "whos-doing-the-work-12-openrouter-cache-rates-improved.jpg": {
+      "file": "media/whos-doing-the-work-12-openrouter-cache-rates-improved.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-12-openrouter-cache-rates-improved.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "e804ff2ef0195b578fb269e498835d8e412936d1bd3c0efcc0f2f8a6089799dc"
+    },
+    "whos-doing-the-work-13-openrouter-specialist-models.jpg": {
+      "file": "media/whos-doing-the-work-13-openrouter-specialist-models.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-13-openrouter-specialist-models.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "6dea81dc86e5a3f96aad914cf660454f04301256969c53843ef3feab4c980b51"
+    },
+    "whos-doing-the-work-14-openrouter-open-weight-73-percent.jpg": {
+      "file": "media/whos-doing-the-work-14-openrouter-open-weight-73-percent.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-14-openrouter-open-weight-73-percent.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "cfc2dbb13afa19ec055af68a56f471977847d0570e9efe3f1fb95ec65d1d0eba"
+    },
+    "whos-doing-the-work-15-openrouter-open-weight-share-of-spend.jpg": {
+      "file": "media/whos-doing-the-work-15-openrouter-open-weight-share-of-spend.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-15-openrouter-open-weight-share-of-spend.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "a7f0db7e4893b68d4666e07421705ab98ff04100e74eb7e56eb132e5da230371"
+    },
+    "whos-doing-the-work-16-openrouter-models-under-3-months.jpg": {
+      "file": "media/whos-doing-the-work-16-openrouter-models-under-3-months.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-16-openrouter-models-under-3-months.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "d03b30fdf9dfe1bc3b2a9e6f9a4cbdd2f45ac07a98ef5bec860cb70f3860e4df"
+    },
+    "whos-doing-the-work-17-openrouter-top-coding-model-by-spend.jpg": {
+      "file": "media/whos-doing-the-work-17-openrouter-top-coding-model-by-spend.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-17-openrouter-top-coding-model-by-spend.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "2992d93fdd7fa77e8d0f36a212b968a0eeb27a8a185b23f5cf9846cfec487ed0"
+    },
+    "whos-doing-the-work-18-altman-gpt-6-3-astra-post.jpg": {
+      "file": "media/whos-doing-the-work-18-altman-gpt-6-3-astra-post.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-18-altman-gpt-6-3-astra-post.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "ce6bd36b80b67cf29670681414a7d689f680d0d27c45d39084f6550b65f6994d"
+    },
+    "whos-doing-the-work-19-t3-code-share-of-turns.jpg": {
+      "file": "media/whos-doing-the-work-19-t3-code-share-of-turns.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-19-t3-code-share-of-turns.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "0f45b670aa5b049d8bbada0da9cb6d74f2096c3d8235e2369343310e3b95d205"
+    },
+    "whos-doing-the-work-20-chatgpt-codex-tokens-per-minute.jpg": {
+      "file": "media/whos-doing-the-work-20-chatgpt-codex-tokens-per-minute.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-20-chatgpt-codex-tokens-per-minute.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "a8bee7ee34daa5fb81b8f1c84276d36a2f9fab06235e67a3a64b111a40951055"
+    },
+    "whos-doing-the-work-21-perplexity-agent-tokens-per-minute.jpg": {
+      "file": "media/whos-doing-the-work-21-perplexity-agent-tokens-per-minute.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-21-perplexity-agent-tokens-per-minute.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "7b6a0985af4942164cf402ffe58b24a71c9958e7b573fa58c0328ed5f93cdbe6"
+    },
+    "whos-doing-the-work-22-livebench-scores-and-cost.jpg": {
+      "file": "media/whos-doing-the-work-22-livebench-scores-and-cost.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-22-livebench-scores-and-cost.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "12ce098aabd27aa0bc005f2a3d8278e068a4507adc760859a6f18becc187c742"
+    },
+    "whos-doing-the-work-23-gdpx-gpt-ada-scores.jpg": {
+      "file": "media/whos-doing-the-work-23-gdpx-gpt-ada-scores.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-23-gdpx-gpt-ada-scores.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "2c838bfe241ba895a22c4ba9218d13b7fd34ba2a646106d822c8e3ba5669533e"
+    },
+    "whos-doing-the-work-24-anthropic-43000-agents.jpg": {
+      "file": "media/whos-doing-the-work-24-anthropic-43000-agents.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-24-anthropic-43000-agents.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "ebef37b7a7a005b394126f162bfa5ed6fbac4c4676aaccddceeb56a1fa07370e"
+    },
+    "whos-doing-the-work-25-anthropic-agents-by-team-size.jpg": {
+      "file": "media/whos-doing-the-work-25-anthropic-agents-by-team-size.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-25-anthropic-agents-by-team-size.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "e6c720f94bc26d5426cae39fe11ea0ca8ff20b8de0e44187659b2e6cd476e811"
+    },
+    "whos-doing-the-work-26-anthropic-who-talks-to-whom.jpg": {
+      "file": "media/whos-doing-the-work-26-anthropic-who-talks-to-whom.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-26-anthropic-who-talks-to-whom.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "0c4d0516a406a6135956c46ce343031aad10919f9c72ffbce84954d5b6366e92"
+    },
+    "whos-doing-the-work-27-anthropic-conversation-partners.jpg": {
+      "file": "media/whos-doing-the-work-27-anthropic-conversation-partners.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-27-anthropic-conversation-partners.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "87ed6ab630cc85baa519f08c0874f4ec2226a7d86dac451c85393dde7da8ee3b"
+    },
+    "whos-doing-the-work-28-anthropic-longer-tasks.jpg": {
+      "file": "media/whos-doing-the-work-28-anthropic-longer-tasks.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-28-anthropic-longer-tasks.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "625ff69ec111d4790d51472f77c4b4e3cc29c1fa227c4f9d283aac4e2adebf50"
+    },
+    "whos-doing-the-work-29-anthropic-bigger-teams-more-results.jpg": {
+      "file": "media/whos-doing-the-work-29-anthropic-bigger-teams-more-results.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-29-anthropic-bigger-teams-more-results.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "418d6a1a0f464db1744119d7d1213041ad47c6ae68a9ef9d6f3b0805ab586bd8"
+    },
+    "whos-doing-the-work-30-anthropic-newer-models-speed-up-training.jpg": {
+      "file": "media/whos-doing-the-work-30-anthropic-newer-models-speed-up-training.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-30-anthropic-newer-models-speed-up-training.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "9a24a39cdaea9ed1699f4d3f9a1d85d03578669bb83c4b244ef89443684afa1c"
+    },
+    "whos-doing-the-work-31-lex-three-leaps-in-programming.jpg": {
+      "file": "media/whos-doing-the-work-31-lex-three-leaps-in-programming.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-31-lex-three-leaps-in-programming.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "86949341a5445bb2c12429514520eeab22467c8a0dfd08e47f927386a3219c85"
+    },
+    "whos-doing-the-work-32-lex-one-calculator-many-languages.jpg": {
+      "file": "media/whos-doing-the-work-32-lex-one-calculator-many-languages.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-32-lex-one-calculator-many-languages.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "9b7b4d0f533b914d62516e548422e589b70fed70689ae84023328946f2a87db3"
+    },
+    "whos-doing-the-work-33-lex-agent-topologies.jpg": {
+      "file": "media/whos-doing-the-work-33-lex-agent-topologies.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-33-lex-agent-topologies.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "f674dbf6f0503d035c94115a54615d483882362c1c0127fd17715b2a98dba11d"
+    },
+    "whos-doing-the-work-34-lex-agents-that-talk.jpg": {
+      "file": "media/whos-doing-the-work-34-lex-agents-that-talk.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-34-lex-agents-that-talk.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "8fa7337239d395516db66a0ed52458a8de0d02ebe772c5941e2e5040ee3e0102"
+    },
+    "whos-doing-the-work-35-lex-searching-over-files.jpg": {
+      "file": "media/whos-doing-the-work-35-lex-searching-over-files.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-35-lex-searching-over-files.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "73f473c51c322420b3b15ba99ec39e6d2156af40a1f01d93f3b0cb2dfb897bc0"
+    },
+    "whos-doing-the-work-36-lex-claude-platform-at-scale.jpg": {
+      "file": "media/whos-doing-the-work-36-lex-claude-platform-at-scale.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-36-lex-claude-platform-at-scale.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "bb1431502070bad0e051de7547d4b2c4ac2025fa353fe398535d85b2d43ed1d9"
+    },
+    "whos-doing-the-work-37-lex-messages-api-on-rust.jpg": {
+      "file": "media/whos-doing-the-work-37-lex-messages-api-on-rust.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-37-lex-messages-api-on-rust.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "65bc325ee98a6bae54c562f51e9997e8d9f399c9dd4556e7d5d3fd01356191ed"
+    },
+    "whos-doing-the-work-38-lex-secure-by-default.jpg": {
+      "file": "media/whos-doing-the-work-38-lex-secure-by-default.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-38-lex-secure-by-default.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "301c72e184ac902e20e811e36a3be06f49238099c8fc08dc12533f9ee52d6eb4"
+    },
+    "whos-doing-the-work-39-shopify-incidents-vs-pull-requests.jpg": {
+      "file": "media/whos-doing-the-work-39-shopify-incidents-vs-pull-requests.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-39-shopify-incidents-vs-pull-requests.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "be564085b398f8a877f09bd59f4d448dedb066ed57f20f2c9dbaad748e68ae0d"
+    },
+    "whos-doing-the-work-40-vercel-wrapped-longmont-ai-host.jpg": {
+      "file": "media/whos-doing-the-work-40-vercel-wrapped-longmont-ai-host.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-40-vercel-wrapped-longmont-ai-host.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "c00b2d2cd611e9cf482a3634e8c4fafc69405e9cf611eab080b897a1245d687d"
+    },
+    "whos-doing-the-work-41-lex-claude-exponential-metr.jpg": {
+      "file": "media/whos-doing-the-work-41-lex-claude-exponential-metr.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-41-lex-claude-exponential-metr.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "b7ddc6dded4a2a789a6bb030a3c66427a96afa03ec749d9205b8b089839e373d"
+    },
+    "whos-doing-the-work-42-lex-claude-mythos-preview-benchmarks.jpg": {
+      "file": "media/whos-doing-the-work-42-lex-claude-mythos-preview-benchmarks.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-42-lex-claude-mythos-preview-benchmarks.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "e211aed548fe2b9068c594db4abfdc35010a8e0fd8b2b368f16ce2abf4e3a0bb"
+    },
+    "whos-doing-the-work-43-anthropic-eci-over-time-december.jpg": {
+      "file": "media/whos-doing-the-work-43-anthropic-eci-over-time-december.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-43-anthropic-eci-over-time-december.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "7016b01886b7835926c135cef7a8c26fab289d780e7442a983aed238ee561591"
+    },
+    "whos-doing-the-work-44-lex-capabilities-and-the-frontier.jpg": {
+      "file": "media/whos-doing-the-work-44-lex-capabilities-and-the-frontier.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-44-lex-capabilities-and-the-frontier.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "c70b0f7b92835d70534a9414cbce9e8cab0e6deb508a0ee0febc5ccf3fae6434"
+    },
+    "whos-doing-the-work-45-lex-frontier-of-ideas.jpg": {
+      "file": "media/whos-doing-the-work-45-lex-frontier-of-ideas.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-45-lex-frontier-of-ideas.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "0586f6d6f7c890ba6894eae93225434f695e8eacce5591ef49c2d8e0570b4a2c"
+    },
+    "whos-doing-the-work-46-gemini-live-duplex-voice-scores.jpg": {
+      "file": "media/whos-doing-the-work-46-gemini-live-duplex-voice-scores.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-46-gemini-live-duplex-voice-scores.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "5a7231053d822089478e1bb5822633d946c178e59468736e25ad197f37262252"
+    },
+    "whos-doing-the-work-47-video-arena-text-to-video-audio.jpg": {
+      "file": "media/whos-doing-the-work-47-video-arena-text-to-video-audio.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-47-video-arena-text-to-video-audio.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "b1abdcf61fb637f28ab4cd54fcc8bdf735d91fe52cc21b32bc6101a373cf379b"
+    },
+    "whos-doing-the-work-48-reach-vs-depth.jpg": {
+      "file": "media/whos-doing-the-work-48-reach-vs-depth.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-48-reach-vs-depth.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "4538c658791e2983e235da11d3df0dacd7fa566489527125ba976793c81e9f85"
+    },
+    "whos-doing-the-work-49-economist-math-problems-solved.jpg": {
+      "file": "media/whos-doing-the-work-49-economist-math-problems-solved.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-49-economist-math-problems-solved.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "91f2728b54ac33d86ef73022d2f15c3fd3cfd51f9e0c95bde9ccb73e5fa452c3"
+    },
+    "whos-doing-the-work-50-math-problems-solved-since-2000.jpg": {
+      "file": "media/whos-doing-the-work-50-math-problems-solved-since-2000.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-50-math-problems-solved-since-2000.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "2b688aaf093a56f43146f266504eba9066bd1e2e84186c28eb5ea35f5fc33a76"
+    },
+    "whos-doing-the-work-51-graphs-with-sudden-jumps-joke.jpg": {
+      "file": "media/whos-doing-the-work-51-graphs-with-sudden-jumps-joke.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-51-graphs-with-sudden-jumps-joke.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "e232f2bc53fa78dc0e6651e37a860b6005e9d6e849a0feeb9b34fe2e581a7bd6"
+    },
+    "whos-doing-the-work-52-bridgewater-estimated-cyber-incidents.jpg": {
+      "file": "media/whos-doing-the-work-52-bridgewater-estimated-cyber-incidents.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-52-bridgewater-estimated-cyber-incidents.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "f501c8febc3c349b285fe273ee9bdfb5671df8bb61bbb0000c9045c524bb4250"
+    },
+    "whos-doing-the-work-53-china-change-in-electricity-generation.jpg": {
+      "file": "media/whos-doing-the-work-53-china-change-in-electricity-generation.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-53-china-change-in-electricity-generation.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "96c61818a3cb4911a2e0d455515ce1c7956819828b18d0ff38bb13c8afeae2fa"
+    },
+    "whos-doing-the-work-54-electricity-share-of-primary-energy.jpg": {
+      "file": "media/whos-doing-the-work-54-electricity-share-of-primary-energy.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-54-electricity-share-of-primary-energy.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "ff7da871b19a6778f27e7b604c0c089333b89659c5a32d23f9bebfb44eec5152"
+    },
+    "whos-doing-the-work-55-musk-ev-efficiency-post.jpg": {
+      "file": "media/whos-doing-the-work-55-musk-ev-efficiency-post.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-55-musk-ev-efficiency-post.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "aea44ab0976614540441ad4df5e00bd6b2b5ceccd99f78352d8b418654035d3b"
+    },
+    "whos-doing-the-work-56-see-you-january-6.jpg": {
+      "file": "media/whos-doing-the-work-56-see-you-january-6.jpg",
+      "sourceUrl": "/weekly-screenshots/2026.12.23/whos-doing-the-work-56-see-you-january-6.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "dbd544bdc2ddbf2ed5c430387dba6b527265f6ae2e738d42f595c1920ba44f68"
+    },
+    "whos-doing-the-work.pdf": {
+      "file": "media/whos-doing-the-work.pdf",
+      "sourceUrl": "/documents/2026.12.23/whos-doing-the-work.pdf",
+      "contentType": "application/pdf",
+      "sha256": "e6592019c193ebfd48385eb57c4ea8ac405034719f41edd71dc3d3f600a4995d"
     }
   }
 });
