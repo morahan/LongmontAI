@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T20:11:33.253Z",
+  "checkedAt": "2026-12-23T22:42:33.369Z",
   "sources": [
     {
       "id": "openai",
@@ -171,6 +171,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Tools for building a golden library for all of mathematics",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "date": "2026-12-23",
+      "dateType": "published",
+      "company": "Anthropic",
+      "source": "Anthropic Research",
+      "sourceId": "anthropic-research",
+      "topic": "Research",
+      "summary": "Anthropic describes working with mathematicians to formalize the current state of quantum topology in Lean. A guest post by David Jordan explains how the library is being built and how it may help mathematicians.",
+      "summaryBy": "editor"
+    },
     {
       "title": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
       "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
