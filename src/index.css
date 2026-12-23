@@ -7839,3 +7839,163 @@ main .container > .poll-host {
     transition: none;
   }
 }
+
+/* AI News */
+.news-page {
+  width: min(860px, 100%);
+  margin: 0 auto;
+}
+
+.model-watch-hero .news-checked {
+  flex: 0 0 auto;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+}
+
+.news-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem 1.25rem;
+  align-items: end;
+  margin-bottom: 0.75rem;
+}
+
+.news-controls .timeline-select-label {
+  min-width: 12rem;
+}
+
+.news-controls button,
+.news-controls select,
+.news-more {
+  min-height: 44px;
+}
+
+.news-controls > p {
+  margin-left: auto;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+}
+
+.news-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.news-list li {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.news-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.9rem;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+}
+
+.news-meta strong {
+  color: var(--color-cyan);
+  font-weight: 500;
+}
+
+.news-list h2 {
+  margin: 0.4rem 0 0.35rem;
+  font-size: 1.3rem;
+  letter-spacing: 0;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.news-list h2 a:hover,
+.news-list h2 a:focus-visible,
+.news-sources a:hover,
+.news-sources a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.news-list h2 svg {
+  display: inline;
+  margin-left: 0.3rem;
+  color: var(--text-secondary);
+  vertical-align: baseline;
+}
+
+.news-list article > p:last-child:not(.news-meta) {
+  max-width: 44rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.news-empty {
+  padding: 2rem 0;
+  color: var(--text-secondary);
+}
+
+.news-more {
+  margin-top: 1.5rem;
+  padding: 0.6rem 1.1rem;
+  border: 1px solid rgba(59, 130, 246, 0.4);
+  border-radius: 8px;
+  background: rgba(59, 130, 246, 0.08);
+  color: var(--text-primary);
+}
+
+.news-more:hover,
+.news-more:focus-visible {
+  background: rgba(59, 130, 246, 0.18);
+}
+
+.news-sources {
+  margin-top: 3rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.news-sources h2 {
+  margin-bottom: 0.4rem;
+  color: var(--text-primary);
+  font-size: 1.35rem;
+  letter-spacing: 0;
+}
+
+.news-sources ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.1rem;
+  margin: 0.9rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.news-sources li a {
+  display: inline-block;
+  padding: 0.3rem 0;
+  color: var(--text-primary);
+}
+
+@media (max-width: 760px) {
+  .news-page .model-watch-hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
+
+/* Eight labelled links need tighter spacing to clear the logo on small desktops. */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .site-header--hero .desktop-nav {
+    gap: 0.8rem;
+  }
+
+  .site-header--hero .nav-link {
+    gap: 0.35rem;
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+}

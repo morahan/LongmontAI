@@ -15,6 +15,7 @@ async (page) => {
   const seededRoutes = [
     '/',
     '/tools',
+    '/news',
     '/model-watch',
     '/timeline',
     '/maps',

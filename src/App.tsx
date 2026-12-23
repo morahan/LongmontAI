@@ -9,6 +9,7 @@ import Feed from './pages/Feed';
 const Edition = lazy(() => import('./pages/Edition'));
 const Countdown = lazy(() => import('./pages/Countdown'));
 const ToolsPage = lazy(() => import('./pages/Tools'));
+const News = lazy(() => import('./pages/News'));
 const ModelWatch = lazy(() => import('./pages/ModelWatch'));
 const Leaderboard = lazy(() => import('./pages/Leaderboard'));
 const Timeline = lazy(() => import('./pages/Timeline'));
@@ -78,6 +79,7 @@ function App() {
             <Route path="/edition/:id" element={<Edition />} />
             <Route path="/countdown" element={<Countdown />} />
             <Route path="/tools" element={<ToolsPage />} />
+            <Route path="/news" element={<News />} />
             <Route path="/model-watch" element={<ModelWatch />} />
             <Route path="/leaderboard" element={<Leaderboard />} />
             <Route path="/timeline" element={<Timeline />} />

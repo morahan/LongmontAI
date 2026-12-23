@@ -14,6 +14,7 @@ test('every current page has a title, with unchanged route coverage', () => {
     '/edition/example': 'Edition | LongmontAI',
     '/countdown': 'Meetup Countdown | LongmontAI',
     '/tools': 'AI Capabilities Matrix | LongmontAI',
+    '/news': 'AI News | LongmontAI',
     '/model-watch': 'Model Watch | LongmontAI',
     '/leaderboard': 'Leaderboard | LongmontAI',
     '/timeline': 'AI Timeline | LongmontAI',

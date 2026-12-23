@@ -1,6 +1,6 @@
 import React, { ReactNode, useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Activity, BrainCircuit, ExternalLink, Users, Clock, GitBranch, Globe2, Mail, Menu, Trophy, X, Network } from 'lucide-react';
+import { Activity, BrainCircuit, ExternalLink, Users, Clock, GitBranch, Globe2, Mail, Menu, Newspaper, Trophy, X, Network } from 'lucide-react';
 
 interface LayoutProps {
     children: ReactNode;
@@ -88,6 +88,16 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                         <span className="site-header-name font-bold tracking-tight text-base sm:text-lg">LongmontAI</span>
                     </Link>
                     <div className="desktop-nav">
+                        <Link
+                            to="/news"
+                            aria-label="AI News"
+                            title="AI News"
+                            aria-current={location.pathname === '/news' ? 'page' : undefined}
+                            className={`nav-link${location.pathname === '/news' ? ' is-active' : ''}`}
+                        >
+                            <Newspaper size={16} aria-hidden="true" />
+                            <span>News</span>
+                        </Link>
                         <Link
                             to="/model-watch"
                             aria-label="Model Watch"
@@ -177,6 +187,14 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                 {isMobileNavOpen && (
                     <nav id="mobile-main-navigation" aria-label="Menu navigation" className="mobile-nav-panel">
                         <div className="container mobile-nav-grid">
+                            <Link
+                                to="/news"
+                                aria-current={location.pathname === '/news' ? 'page' : undefined}
+                                className={`mobile-nav-link${location.pathname === '/news' ? ' is-active' : ''}`}
+                            >
+                                <Newspaper size={16} aria-hidden="true" />
+                                <span>News</span>
+                            </Link>
                             <Link
                                 to="/model-watch"
                                 aria-current={location.pathname === '/model-watch' ? 'page' : undefined}
@@ -277,6 +295,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                                 <ul>
                                     <li><Link to="/" className="site-footer-link">Home</Link></li>
                                     <li><Link to="/" className="site-footer-link">Latest Edition</Link></li>
+                                    <li><Link to="/news" className="site-footer-link">AI News</Link></li>
                                     <li><Link to="/model-watch" className="site-footer-link">Model Watch</Link></li>
                                     <li><Link to="/leaderboard" className="site-footer-link">Leaderboard</Link></li>
                                     <li><Link to="/timeline" className="site-footer-link">AI Timeline</Link></li>

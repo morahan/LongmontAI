@@ -8,6 +8,7 @@ const routeTitles: ReadonlyArray<readonly [string, string | undefined]> = [
   ['/edition/:id', 'Edition'],
   ['/countdown', 'Meetup Countdown'],
   ['/tools', 'AI Capabilities Matrix'],
+  ['/news', 'AI News'],
   ['/model-watch', 'Model Watch'],
   ['/leaderboard', 'Leaderboard'],
   ['/timeline', 'AI Timeline'],

@@ -3,6 +3,7 @@
 export const FULL_ROUTES = [
   '/',
   '/tools',
+  '/news',
   '/model-watch',
   '/timeline',
   '/maps',
@@ -20,6 +21,8 @@ export const FULL_ROUTES = [
 const PAGE_ROUTES = new Map([
   ['src/pages/Feed.tsx', ['/']],
   ['src/pages/Tools.tsx', ['/tools']],
+  ['src/pages/News.tsx', ['/news']],
+  ['src/data/newsFeed.generated.json', ['/news']],
   ['src/pages/ModelWatch.tsx', ['/model-watch']],
   ['src/pages/Timeline.tsx', ['/timeline']],
   ['src/pages/Maps.tsx', ['/maps']],

@@ -16,6 +16,7 @@ Do not tell people they can register on longmontai.com, and do not submit the ne
 - [Meetup editions](https://longmontai.com/): the article for each meetup, newest first
 - [Countdown](https://longmontai.com/countdown): time until the next meetup
 - [Newsletter](https://longmontai.com/newsletter): email signup
+- [AI News](https://longmontai.com/news): short summaries of official posts from AI companies, linked to the originals and refreshed nightly
 - [Model Watch](https://longmontai.com/model-watch): new AI model releases from official sources
 - [Leaderboard](https://longmontai.com/leaderboard): benchmark comparisons
 - [Timeline](https://longmontai.com/timeline): AI release history
