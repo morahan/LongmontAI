@@ -87,9 +87,21 @@
   {
    "name": "Retail Gazette: Starship robots pulled from Sheffield (Aug 2026)",
    "url": "https://www.retailgazette.co.uk/blog/2026/08/starship-technologies-delivery-robots-pulled-from-sheffield-after-five-month-trial/"
+  },
+  {
+   "name": "Boston Dynamics: Spot and Veho parcel delivery pilot (Dec 2026)",
+   "url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/"
+  },
+  {
+   "name": "ROI-NJ: Avride nearly citywide in Jersey City (Dec 2026)",
+   "url": "https://www.roi-nj.com/2026/12/18/lifestyle/food-hospitality/avride-nears-complete-citywide-robot-delivery-deployment-in-jersey-city/"
+  },
+  {
+   "name": "Fast Company Middle East: Yango robots for Dubai Internet City (Dec 2026)",
+   "url": "https://fastcompanyme.com/news/dubai-to-introduce-autonomous-delivery-robots-capable-of-travelling-70km-on-a-single-charge/"
   }
  ],
- "notes": "Ground delivery robots and driverless delivery vehicles as of 12 Dec 2026, one marker per city per operator. Starship ended US campus service in mid-2026 so those sites are omitted; China, Finland and campus fleets are far larger than the markers shown, and about 20 US states with no located statute are left as no data.",
+ "notes": "Ground delivery robots and driverless delivery vehicles as of 23 Dec 2026, one marker per city per operator. Starship ended US campus service in mid-2026 so those sites are omitted; China, Finland and campus fleets are far larger than the markers shown, and about 20 US states with no located statute are left as no data.",
  "regions": {
   "ARE": {
    "level": "commercial",
@@ -353,8 +365,8 @@
    "precision": "town",
    "place": "Austin, Texas",
    "country": "USA",
-   "status": "announced",
-   "detail": "Amazon said on 7 December 2026 that a small-scale field test will run in Austin: robots carry packages from delivery vehicles to doorsteps alongside Delivery Associates, supervised by Amazon Safety Ambassadors.",
+   "status": "pilot",
+   "detail": "Amazon says it is testing delivery robots in small-scale experiments in Austin: the robots carry packages from delivery vehicles to doorsteps alongside Delivery Associates, supervised by Amazon Safety Ambassadors. A robot was filmed on 8 December 2026 dropping a package on a porch in an Austin neighbourhood.",
    "source": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation"
   },
   {
@@ -438,8 +450,8 @@
    "place": "Jersey City, New Jersey",
    "country": "USA",
    "status": "commercial",
-   "detail": "Uber Eats since February 2025; Grubhub with Wonder since October 2025.",
-   "source": "https://techcrunch.com/2025/02/13/avride-launches-sidewalk-delivery-bots-on-uber-eats-in-jersey-city"
+   "detail": "Launched with Uber Eats in February 2025, with Grubhub and Wonder added later that year. Avride announced on 16 December 2026 that the service has expanded across Jersey City, with a fleet of more than 100 robots and a service area 7.2 times the original downtown launch area.",
+   "source": "https://www.roi-nj.com/2026/12/18/lifestyle/food-hospitality/avride-nears-complete-citywide-robot-delivery-deployment-in-jersey-city/"
   },
   {
    "id": "del-avride-ohio-state",
@@ -496,6 +508,20 @@
    "status": "commercial",
    "detail": "Dilly robots deliver B Mart groceries within 2 km of the Nonhyeon branch since February 2025.",
    "source": "https://www.koreatimes.co.kr/business/companies/20260803/woowa-brothers-unveils-smarter-faster-delivery-robot"
+  },
+  {
+   "id": "del-boston-dynamics-veho-boston",
+   "kind": "sidewalk-robot",
+   "name": "Boston Dynamics Spot and Veho parcel pilot, Boston area",
+   "operator": "Boston Dynamics, Veho",
+   "lat": 42.36,
+   "lon": -71.059,
+   "precision": "town",
+   "place": "Boston, Massachusetts",
+   "country": "USA",
+   "status": "pilot",
+   "detail": "Boston Dynamics and Veho said on 15 December 2026 that they have begun testing Spot robots in residential neighbourhoods across the Boston area, carrying parcels from the delivery vehicle to the doorstep alongside driver partners. Driver partner training is expected in early 2027 and broader deployment later that year.",
+   "source": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/"
   },
   {
    "id": "del-clevon-leuven",
@@ -1574,6 +1600,20 @@
    "status": "commercial",
    "detail": "Driverless Waymo cars deliver DoorDash orders, starting with DashMart, in metro Phoenix.",
    "source": "https://www.businesswire.com/news/home/20251016179302/en/DoorDash-and-Waymo-Launch-Autonomous-Delivery-Service-and-Introduce-Limited-Time-Waymo-Promotion-for-DashPass-Members"
+  },
+  {
+   "id": "del-yango-dubai-internet-city",
+   "kind": "sidewalk-robot",
+   "name": "Yango robots, Dubai Internet City",
+   "operator": "Yango, Dubai Internet City",
+   "lat": 25.095,
+   "lon": 55.156,
+   "precision": "site",
+   "place": "Dubai",
+   "country": "ARE",
+   "status": "announced",
+   "detail": "Dubai Internet City and Yango Group signed an agreement during GITEX Global 2026 to deploy new-generation delivery robots within the district. The robots, which carry up to 25 kg and travel up to 70 km on a charge, were shown ahead of a planned commercial rollout.",
+   "source": "https://fastcompanyme.com/news/dubai-to-introduce-autonomous-delivery-robots-capable-of-travelling-70km-on-a-single-charge/"
   },
   {
    "id": "del-yango-dubai-sobha-hartland",
