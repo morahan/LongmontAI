@@ -13,7 +13,7 @@
    "url": "https://www.recordinglaw.com/world-laws/world-self-driving-car-laws/"
   },
   {
-   "name": "Robotaxi Report: Robotaxi cities 2026 (updated 7 Dec 2026)",
+   "name": "Robotaxi Report: Robotaxi cities 2026 (updated 21 Dec 2026)",
    "url": "https://robotaxireport.com/data/robotaxi-cities-2026/"
   },
   {
@@ -29,7 +29,7 @@
    "url": "https://en.wikipedia.org/wiki/Tesla_Robotaxi"
   },
   {
-   "name": "Not an FSD Tracker: global and EU tables (updated 9 to 12 Dec 2026)",
+   "name": "Not an FSD Tracker: global and EU tables (updated 22 Dec 2026)",
    "url": "https://notanfsdtracker.com/"
   },
   {
@@ -203,6 +203,42 @@
   {
    "name": "maymobility.com (Arlington)",
    "url": "https://maymobility.com/en/news/may-mobility-plans-to-bring-autonomous-volkswagen-id-buzz-vehicles-to-global-robotaxi-platforms"
+  },
+  {
+   "name": "Not an FSD Tracker: Germany approves Tesla Assisted Driving (22 Dec 2026)",
+   "url": "https://notanfsdtracker.com/germany-tesla-assisted-driving-approved-december-2026"
+  },
+  {
+   "name": "Not an FSD Tracker: Tesla Assisted Driving in Switzerland (21 Dec 2026)",
+   "url": "https://notanfsdtracker.com/switzerland-tesla-assisted-driving-rollout-december-2026"
+  },
+  {
+   "name": "Korea Times: Seoul to launch driverless taxis this week (14 Dec 2026)",
+   "url": "https://www.koreatimes.co.kr/southkorea/others/20261214/seoul-to-launch-driverless-taxis-this-week-bringing-autonomous-rides-closer-to-reality"
+  },
+  {
+   "name": "The Star: Driverless taxi begins service in Seoul (15 Dec 2026)",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/15/driverless-taxi-begins-service-in-seoul-as-south-korea-chases-us-china"
+  },
+  {
+   "name": "Pony.ai: Verne and Pony.ai expand driverless rides in Zagreb (18 Dec 2026)",
+   "url": "https://blog.pony.ai/verne-and-pony-ai-expand-fully-driverless-robotaxi-rides-for-invited-passengers-in-zagreb/"
+  },
+  {
+   "name": "Pony.ai: Verne, Pony.ai and Uber plan autonomous rides in Berlin (23 Dec 2026)",
+   "url": "https://blog.pony.ai/verne-and-pony-ai-enter-germany-with-plans-to-offer-autonomous-rides-in-berlin-with-uber/"
+  },
+  {
+   "name": "TechCrunch: Uber and WeRide expand their partnership to London (22 Dec 2026)",
+   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+  },
+  {
+   "name": "CarNewsChina: XPeng launches its Yoyo robotaxi service (22 Dec 2026)",
+   "url": "https://carnewschina.com/2026/12/22/xpeng-officially-launched-yoyo-l4-robotaxi-service-in-china"
+  },
+  {
+   "name": "TechCrunch: Inside Lucid's race to mass-produce robotaxis for Uber (23 Dec 2026)",
+   "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
   }
  ],
  "notes": "US state law follows the IIHS table, with service status from robotaxi trackers. Most non-US records rest on secondary trackers, law-firm notes and press, not regulators. Tesla \"unsupervised\" means the Tesla Robotaxi fleet in Texas and Florida only. No customer-owned car runs unsupervised. Robotaxi markers show one record per city with the most advanced operator status, and cities with testing but no riders are marked announced. Chinese cities beyond the big four and several factory locations rest on older or secondary sources.",
@@ -222,7 +258,7 @@
   "AUT": {
    "level": "supervised",
    "fsd": "none",
-   "summary": "Austria has made no national decision on Tesla FSD and is waiting for an EU-wide vote.",
+   "summary": "Austria has made no national decision on Tesla FSD. EU member states voted on 15 December 2026 for EU-wide approval, which the European Commission has not yet adopted.",
    "source": "https://notanfsdtracker.com/eu-tracker"
   },
   "BEL": {
@@ -245,9 +281,9 @@
   },
   "CHE": {
    "level": "driverless-permitted",
-   "fsd": "none",
-   "summary": "A March 2025 ordinance allows driverless vehicles on approved routes under remote supervision; services are still in testing.",
-   "source": "https://www.recordinglaw.com/world-laws/world-self-driving-car-laws/"
+   "fsd": "supervised",
+   "summary": "A March 2025 ordinance allows driverless vehicles on approved routes under remote supervision; services are still in testing. The Federal Roads Office approved Tesla Assisted Driving, Tesla's European name for FSD Supervised, and Tesla began rolling it out to Swiss owners on 21 December 2026.",
+   "source": "https://notanfsdtracker.com/switzerland-tesla-assisted-driving-rollout-december-2026"
   },
   "CHN": {
    "level": "driverless-service",
@@ -263,9 +299,9 @@
   },
   "DEU": {
    "level": "driverless-permitted",
-   "fsd": "none",
-   "summary": "A 2021 law allows Level 4 driverless operation in approved areas with a permit, but no regular service runs yet; FSD awaits an EU decision.",
-   "source": "https://www.recordinglaw.com/world-laws/world-self-driving-car-laws/germany-self-driving-car-laws/"
+   "fsd": "supervised",
+   "summary": "A 2021 law allows Level 4 driverless operation in approved areas with a permit, but no regular service runs yet. Germany approved Tesla Assisted Driving, Tesla's European name for FSD Supervised, on 22 December 2026 by accepting the Dutch type approval, and Tesla began the rollout.",
+   "source": "https://notanfsdtracker.com/germany-tesla-assisted-driving-approved-december-2026"
   },
   "DNK": {
    "level": "supervised",
@@ -366,8 +402,8 @@
   "KOR": {
    "level": "supervised",
    "fsd": "supervised",
-   "summary": "Paid autonomous rides are allowed only in designated pilot zones, and Seoul robotaxis still carry a safety supervisor.",
-   "source": "https://www.recordinglaw.com/world-laws/world-self-driving-car-laws/"
+   "summary": "Paid autonomous rides are allowed only in designated pilot zones, and Seoul robotaxis still carry a safety operator. The first Level 4 taxi with an empty driver's seat began free rides in Sangam on 15 December 2026 under a temporary transport ministry permit, with an operator in the front passenger seat.",
+   "source": "https://www.koreatimes.co.kr/southkorea/others/20261214/seoul-to-launch-driverless-taxis-this-week-bringing-autonomous-rides-closer-to-reality"
   },
   "LTU": {
    "level": "supervised",
@@ -947,8 +983,8 @@
    "country": "USA",
    "status": "producing",
    "vehicle": "Lucid Gravity robotaxi for Uber and Nuro",
-   "detail": "Gravity robotaxi with Nuro Driver for Uber; pre-production builds reported from Oct 2026, launch fleet to follow.",
-   "source": "https://www.wardsauto.com/news/uber-nuro-lucid-unveil-robotaxi-ces-2026-autonmous-driving-level4/808852/"
+   "detail": "Gravity robotaxi with Nuro Driver for Uber, built in Casa Grande with the remaining robotaxi hardware fitted at a Coolidge facility. Lucid has shipped its first batch of commercial-ready robotaxis to California, with a free public launch slated for the first quarter of 2027 (reported 23 Dec 2026).",
+   "source": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
   },
   {
    "id": "fac-roush-livonia",
@@ -1112,8 +1148,8 @@
    "country": "CHN",
    "status": "producing",
    "vehicle": "XPeng robotaxi (GX-based)",
-   "detail": "First series-production XPeng robotaxi rolled off the Guangzhou line in May 2026; pilot operations planned.",
-   "source": "https://vision-mobility.de/en/news/xpeng-first-serial-robotaxi-rolls-off-the-production-line-in-guangzhou-391667.html"
+   "detail": "The first mass-produced XPeng robotaxi rolled off the production line in May 2026. XPeng opened its Yoyo robotaxi service to the public in Guangzhou on 22 Dec 2026.",
+   "source": "https://carnewschina.com/2026/12/22/xpeng-officially-launched-yoyo-l4-robotaxi-service-in-china"
   },
   {
    "id": "fac-yutong-zhengzhou",
@@ -1248,15 +1284,15 @@
    "id": "rt-berlin",
    "kind": "robotaxi",
    "name": "Berlin",
-   "operator": "BVG/MOIA",
+   "operator": "BVG/MOIA, Verne/Pony.ai/Uber",
    "lat": 52.52,
    "lon": 13.405,
    "precision": "town",
    "place": "Berlin",
    "country": "DEU",
    "status": "announced",
-   "detail": "Five ID. Buzz AD vehicles on the road without passengers; rides for selected applicants not yet confirmed.",
-   "source": "https://golanoo.com/robotaxis-in-europe"
+   "detail": "BVG and MOIA run five ID. Buzz AD vehicles without passengers. Verne, Pony.ai and Uber announced on 23 Dec 2026 plans for autonomous rides, with non-commercial testing expected to start in early 2027 under a nationwide Level 4 testing permit.",
+   "source": "https://blog.pony.ai/verne-and-pony-ai-enter-germany-with-plans-to-offer-autonomous-rides-in-berlin-with-uber/"
   },
   {
    "id": "rt-boston",
@@ -1514,15 +1550,15 @@
    "id": "rt-guangzhou",
    "kind": "robotaxi",
    "name": "Guangzhou",
-   "operator": "Pony.ai, WeRide, Didi, Apollo Go, Ruqi",
+   "operator": "Pony.ai, WeRide, Didi, Apollo Go, Ruqi, XPeng",
    "lat": 23.13,
    "lon": 113.26,
    "precision": "town",
    "place": "Guangzhou",
    "country": "CHN",
    "status": "driverless-public",
-   "detail": "Pony.ai and WeRide run 24/7 driverless service across Huangpu, Tianhe and Haizhu; Didi runs a driverless trial.",
-   "source": "https://mapatlas.eu/data/blog/robotaxi-cities/robotaxi-cities-2026-10-02.csv"
+   "detail": "Pony.ai and WeRide run 24/7 driverless service across Huangpu, Tianhe and Haizhu; Didi runs a driverless trial. XPeng opened its Yoyo robotaxi service to the public in parts of Tianhe and Huangpu on 22 Dec 2026.",
+   "source": "https://carnewschina.com/2026/12/22/xpeng-officially-launched-yoyo-l4-robotaxi-service-in-china"
   },
   {
    "id": "rt-hamburg",
@@ -1640,15 +1676,15 @@
    "id": "rt-london",
    "kind": "robotaxi",
    "name": "London",
-   "operator": "Wayve/Uber, Waymo, Apollo Go/Lyft, Pony.ai/Uber",
+   "operator": "Wayve/Uber, Waymo, Apollo Go/Lyft, Pony.ai/Uber, WeRide/Uber",
    "lat": 51.5072,
    "lon": -0.1275,
    "precision": "town",
    "place": "London",
    "country": "GBR",
    "status": "safety-driver",
-   "detail": "Wayve cars on Uber since 3 Sep 2026 with a licensed driver; Waymo and Apollo Go testing; Pony.ai tests announced.",
-   "source": "https://www.robotaxiatlas.com/london/"
+   "detail": "Wayve cars on Uber since 3 Sep 2026 with a licensed driver; Waymo, Apollo Go and Pony.ai are testing. Uber said WeRide will begin mapping and testing in London (reported 22 Dec 2026).",
+   "source": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
   },
   {
    "id": "rt-los-angeles",
@@ -2032,15 +2068,15 @@
    "id": "rt-seoul",
    "kind": "robotaxi",
    "name": "Seoul",
-   "operator": "SWM, Kakao Mobility, Pony.ai",
+   "operator": "SWM, Kakao Mobility, RideFlux, Pony.ai",
    "lat": 37.56,
    "lon": 126.99,
    "precision": "town",
    "place": "Seoul",
    "country": "KOR",
    "status": "safety-driver",
-   "detail": "Late-night autonomous taxis in Gangnam, paid since Apr 2026 and growing to 19 cars; Pony.ai plans service by 2028.",
-   "source": "https://www.koreaherald.com/article/10845434"
+   "detail": "Late-night autonomous taxis in Gangnam, paid since Apr 2026, run 19 cars with an operator in the driver's seat. A free RideFlux Level 4 taxi with an empty driver's seat began rides in Sangam on 15 Dec 2026, with a safety operator in the front passenger seat.",
+   "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/15/driverless-taxi-begins-service-in-seoul-as-south-korea-chases-us-china"
   },
   {
    "id": "rt-shanghai",
@@ -2235,8 +2271,8 @@
    "place": "Zagreb",
    "country": "HRV",
    "status": "driverless-limited",
-   "detail": "Paid rides since Apr 2026 with a safety operator; driverless rides for invited users on one 22 km route since 10 Sep.",
-   "source": "https://golanoo.com/robotaxis-in-europe"
+   "detail": "Paid rides since Apr 2026 with trained operators on board. Free fully driverless rides for invited passengers grew on 18 Dec 2026 from the airport route to more than 100 km of roads in the central districts.",
+   "source": "https://blog.pony.ai/verne-and-pony-ai-expand-fully-driverless-robotaxi-rides-for-invited-passengers-in-zagreb/"
   },
   {
    "id": "rt-zhuhai",
