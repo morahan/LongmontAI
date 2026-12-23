@@ -13,6 +13,15 @@ export function denverClock(now) {
   return { day: `${parts.year}-${parts.month}-${parts.day}`, hour: Number(parts.hour) };
 }
 
+// Summaries are written daily and shipped in the bundled copy, so a written one
+// there replaces the publisher excerpt the midnight refresh stored.
+const written = new Map(seedFeed.items.filter(({ summaryBy }) => summaryBy === 'editor').map(({ url, summary, summaryBy }) => [url, { summary, summaryBy }]));
+
+async function currentFeed(store) {
+  const feed = await store.readFeed() ?? seedFeed;
+  return { ...feed, items: feed.items.map((item) => ({ ...item, ...written.get(item.url) })) };
+}
+
 function fail(response, error, fallback) {
   const known = error instanceof NewsletterError;
   return sendJson(response, known ? error.status : 500, { ok: false, error: known ? error.code : fallback });
@@ -40,7 +49,7 @@ export function createNewsRefreshHandler({ env = process.env, fetchImpl = fetch,
         return sendJson(response, 200, { ok: true, skipped: true, reason: 'already_refreshed', day });
       }
       try {
-        const { feed, summaryFailures } = await refreshNews(await store.readFeed() ?? seedFeed, { env, fetchImpl, now: startedAt, sources });
+        const { feed, summaryFailures } = await refreshNews(await currentFeed(store), { env, fetchImpl, now: startedAt, sources });
         await store.writeFeed(feed);
         return sendJson(response, 200, {
           ok: true, day, items: feed.items.length, summaryFailures,
@@ -61,7 +70,7 @@ export function createNewsFeedHandler({ env = process.env, fetchImpl = fetch } =
   return async function newsFeedHandler(request, response) {
     if (requireMethod(request, response, ['GET'])) return;
     try {
-      const feed = await createNewsStore({ env, fetchImpl }).readFeed() ?? seedFeed;
+      const feed = await currentFeed(createNewsStore({ env, fetchImpl }));
       return sendJson(response, 200, feed, { 'Cache-Control': FEED_CACHE_CONTROL });
     } catch (error) {
       return fail(response, error, 'news_feed_failed');

@@ -8,6 +8,9 @@ import { refreshNews } from './lib/news/refresh.mjs';
 import { SUMMARY_MAX } from './lib/news/summarize.mjs';
 
 const FEED = new URL('../src/data/newsFeed.generated.json', import.meta.url);
+// Bounds what the daily summary run has to read: about 8,000 tokens at most.
+const PENDING_MAX = 40;
+const EVIDENCE_MAX = 700;
 const option = (name) => { const index = process.argv.indexOf(name); return index < 0 ? null : process.argv[index + 1]; };
 const save = (path, value) => writeFile(path, `${JSON.stringify(value, null, 2)}\n`);
 
@@ -16,12 +19,16 @@ const summaries = option('--summaries');
 
 if (summaries) {
   const written = JSON.parse(await readFile(summaries, 'utf8'));
+  let merged = 0;
   for (const item of previous.items) {
     const summary = written[item.url];
     if (!summary) continue;
+    if (typeof summary !== 'string' || /https?:|[<>\n]/.test(summary)) throw new Error(`Summary must be one line of plain text: ${item.url}`);
     if (summary.length > SUMMARY_MAX) throw new Error(`Summary over ${SUMMARY_MAX} characters: ${item.url}`);
     Object.assign(item, { summary, summaryBy: 'editor' });
+    merged += 1;
   }
+  if (!merged) throw new Error('No summary matched a post');
   await save(FEED, previous);
 } else {
   const { feed, collected } = await refreshNews(previous);
@@ -31,8 +38,10 @@ if (summaries) {
   if (option('--pending')) {
     const teasers = new Map(collected.map(({ url, description }) => [url, description]));
     const pending = feed.items.filter(({ summaryBy }) => summaryBy !== 'editor' && summaryBy !== 'ai');
-    await save(option('--pending'), await Promise.all(pending.map(async (item) => ({
-      url: item.url, company: item.company, title: item.title, date: item.date, evidence: await articleEvidence({ ...item, description: teasers.get(item.url) ?? '' }),
-    }))));
+    const entries = await Promise.all(pending.slice(0, PENDING_MAX).map(async (item) => ({
+      url: item.url, company: item.company, title: item.title, evidence: (await articleEvidence({ ...item, description: teasers.get(item.url) ?? '' })).slice(0, EVIDENCE_MAX),
+    })));
+    // A post with next to no readable text keeps its publisher excerpt.
+    await save(option('--pending'), entries.filter(({ evidence }) => evidence.length >= 40));
   }
 }

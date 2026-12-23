@@ -154,6 +154,17 @@ test('site-wide boilerplate never becomes a post summary, and work stops at the 
   assert.equal(await summary(real, { deadline: 0 }), undefined);
 });
 
+test('a written summary shipped with the site replaces a stored publisher excerpt', async () => {
+  const { redis, fetchImpl } = world();
+  const { url, summary } = seed.items.find(({ summaryBy }) => summaryBy === 'editor');
+  const excerpt = { summary: 'An excerpt.', summaryBy: 'publisher' };
+  const items = seed.items.map((item) => (item.url === url ? { ...item, ...excerpt } : item));
+  redis.set('longmontai:news:feed', JSON.stringify({ ...seed, items: [{ ...items[0], url: 'https://openai.com/index/other', ...excerpt }, ...items] }));
+  const served = (await call(createNewsFeedHandler({ env, fetchImpl }))).body.items;
+  assert.equal(served.find((item) => item.url === url).summary, summary);
+  assert.equal(served[0].summary, 'An excerpt.');
+});
+
 test('an unreadable stored feed is repaired by the next refresh', async () => {
   const { redis, fetchImpl } = world();
   redis.set('longmontai:news:feed', '{broken');
@@ -220,7 +231,8 @@ test('the bundled feed has complete, short, official entries from every source',
   for (const item of seed.items) {
     assert.ok(source(item.sourceId).linkHosts.includes(new URL(item.url).hostname), item.url);
     assert.ok(item.title && publishedDay(item.date) && ['published', 'updated'].includes(item.dateType), item.url);
-    assert.ok(item.summary.length <= 220, item.url);
+    assert.ok((item.summary ?? '').length <= 220, item.url);
   }
-  assert.deepEqual(newsSources.filter(({ id }) => !seed.items.some((item) => item.sourceId === id)).map(({ id }) => id), []);
+  // A quiet company's posts can all age out, so check that each source was read, not that it has posts.
+  assert.deepEqual(newsSources.filter(({ id }) => !seed.sources.some((entry) => entry.id === id)).map(({ id }) => id), []);
 });
