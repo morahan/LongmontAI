@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T22:42:33.369Z",
+  "checkedAt": "2026-12-24T07:00:07.820Z",
   "sources": [
     {
       "id": "openai",
@@ -205,6 +205,18 @@
       "sourceId": "google-research",
       "topic": "Research",
       "summary": "Google built an AI system that turns raw NMR lab readings into 3D molecular structures, with a scientist steering the process.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "date": "2026-12-23",
+      "dateType": "published",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "sourceId": "openai",
+      "topic": "Safety & policy",
+      "summary": "OpenAI studies unexpected creative and social behaviors that emerge when teams of AI agents work together, and what that means for alignment and control.",
       "summaryBy": "editor"
     },
     {
