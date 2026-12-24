@@ -276,6 +276,131 @@ const archiveReleaseEvents: TimelineEvent[] = modelWatchArchive
 
 const additional2026ReleaseEvents: TimelineEvent[] = [
   {
+    id: 'gpt-5-3-codex', date: '2026-02-05', title: 'GPT-5.3-Codex', organization: 'OpenAI', category: 'Model release',
+    summary: 'OpenAI merged its flagship reasoning and coding lines into one agent model for long software tasks, released the same day as Claude Opus 4.6.',
+    source: 'OpenAI', sourceUrl: 'https://openai.com/index/introducing-gpt-5-3-codex/', notable: true,
+  },
+  {
+    id: 'claude-sonnet-4-6', date: '2026-02-17', title: 'Claude Sonnet 4.6', organization: 'Anthropic', category: 'Model release',
+    summary: 'Anthropic upgraded its mid-tier model across coding, computer use and office work, bringing it close to flagship quality at a lower price.',
+    source: 'Anthropic', sourceUrl: 'https://www.anthropic.com/news/claude-sonnet-4-6', notable: true,
+  },
+  {
+    id: 'grok-4-20', date: '2026-02-17', title: 'Grok 4.20', organization: 'xAI', category: 'Model release',
+    summary: 'xAI released a major Grok 4 update built around four AI agents that work on an answer together.',
+    source: 'Epoch AI', sourceUrl: 'https://epoch.ai/models/grok-4-20', notable: true,
+  },
+  {
+    id: 'gemma-4', date: '2026-04-02', title: 'Gemma 4', organization: 'Google DeepMind', category: 'Open weight',
+    summary: 'Google released open models in four sizes, from 2B for phones to a 31B dense model, and the first Gemma family under the Apache 2.0 license.',
+    source: 'Google', sourceUrl: 'https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/', openWeight: true, notable: true,
+  },
+  {
+    id: 'muse-spark', date: '2026-04-08', title: 'Muse Spark', organization: 'Meta', category: 'Model release',
+    summary: 'The first model from Meta Superintelligence Labs, a hosted multimodal reasoning model that powers the Meta AI app.',
+    source: 'Meta AI', sourceUrl: 'https://ai.meta.com/blog/introducing-muse-spark-msl/', notable: true,
+  },
+  {
+    id: 'claude-opus-4-7', date: '2026-04-16', title: 'Claude Opus 4.7', organization: 'Anthropic', category: 'Model release',
+    summary: 'Anthropic improved its flagship on advanced software engineering, with the largest gains on the hardest tasks.',
+    source: 'Anthropic', sourceUrl: 'https://www.anthropic.com/news/claude-opus-4-7', notable: true,
+  },
+  {
+    id: 'chatgpt-images-2', date: '2026-04-21', title: 'ChatGPT Images 2.0', organization: 'OpenAI', category: 'Model release',
+    summary: 'OpenAI\'s image model gained visual reasoning, stronger multilingual support and more reliable text inside pictures.',
+    source: 'OpenAI', sourceUrl: 'https://openai.com/index/introducing-chatgpt-images-2-0/', notable: true,
+  },
+  {
+    id: 'gemini-3-5-flash', date: '2026-05-19', title: 'Gemini 3.5 Flash', organization: 'Google DeepMind', category: 'Model release',
+    summary: 'Google opened its Gemini 3.5 series at I/O with a fast model built for agents, which also powers Gemini Spark.',
+    source: 'Google', sourceUrl: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/', notable: true,
+  },
+  {
+    id: 'nemotron-3-ultra', date: '2026-06-04', title: 'Nemotron 3 Ultra', organization: 'NVIDIA', category: 'Open weight',
+    summary: 'NVIDIA released an open-weight mixture-of-experts model with 550B parameters, 55B active, aimed at long-running agents.',
+    source: 'NVIDIA', sourceUrl: 'https://developer.nvidia.com/blog/nvidia-nemotron-3-ultra-powers-faster-more-efficient-reasoning-for-long-running-agents/', openWeight: true, notable: true,
+  },
+  {
+    id: 'glm-5-2', date: '2026-06-17', title: 'GLM-5.2', organization: 'Zhipu / GLM', category: 'Open weight',
+    summary: 'Z.ai released an MIT-licensed open-weight model for long coding tasks. It was reported to beat GPT-5.5 on several coding benchmarks at about a sixth of the cost.',
+    source: 'Z.ai on Hugging Face', sourceUrl: 'https://huggingface.co/blog/zai-org/glm-52-blog', openWeight: true, notable: true,
+  },
+  {
+    id: 'claude-sonnet-5', date: '2026-06-30', title: 'Claude Sonnet 5', organization: 'Anthropic', category: 'Model release',
+    summary: 'Anthropic\'s mid-tier model moved to the Claude 5 generation, with stronger agent work for coding and everyday professional tasks.',
+    source: 'Anthropic', sourceUrl: 'https://www.anthropic.com/news/claude-sonnet-5', notable: true,
+  },
+  {
+    id: 'muse-spark-1-1', date: '2026-07-09', title: 'Muse Spark 1.1', organization: 'Meta', category: 'Model release',
+    summary: 'Meta updated Muse Spark and opened it to developers through a public preview of the Meta Model API.',
+    source: 'Meta AI', sourceUrl: 'https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/', notable: true,
+  },
+  {
+    id: 'inkling', date: '2026-07-15', title: 'Inkling', organization: 'Thinking Machines', category: 'Open weight',
+    summary: 'Thinking Machines released its first open-weight model, a multimodal mixture of experts with 975B parameters, 41B active. Artificial Analysis ranked it the leading US open-weight model at launch.',
+    source: 'Thinking Machines', sourceUrl: 'https://thinkingmachines.ai/news/introducing-inkling/', openWeight: true, notable: true,
+  },
+  {
+    id: 'qwen-image-3', date: '2026-07-16', title: 'Qwen-Image 3.0', organization: 'Alibaba / Qwen', category: 'Model release',
+    summary: 'Alibaba released a new generation of its image model aimed at practical design work as well as attractive pictures.',
+    source: 'Qwen', sourceUrl: 'https://qwen.ai/blog?id=56cf5a94-052c-4e8f-8d9c-e05ff75a1133', notable: true,
+  },
+  {
+    id: 'gemini-3-6-flash', date: '2026-07-21', title: 'Gemini 3.6 Flash', organization: 'Google DeepMind', category: 'Model release',
+    summary: 'Google updated its workhorse model alongside the cheaper 3.5 Flash-Lite and the security-focused 3.5 Flash Cyber.',
+    source: 'Google', sourceUrl: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/', notable: true,
+  },
+  {
+    id: 'muse-spark-1-2', date: '2026-08-05', title: 'Muse Spark 1.2 and Muse Code', organization: 'Meta', category: 'Model release',
+    summary: 'Meta paired a coding-focused model update with a terminal coding agent that keeps background agents running.',
+    source: 'Meta AI', sourceUrl: 'https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2', notable: true,
+  },
+  {
+    id: 'muse-glimmer', date: '2026-08-10', title: 'Muse Glimmer', organization: 'Meta', category: 'Open weight',
+    summary: 'Meta released a 30B Apache-2.0 agent model designed to run on consumer hardware.',
+    source: 'Meta AI', sourceUrl: 'https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model', openWeight: true, notable: true,
+  },
+  {
+    id: 'nemotron-3-5-lightning', date: '2026-08-11', title: 'Nemotron 3.5 Lightning', organization: 'NVIDIA', category: 'Open weight',
+    summary: 'NVIDIA released an open 30B model with 3B active parameters for the fast, repetitive steps beneath a larger planning model.',
+    source: 'NVIDIA', sourceUrl: 'https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx/', openWeight: true, notable: true,
+  },
+  {
+    id: 'gemini-3-7-flash', date: '2026-08-13', title: 'Gemini 3.7 Flash', organization: 'Google DeepMind', category: 'Model release',
+    summary: 'Google tuned its lower-cost workhorse for coding, web apps and agent loops.',
+    source: 'Google', sourceUrl: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/', notable: true,
+  },
+  {
+    id: 'glm-5-3', date: '2026-08-14', title: 'GLM-5.3', organization: 'Zhipu / GLM', category: 'Open weight',
+    summary: 'Z.ai launched a coding model whose cyber skills led it to hold back the weights for safety testing. After they were released, the US standards agency NIST called it the most cyber-capable open-weight model to date.',
+    source: 'Z.ai', sourceUrl: 'https://z.ai/blog/glm-5.3', openWeight: true, notable: true,
+  },
+  {
+    id: 'qwen-3-8-27b', date: '2026-08-14', title: 'Qwen3.8-27B', organization: 'Alibaba / Qwen', category: 'Open weight',
+    summary: 'Alibaba released an Apache-2.0 vision-language model suited to private, local agents on capable hardware.',
+    source: 'Qwen on Hugging Face', sourceUrl: 'https://huggingface.co/Qwen/Qwen3.8-27B', openWeight: true, notable: true,
+  },
+  {
+    id: 'gemini-3-8-flash', date: '2026-09-02', title: 'Gemini 3.8 Flash', organization: 'Google DeepMind', category: 'Model release',
+    summary: 'Google\'s third Flash update in six weeks improved coding and agent work. A cyber version went only to approved defenders.',
+    source: 'Google', sourceUrl: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/', notable: true,
+  },
+  {
+    id: 'swe-2', date: '2026-09-10', title: 'SWE-2', organization: 'Cognition', category: 'Model release',
+    summary: 'The maker of Devin released its own coding model, which it says matches frontier rivals at a much lower cost per task.',
+    source: 'Cognition', sourceUrl: 'https://cognition.com/blog/swe-2', notable: true,
+  },
+  {
+    id: 'gpt-6-sol-luna', date: '2026-09-22', title: 'GPT-6 Sol and Luna', organization: 'OpenAI', category: 'Model release',
+    summary: 'OpenAI brought GPT-6 methods to its mid-size and small models at half the promotional price of GPT-5.6. Luna later powered the Decisions API.',
+    source: 'OpenAI', sourceUrl: 'https://openai.com/index/introducing-gpt-6-sol-and-luna/', notable: true,
+  },
+  {
+    id: 'eleven-v4', date: '2026-09-28', title: 'Eleven v4', organization: 'ElevenLabs', category: 'Model release',
+    summary: 'ElevenLabs released a more expressive speech model with stronger voice cloning, plus a faster Turbo version for live agents.',
+    source: 'ElevenLabs', sourceUrl: 'https://elevenlabs.io/blog/eleven-v4', notable: true,
+  },
+  {
     id: 'hy4-preview', date: '2026-08-28', title: 'Hy4 preview', organization: 'Tencent Hunyuan', category: 'Open weight',
     summary: 'Tencent released an Apache-2.0 770B/49B-active MoE preview with 1M context. Official API $0.834 / $0.042 cache hit / $2.501 per 1M tokens. Internal expert-panel scores are vendor-reported.',
     source: 'Tencent', sourceUrl: 'https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview/', openWeight: true, notable: true,
@@ -328,7 +453,7 @@ const additional2026ReleaseEvents: TimelineEvent[] = [
   },
 ];
 
-// Research, discoveries and tools. Model releases come from the catalog and archive above.
+// Research, discoveries and tools, plus the few models that belong to those stories.
 const milestone2026Events: TimelineEvent[] = [
   {
     id: 'nvidia-rubin-platform', date: '2026-01-05', title: 'NVIDIA Rubin platform', organization: 'NVIDIA', category: 'Compute',
