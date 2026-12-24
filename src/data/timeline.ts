@@ -10,6 +10,7 @@ export const timelineCategories = [
   'Research breakthrough',
   'Paper',
   'Model release',
+  'Agents and tools',
   'Open weight',
   'Compute',
   'Scientific insight',
@@ -242,7 +243,7 @@ const catalogReleaseEvents = modelCatalog.entries.flatMap((entry): TimelineEvent
     date: entry.releaseDate,
     title: entry.phrase,
     organization: entry.provider,
-    category: openWeight ? 'Open weight' : 'Model release',
+    category: entry.category === 'tools' ? 'Agents and tools' : openWeight ? 'Open weight' : 'Model release',
     summary: [`${entry.provider} released ${entry.phrase}`, `Access: ${entry.availability}`, entry.reason].map(endWithPeriod).join(' '),
     source: entry.provider,
     sourceUrl: entry.sourceUrl,
@@ -327,6 +328,285 @@ const additional2026ReleaseEvents: TimelineEvent[] = [
   },
 ];
 
+// Research, discoveries and tools. Model releases come from the catalog and archive above.
+const milestone2026Events: TimelineEvent[] = [
+  {
+    id: 'nvidia-rubin-platform', date: '2026-01-05', title: 'NVIDIA Rubin platform', organization: 'NVIDIA', category: 'Compute',
+    summary: 'NVIDIA introduced Rubin at CES, a six-chip platform it says cuts inference token cost by up to 10x and needs a quarter of the GPUs to train mixture-of-experts models compared with Blackwell.',
+    source: 'NVIDIA', sourceUrl: 'https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer', notable: true,
+  },
+  {
+    id: 'claude-cowork', date: '2026-01-12', title: 'Claude Cowork', organization: 'Anthropic', category: 'Agents and tools',
+    summary: 'Anthropic brought the agent behind Claude Code to non-programmers as a research preview that reads, edits and creates files in folders you choose on your computer.',
+    source: 'Simon Willison', sourceUrl: 'https://simonwillison.net/2026/Jan/12/claude-cowork/', notable: true,
+  },
+  {
+    id: 'alphagenome-nature', date: '2026-01-28', title: 'AlphaGenome published in Nature', organization: 'Google DeepMind', category: 'Paper',
+    summary: 'The paper describes a model that reads up to one million DNA letters and predicts how variants affect gene regulation. It matched or beat the best external models on 24 of 26 variant-effect evaluations.',
+    source: 'Google DeepMind', sourceUrl: 'https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/', notable: true,
+  },
+  {
+    id: 'project-genie', date: '2026-01-29', title: 'Project Genie', organization: 'Google DeepMind', category: 'Agents and tools',
+    summary: 'Google opened its Genie 3 world model to US AI Ultra subscribers as an experimental prototype for sketching, exploring and remixing interactive worlds.',
+    source: 'Google', sourceUrl: 'https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/', notable: true,
+  },
+  {
+    id: 'openclaw', date: '2026-01-30', title: 'OpenClaw', organization: 'OpenClaw / Peter Steinberger', category: 'Agents and tools',
+    summary: 'The open-source personal agent first called Clawdbot, then Moltbot, took its lasting name after going viral. It runs on your own computer and works through chat apps, which made always-on agents a mainstream idea.',
+    source: 'OpenClaw', sourceUrl: 'https://openclaw.ai/blog/introducing-openclaw', notable: true,
+  },
+  {
+    id: 'codex-app', date: '2026-02-02', title: 'Codex app', organization: 'OpenAI', category: 'Agents and tools',
+    summary: 'OpenAI released a macOS desktop app for running and supervising several coding agents at once.',
+    source: 'OpenAI', sourceUrl: 'https://openai.com/index/introducing-the-codex-app/', notable: true,
+  },
+  {
+    id: 'claude-agent-teams', date: '2026-02-05', title: 'Agent teams build a C compiler', organization: 'Anthropic', category: 'Agents and tools',
+    summary: 'Claude Code gained experimental agent teams. In Anthropic\'s demonstration, 16 Claude Opus 4.6 agents wrote a roughly 100,000-line C compiler in Rust that could build Linux, at a cost of just under $20,000.',
+    source: 'Anthropic', sourceUrl: 'https://www.anthropic.com/engineering/building-c-compiler', notable: true,
+  },
+  {
+    id: 'seedance-2', date: '2026-02-12', title: 'Seedance 2.0', organization: 'ByteDance Seed', category: 'Model release',
+    summary: 'ByteDance launched a video model that generates picture and sound together from text, image, audio and video inputs, with multi-shot clips up to 15 seconds.',
+    source: 'ByteDance Seed', sourceUrl: 'https://seed.bytedance.com/en/blog/official-launch-of-seedance-2-0', notable: true,
+  },
+  {
+    id: 'gpt-5-2-gluon-amplitudes', date: '2026-02-13', title: 'GPT-5.2 helps derive a gluon result', organization: 'OpenAI', category: 'Scientific insight',
+    summary: 'GPT-5.2 Pro conjectured a formula for gluon scattering amplitudes long assumed to be zero, and an internal version proved it. The result was released as a preprint with physicists.',
+    source: 'OpenAI', sourceUrl: 'https://openai.com/index/new-result-theoretical-physics/', notable: true,
+  },
+  {
+    id: 'perplexity-computer', date: '2026-02-25', title: 'Perplexity Computer', organization: 'Perplexity', category: 'Agents and tools',
+    summary: 'Perplexity launched an agent that runs multi-step projects and routes each part of the work among 19 AI models.',
+    source: 'Perplexity', sourceUrl: 'https://www.perplexity.ai/hub/blog/introducing-perplexity-computer', notable: true,
+  },
+  {
+    id: 'gpt-5-4', date: '2026-03-05', title: 'GPT-5.4', organization: 'OpenAI', category: 'Model release',
+    summary: 'OpenAI released its first general-purpose model with built-in computer use, working from screenshots with mouse and keyboard commands, plus a one-million-token context window.',
+    source: 'OpenAI', sourceUrl: 'https://openai.com/index/introducing-gpt-5-4/', notable: true,
+  },
+  {
+    id: 'karpathy-autoresearch', date: '2026-03-07', title: 'autoresearch', organization: 'Andrej Karpathy', category: 'Agents and tools',
+    summary: 'Karpathy open-sourced a small repository that lets an AI agent run its own language-model training experiments overnight on one GPU, a simple public example of AI doing AI research.',
+    source: 'GitHub', sourceUrl: 'https://github.com/karpathy/autoresearch', notable: true,
+  },
+  {
+    id: 'turboquant', date: '2026-03-24', title: 'TurboQuant', organization: 'Google Research', category: 'Research breakthrough',
+    summary: 'Google Research described a compression method that it says shrinks a language model\'s working memory, the KV cache, by at least 6x without measurable accuracy loss.',
+    source: 'Google Research', sourceUrl: 'https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/', notable: true,
+  },
+  {
+    id: 'arc-agi-3', date: '2026-03-25', title: 'ARC-AGI-3', organization: 'ARC Prize Foundation', category: 'Research breakthrough',
+    summary: 'The first fully interactive ARC benchmark drops agents into games with no instructions. At launch, people scored 100% and frontier AI scored below 1%.',
+    source: 'ARC Prize', sourceUrl: 'https://arcprize.org/blog/arc-agi-3-launch', notable: true,
+  },
+  {
+    id: 'claude-emotion-concepts', date: '2026-04-02', title: 'Emotion concepts inside Claude', organization: 'Anthropic', category: 'Research breakthrough',
+    summary: 'Interpretability researchers found internal patterns for 171 emotion words in Claude Sonnet 4.5 and showed that they steer its behavior. Anthropic says this does not show that the model feels anything.',
+    source: 'Anthropic', sourceUrl: 'https://www.anthropic.com/research/emotion-concepts-function', notable: true,
+  },
+  {
+    id: 'claude-mythos-preview', date: '2026-04-07', title: 'Claude Mythos Preview and Project Glasswing', organization: 'Anthropic', category: 'Model release',
+    summary: 'Anthropic withheld a model able to find serious software vulnerabilities from general release and gave it to security partners first, setting a pattern for gated frontier models.',
+    source: 'Anthropic', sourceUrl: 'https://www.anthropic.com/project/glasswing', notable: true,
+  },
+  {
+    id: 'claude-managed-agents', date: '2026-04-08', title: 'Claude Managed Agents', organization: 'Anthropic', category: 'Agents and tools',
+    summary: 'Anthropic opened a public beta of a hosted service for building and running cloud agents, so developers no longer have to build the infrastructure themselves.',
+    source: 'SiliconANGLE', sourceUrl: 'https://siliconangle.com/2026-04-08/anthropic-launches-claude-managed-agents-speed-ai-agent-development', notable: true,
+  },
+  {
+    id: 'sony-ace-table-tennis', date: '2026-04-22', title: 'Ace beats elite table tennis players', organization: 'Sony AI', category: 'Paper',
+    summary: 'A Nature paper reported that an autonomous robot won three of five matches against elite players under official rules. It lost both matches against professionals.',
+    source: 'Sony AI', sourceUrl: 'https://ai.sony/news/sony-ai-announces-breakthrough-research-in-real-world-artificial-intelligence-and-robotics', notable: true,
+  },
+  {
+    id: 'claude-dreaming', date: '2026-05-06', title: 'Dreaming for Claude Managed Agents', organization: 'Anthropic', category: 'Agents and tools',
+    summary: 'Anthropic previewed dreaming, a scheduled process in which an agent reviews its past sessions and memory, merges duplicates, removes stale notes and finds patterns that help it improve.',
+    source: 'Claude changelog', sourceUrl: 'https://claude.com/changelog/managed-agents-dreaming-preview', notable: true,
+  },
+  {
+    id: 'natural-language-autoencoders', date: '2026-05-07', title: 'Natural Language Autoencoders', organization: 'Anthropic', category: 'Research breakthrough',
+    summary: 'Anthropic trained Claude to translate its internal activations into readable text, scored by how well a second copy can rebuild the original. The explanations can still be wrong.',
+    source: 'Anthropic', sourceUrl: 'https://www.anthropic.com/research/natural-language-autoencoders', notable: true,
+  },
+  {
+    id: 'interaction-models', date: '2026-05-11', title: 'Interaction models', organization: 'Thinking Machines', category: 'Research breakthrough',
+    summary: 'Thinking Machines previewed models that work in 200-millisecond micro-turns, so the AI can listen, watch, speak and use tools at the same time instead of waiting for its turn.',
+    source: 'Thinking Machines', sourceUrl: 'https://thinkingmachines.ai/blog/interaction-models/', notable: true,
+  },
+  {
+    id: 'gemini-spark', date: '2026-05-19', title: 'Gemini Spark', organization: 'Google', category: 'Agents and tools',
+    summary: 'Google announced a personal agent at I/O that keeps working in the cloud when your devices are off and can take tasks by email.',
+    source: 'TechCrunch', sourceUrl: 'https://techcrunch.com/2026/05/19/google-introduces-gemini-spark-a-24-7-agentic-assistant-with-gmail-integration/', notable: true,
+  },
+  {
+    id: 'erdos-unit-distance', date: '2026-05-20', title: 'AI disproves the Erdős unit distance conjecture', organization: 'OpenAI', category: 'Research breakthrough',
+    summary: 'An internal OpenAI model found a family of counterexamples to a geometry conjecture posed in 1946. Outside mathematicians checked the proof and wrote a companion paper.',
+    source: 'OpenAI', sourceUrl: 'https://openai.com/index/model-disproves-discrete-geometry-conjecture/', notable: true,
+  },
+  {
+    id: 'alphaproof-nexus', date: '2026-05-21', title: 'AlphaProof Nexus', organization: 'Google DeepMind', category: 'Paper',
+    summary: 'DeepMind paired language models with the Lean proof checker and resolved 9 of 353 open Erdős problems, two of them open for 56 years, for a few hundred dollars per problem.',
+    source: 'arXiv', sourceUrl: 'https://arxiv.org/abs/2605.22763', notable: true,
+  },
+  {
+    id: 'claude-dynamic-workflows', date: '2026-05-28', title: 'Dynamic workflows in Claude Code', organization: 'Anthropic', category: 'Agents and tools',
+    summary: 'Claude Code learned to write its own orchestration script for a task and split the work across many subagents.',
+    source: 'Anthropic', sourceUrl: 'https://claude.com/blog/introducing-dynamic-workflows-in-claude-code', notable: true,
+  },
+  {
+    id: 'j-space', date: '2026-07-06', title: 'J-space: a global workspace inside Claude', organization: 'Anthropic', category: 'Research breakthrough',
+    summary: 'Using a new tool called the J-lens, researchers found a small internal space where Claude holds concepts it can report on and reason with before it writes them. It emerged in training. Anthropic says it is not evidence of experience.',
+    source: 'Anthropic', sourceUrl: 'https://www.anthropic.com/research/global-workspace', notable: true,
+  },
+  {
+    id: 'chatgpt-work', date: '2026-07-09', title: 'ChatGPT Work', organization: 'OpenAI', category: 'Agents and tools',
+    summary: 'OpenAI introduced an agent for longer professional tasks and merged the Codex app into a new ChatGPT desktop app.',
+    source: 'OpenAI', sourceUrl: 'https://openai.com/index/chatgpt-for-your-most-ambitious-work', notable: true,
+  },
+  {
+    id: 'jacobian-counterexample', date: '2026-07-20', title: 'Counterexample to the Jacobian conjecture', organization: 'Anthropic / Levent Alpöge', category: 'Research breakthrough',
+    summary: 'Mathematician Levent Alpöge used Claude Fable 5 to find a three-dimensional counterexample to a 1939 conjecture, later checked independently. The two-dimensional case remains open.',
+    source: 'Smithsonian Magazine', sourceUrl: 'https://www.smithsonianmag.com/smart-news/ai-disproves-a-decades-old-mathematical-idea-the-biggest-conjecture-that-the-tech-has-played-a-role-in-yet-180989189/', notable: true,
+  },
+  {
+    id: 'riemann-zeta-critical-line', date: '2026-08-10', title: 'Claude raises a bound on Riemann zeta zeros', organization: 'Anthropic', category: 'Research breakthrough',
+    summary: 'A research version of Claude raised the proven share of zeta zeros on the critical line from 41.6% to 67.2%, with a Lean formalization. It was a step toward the Riemann hypothesis, not a proof of it.',
+    source: 'Anthropic', sourceUrl: 'https://www.anthropic.com/research/riemann-zeta', notable: true,
+  },
+  {
+    id: 'grok-bot-beta', date: '2026-08-11', title: 'Grok Bot early beta', organization: 'xAI', category: 'Agents and tools',
+    summary: 'xAI launched always-on agents that each get their own cloud computer and finish work in real tools.',
+    source: 'xAI', sourceUrl: 'https://x.ai/news/introducing-grok-bot', notable: true,
+  },
+  {
+    id: 'fermat-formalized', date: '2026-09-04', title: 'Fermat\'s Last Theorem formalized', organization: 'Anthropic', category: 'Research breakthrough',
+    summary: 'Anthropic said a research model wrote a computer-checked Lean proof of Fermat\'s Last Theorem in 11 days. The mathematics was already known; the advance was translating it into a form a computer can verify.',
+    source: 'Anthropic', sourceUrl: 'https://www.anthropic.com/research/formalizing-fermats-last-theorem', notable: true,
+  },
+  {
+    id: 'navier-stokes-claim', date: '2026-09-08', title: 'OpenAI claims a Navier–Stokes result', organization: 'OpenAI', category: 'Research breakthrough',
+    summary: 'OpenAI said an unreleased model proved that smooth fluid flow under a smooth force can break down in finite time, one form of a Millennium Prize problem. The claim drew sharp criticism, and a preprint disputed whether the computer-checked version matches the written paper.',
+    source: 'OpenAI', sourceUrl: 'https://openai.com/index/navier-stokes-solution/', notable: true,
+  },
+  {
+    id: 'alphagenome-atlas', date: '2026-09-08', title: 'AlphaGenome Atlas', organization: 'Google DeepMind', category: 'Scientific insight',
+    summary: 'DeepMind released predicted molecular effects for all 9 billion possible single-letter changes in the human genome.',
+    source: 'Google DeepMind', sourceUrl: 'https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/', notable: true,
+  },
+  {
+    id: 'meta-muse-agent', date: '2026-09-08', title: 'Muse personal agent', organization: 'Meta', category: 'Agents and tools',
+    summary: 'Meta launched its first personal agent for long-running tasks, reachable through WhatsApp, the Muse apps and the web.',
+    source: 'Meta', sourceUrl: 'https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/', notable: true,
+  },
+  {
+    id: 'helix-2-5', date: '2026-09-17', title: 'Helix 2.5 works in 30 unseen homes', organization: 'Figure', category: 'Research breakthrough',
+    summary: 'Figure reported that pretraining on human-behavior data raised its humanoid\'s full-task success in homes it had never seen from 9% to 56%. This is a company evaluation of three household tasks.',
+    source: 'Figure', sourceUrl: 'https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization', notable: true,
+  },
+  {
+    id: 'claude-novel-enzyme-system', date: '2026-09-23', title: 'Claude finds a new enzyme system', organization: 'Anthropic', category: 'Scientific insight',
+    summary: 'Claude agents searching DNA databases found viral enzymes linked to CRISPR-like repeats. Human scientists ran the lab work, and the system\'s function is still unknown.',
+    source: 'Anthropic', sourceUrl: 'https://www.anthropic.com/research/claude-discovers-novel-enzyme-system', notable: true,
+  },
+  {
+    id: 'decisions-api', date: '2026-10-06', title: 'Decision models go mainstream: the Decisions API', organization: 'OpenAI', category: 'Agents and tools',
+    summary: 'Three weeks after TypeSafe\'s Jev introduced the category, OpenAI opened a public beta for models that answer instead of write, returning a probability for each allowed answer. Liquid AI and Microsoft shipped their own the same week.',
+    source: 'OpenAI', sourceUrl: 'https://developers.openai.com/api/docs/guides/decisions', notable: true,
+  },
+  {
+    id: 'openai-math-collection', date: '2026-10-06', title: 'OpenAI releases 372 families of math results', organization: 'OpenAI', category: 'Research breakthrough',
+    summary: 'An unreleased model worked through about 4,000 problems. OpenAI published the results openly, withdrew three write-ups within a day, and said about 42% of the main results were verified in Lean.',
+    source: 'OpenAI on GitHub', sourceUrl: 'https://github.com/openai/math', notable: true,
+  },
+  {
+    id: 'personal-agent-protocol', date: '2026-10-06', title: 'Personal Agent Protocol', organization: 'Sierra and Meta', category: 'Agents and tools',
+    summary: 'The companies proposed an open standard for how a customer\'s AI agent identifies itself to a business and what it may do there.',
+    source: 'Sierra', sourceUrl: 'https://sierra.ai/blog/introducing-personal-agent-protocol', notable: true,
+  },
+  {
+    id: 'claude-motion', date: '2026-10-08', title: 'Claude Motion', organization: 'Anthropic', category: 'Agents and tools',
+    summary: 'Anthropic released a beta that makes short animated videos by writing code, so every word, number and timing stays editable.',
+    source: 'Anthropic', sourceUrl: 'https://claude.com/resources/articles/dashboards-and-motion', notable: true,
+  },
+  {
+    id: 'gemini-agent-work', date: '2026-10-08', title: 'Gemini agent for work', organization: 'Google', category: 'Agents and tools',
+    summary: 'Google introduced a workplace agent with its own company account, email address, spending limits and audit trail.',
+    source: 'Google Cloud', sourceUrl: 'https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026', notable: true,
+  },
+  {
+    id: 'landau-siegel-zeros', date: '2026-10-19', title: 'Mathematicians work through the Landau–Siegel proof', organization: 'OpenAI / Terence Tao', category: 'Research breakthrough',
+    summary: 'Terence Tao published a sketch of an OpenAI model\'s argument that Landau–Siegel zeros do not exist, as other mathematicians posted explicit and simpler versions. The question had been open for nearly a century.',
+    source: 'Terence Tao', sourceUrl: 'https://terrytao.wordpress.com/2026/10/19/a-sketch-of-the-proof-of-non-existence-of-siegel-zeroes/', notable: true,
+  },
+  {
+    id: 'claude-duet', date: '2026-10-21', title: 'Claude Duet', organization: 'Anthropic', category: 'Agents and tools',
+    summary: 'Anthropic opened a research preview of a proactive agent that keeps working in the cloud while you are away and uses your Claude memory.',
+    source: 'Anthropic', sourceUrl: 'https://claude.com/product/claude-duet', notable: true,
+  },
+  {
+    id: 'exponential-time-hypothesis', date: '2026-10-26', title: 'Labs report refuting the Exponential Time Hypothesis', organization: 'OpenAI and Anthropic', category: 'Research breakthrough',
+    summary: 'Within hours of each other, both labs posted AI-produced refutations of a central assumption about how fast hard logic problems can be solved. Neither implies a practical speedup.',
+    source: 'Anthropic on GitHub', sourceUrl: 'https://github.com/anthropics/formal-math/tree/main/eth', notable: true,
+  },
+  {
+    id: 'autodna-lab', date: '2026-11-04', title: 'AutoDNA, an AI-run wet lab', organization: 'Shanghai Jiao Tong University and collaborators', category: 'Paper',
+    summary: 'A Nature paper described a system that runs more than 20 types of lab instrument across more than 11,000 steps, with people only restocking supplies. It was tested on four applications.',
+    source: 'Nature', sourceUrl: 'https://www.nature.com/articles/s41586-026-11228-6', notable: true,
+  },
+  {
+    id: 'agent-memory-dreaming', date: '2026-11-06', title: 'How dreaming improves agent memory', organization: 'Anthropic', category: 'Research breakthrough',
+    summary: 'Anthropic\'s study of agent memory showed dreaming correcting wrong notes against the record and building a linked wiki. With search, the wiki raised scores on 25 company-document questions from 53% to 61%.',
+    source: 'Anthropic', sourceUrl: 'https://www.anthropic.com/research/components-of-agent-memory', notable: true,
+  },
+  {
+    id: 'riemann-hypothesis-proof', date: '2026-11-20', title: 'Computer-checked proof of the Riemann hypothesis', organization: 'Anthropic / Levent Alpöge', category: 'Research breakthrough',
+    summary: 'Levent Alpöge, working with Claude, announced a Lean proof of the most famous open problem in mathematics, posed in 1859. The Lean community has confirmed it is correct. Human understanding of its 17 million lines is still under way.',
+    source: 'Lean community', sourceUrl: 'https://leanprover-community.github.io/blog/posts/riemann-hypothesis/', notable: true,
+  },
+  {
+    id: 'medchembench', date: '2026-11-20', title: 'MedChemBench', organization: 'OpenAI', category: 'Research breakthrough',
+    summary: 'OpenAI published a medicinal-chemistry test built from 99 research problems. GPT-6.2 Astra earned 84.5% of the credit, but OpenAI says the results do not show that models can discover new drugs.',
+    source: 'OpenAI', sourceUrl: 'https://openai.com/index/introducing-medchembench/', notable: true,
+  },
+  {
+    id: 'perplexity-and-intelligence', date: '2026-11-22', title: 'Perplexity and Intelligence', organization: 'OpenAI', category: 'Forecast',
+    summary: 'OpenAI\'s chief scientist argued that text-prediction error tracks capability and forecast an avalanche of advances as soon as 2027. Anthropic replied that this score alone does not determine what a model can do.',
+    source: 'OpenAI', sourceUrl: 'https://openai.com/index/perplexity-and-intelligence/', notable: true,
+  },
+  {
+    id: 'anthropic-lattice-papers', date: '2026-11-30', title: 'Lattice cryptography papers', organization: 'Anthropic', category: 'Paper',
+    summary: 'Anthropic published results, found by an internal Claude model, on the math behind newer encryption. NIST and outside reviewers said the attack is far from practical and that post-quantum standards still hold.',
+    source: 'Anthropic on GitHub', sourceUrl: 'https://github.com/anthropics/formal-math/blob/main/lattices/README.md', notable: true,
+  },
+  {
+    id: 'joint-cryptography-statement', date: '2026-12-05', title: 'AI finds weaknesses in widely used cryptography', organization: 'Anthropic and OpenAI', category: 'Research breakthrough',
+    summary: 'Both labs said unreleased models had separately found weaknesses in some of the cryptography protecting the internet. They told the US government first and withheld the details. Post-quantum standards are not affected.',
+    source: 'Anthropic', sourceUrl: 'https://www.anthropic.com/news/joint-statement-cryptography', notable: true,
+  },
+  {
+    id: 'beal-conjecture-claim', date: '2026-12-14', title: 'OpenAI claims a proof of Beal\'s conjecture', organization: 'OpenAI', category: 'Research breakthrough',
+    summary: 'OpenAI published a 45-page paper and a separate Lean proof, both credited to an unreleased model. The Lean proof uses a different argument, and mathematicians have not yet reviewed the written one.',
+    source: 'DataCamp', sourceUrl: 'https://www.datacamp.com/blog/beals-conjecture', notable: true,
+  },
+  {
+    id: 'physical-intelligence-pi1', date: '2026-12-16', title: 'π1 keeps robots on task for minutes', organization: 'Physical Intelligence', category: 'Research breakthrough',
+    summary: 'Physical Intelligence reported a physical task horizon of just under 7 minutes, up from 39 seconds for the model it released eight months earlier. The company ran the evaluation itself.',
+    source: 'Physical Intelligence', sourceUrl: 'https://www.pi.website/pi1', notable: true,
+  },
+  {
+    id: 'science-breakthrough-ai-math', date: '2026-12-17', title: 'AI in math is Breakthrough of the Year', organization: 'Science', category: 'Research breakthrough',
+    summary: 'The journal Science gave its 2026 award to the AI revolution in mathematics, while warning that many proofs were released without peer review.',
+    source: 'Science', sourceUrl: 'https://www.science.org/content/article/breakthrough-2026', notable: true,
+  },
+  {
+    id: 'claude-conjectures', date: '2026-12-17', title: 'Claude Conjectures', organization: 'Anthropic', category: 'Scientific insight',
+    summary: 'Claude agents combed public genomics data for candidate discoveries. Anthropic published several hundred and set aside up to $100 million in grants to test them. None is confirmed by experiment yet.',
+    source: 'Anthropic', sourceUrl: 'https://www.anthropic.com/conjectures', notable: true,
+  },
+];
+
 const chineseProviderSourceUrls: Record<ChineseModelProvider, string> = {
   MiniMax: 'https://www.minimax.io/news',
   DeepSeek: 'https://github.com/deepseek-ai',
@@ -356,6 +636,7 @@ export const timelineEvents = [
   ...catalogReleaseEvents,
   ...archiveReleaseEvents,
   ...additional2026ReleaseEvents,
+  ...milestone2026Events,
   ...chineseModelReleases.map(chineseReleaseToTimelineEvent),
 ]
   .sort((left, right) => left.date.localeCompare(right.date));

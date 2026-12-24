@@ -13,6 +13,7 @@ import {
   Network,
   Telescope,
   UnlockKeyhole,
+  Wrench,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { reconcileVisibleSelection } from '../lib/timelineSelection';
@@ -29,6 +30,7 @@ type View = 'timeline' | 'matrix';
 
 const categoryLegend: Record<TimelineCategory, { icon: LucideIcon; description: string }> = {
   'Model release': { icon: Bot, description: 'A notable model became available.' },
+  'Agents and tools': { icon: Wrench, description: 'An agent, app or standard people can put to work.' },
   'Open weight': { icon: UnlockKeyhole, description: 'Weights were released for public use.' },
   'Research breakthrough': { icon: Microscope, description: 'A technique or result changed the field.' },
   Paper: { icon: FileText, description: 'A foundational or influential publication.' },
@@ -138,7 +140,7 @@ export default function Timeline() {
         </div>
         <div className="timeline-hero-note">
           <strong>{timelineEvents.length}</strong>
-          <span>events in the initial dataset</span>
+          <span>events on the timeline</span>
           <p>Designed for regular additions: every entry has a date, category, source and concise reason it matters.</p>
         </div>
       </section>

@@ -3665,6 +3665,7 @@ iframe {
 .timeline-legend-symbol.category-paper { color: #fbbf24; }
 .timeline-legend-symbol.category-research-breakthrough { color: #34d399; }
 .timeline-legend-symbol.category-model-release { color: #60a5fa; }
+.timeline-legend-symbol.category-agents-and-tools { color: #22d3ee; }
 .timeline-legend-symbol.category-open-weight { color: #f472b6; }
 .timeline-legend-symbol.category-compute { color: #fb923c; }
 .timeline-legend-symbol.category-scientific-insight { color: #a78bfa; }
@@ -3800,6 +3801,7 @@ iframe {
 .timeline-node.category-paper { background: #fbbf24; box-shadow: 0 0 0 1px #fbbf24; }
 .timeline-node.category-research-breakthrough { background: #34d399; box-shadow: 0 0 0 1px #34d399; }
 .timeline-node.category-model-release { background: #60a5fa; box-shadow: 0 0 0 1px #60a5fa; }
+.timeline-node.category-agents-and-tools { background: #22d3ee; box-shadow: 0 0 0 1px #22d3ee; }
 .timeline-node.category-open-weight { background: #f472b6; box-shadow: 0 0 0 1px #f472b6; }
 .timeline-node.category-compute { background: #fb923c; box-shadow: 0 0 0 1px #fb923c; }
 .timeline-node.category-scientific-insight { background: #a78bfa; box-shadow: 0 0 0 1px #a78bfa; }
