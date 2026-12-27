@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T07:00:07.820Z",
+  "checkedAt": "2026-12-27T07:00:07.752Z",
   "sources": [
     {
       "id": "openai",
@@ -171,6 +171,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Search API now supports image search",
+      "url": "https://api-docs.deepseek.com/updates/#date-2026-12-25",
+      "date": "2026-12-25",
+      "dateType": "published",
+      "company": "DeepSeek",
+      "source": "DeepSeek Change Log",
+      "sourceId": "deepseek-api",
+      "topic": "Product",
+      "summary": "DeepSeek's Search API now supports image search, letting users search with text or find similar images from a query image. Image search is billed at the same rate as text search.",
+      "summaryBy": "editor"
+    },
     {
       "title": "Tools for building a golden library for all of mathematics",
       "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
