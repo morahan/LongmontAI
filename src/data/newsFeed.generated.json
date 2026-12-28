@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T07:00:07.752Z",
+  "checkedAt": "2026-12-28T07:00:08.266Z",
   "sources": [
     {
       "id": "openai",
@@ -171,6 +171,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "date": "2026-12-27",
+      "dateType": "published",
+      "company": "Google",
+      "source": "Google DeepMind",
+      "sourceId": "google-deepmind",
+      "topic": "Safety & policy",
+      "summary": "Google describes new safeguards to stop Gemini from being used to break widely used cryptographic schemes, as AI increasingly accelerates cryptanalysis.",
+      "summaryBy": "editor"
+    },
     {
       "title": "Search API now supports image search",
       "url": "https://api-docs.deepseek.com/updates/#date-2026-12-25",
@@ -2281,18 +2293,6 @@
       "sourceId": "bytedance-seed",
       "topic": "Research",
       "summary": "ByteDance studied about 38,000 hours of agent activity and found that learning on the job improves in a predictable curve.",
-      "summaryBy": "editor"
-    },
-    {
-      "title": "Seed2.0 Model Card: Towards Intelligence Frontier for Real-World Complexity",
-      "url": "https://seed.bytedance.com/en/public_papers/seed2-0-model-card-towards-intelligence-frontier-for-real-world-complexity",
-      "date": "2026-06-30",
-      "dateType": "published",
-      "company": "ByteDance (Seed)",
-      "source": "ByteDance Seed",
-      "sourceId": "bytedance-seed",
-      "topic": "Research",
-      "summary": "ByteDance documents Seed2.0, a model family built and tested around complex real-world tasks.",
       "summaryBy": "editor"
     }
   ]
