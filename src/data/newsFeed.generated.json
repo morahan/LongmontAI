@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T07:00:08.266Z",
+  "checkedAt": "2026-12-29T07:00:14.608Z",
   "sources": [
     {
       "id": "openai",
@@ -132,7 +132,8 @@
       "company": "Moonshot AI (Kimi)",
       "name": "Kimi News",
       "url": "https://www.kimi.ai/news/",
-      "ok": true
+      "ok": false,
+      "error": "No dated entries found; the listing layout may have changed"
     },
     {
       "id": "zai",
@@ -171,6 +172,30 @@
     }
   ],
   "items": [
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "date": "2026-12-28",
+      "dateType": "published",
+      "company": "Google",
+      "source": "Google AI Blog",
+      "sourceId": "google-ai",
+      "topic": "Company",
+      "summary": "Google offers tips for keeping 2027 New Year's resolutions using AI Mode, Search Live, Personal Intelligence and Google Flights.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "Hypa: Scaling Agents to the Physical World",
+      "url": "https://hy.tencent.com/research/hypa",
+      "date": "2026-12-28",
+      "dateType": "published",
+      "company": "Tencent (Hunyuan)",
+      "source": "Tencent Hy Research",
+      "sourceId": "tencent-hy",
+      "topic": "Company",
+      "summary": "Tencent's Hunyuan team introduces Hypa, research on scaling digital agents into the physical world with minimal tool interfaces and large-scale synthesis of simulated environments.",
+      "summaryBy": "editor"
+    },
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
