@@ -1700,6 +1700,15 @@
           "name": "Kimi K2.6",
           "url": "https://www.moonshot.cn/en",
           "publishedAt": null
+        },
+        {
+          "id": "f32032496ab738861624ee79dc10e8a898530ab479dc7206a3c43d8aa3995867",
+          "sourceId": "moonshot-ai-kimi",
+          "category": "model",
+          "kind": "undated-detection",
+          "name": "Kimi K3.2",
+          "url": "https://www.moonshot.cn/en",
+          "publishedAt": null
         }
       ]
     },
@@ -2337,6 +2346,15 @@
           "publishedAt": "2026-08-23T00:52:16.000Z"
         },
         {
+          "id": "7bd9f2b6f1fb69f8a04440fe282ae11ce9868c1bdaf95733c159c9a8be77db60",
+          "sourceId": "anthropic-claude-code",
+          "category": "tool",
+          "kind": "dated-official-entry",
+          "name": "v2.1.358",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+          "publishedAt": "2026-12-24T03:55:01.000Z"
+        },
+        {
           "id": "7ded6da76e2ee9830cfb8fc61a6c201314c8a5a6bc9e4c4b25fed9c22d746866",
           "sourceId": "anthropic-claude-code",
           "category": "tool",
@@ -2970,6 +2988,7 @@
         "ee012a221709d5f9de90ac25ec0cfb4dc4098216de0a83e4d9a9f74dc9c08514",
         "f0224534b1e5bee5f9242d31781e41813b81589004a405175a44433ee8ddd31f",
         "f1e51298d789aefd48624683ee76ec6e15e64f9d9a3702cbafab5ab5cf63530f",
+        "f32032496ab738861624ee79dc10e8a898530ab479dc7206a3c43d8aa3995867",
         "f40e63645e6a4a220e0ec216afd1b5dbce62a64337fe84e983da842b3b09aa97",
         "f4f76b0d507102c4b89bcf634d8bcffe9aabe211487b2b03ce0c4cfa8bb9108c",
         "f578c38f68dd27190d2fb3071c1bdd122005398971e16261922a978f9d274e95",
@@ -3177,6 +3196,7 @@
         "ee012a221709d5f9de90ac25ec0cfb4dc4098216de0a83e4d9a9f74dc9c08514",
         "f0224534b1e5bee5f9242d31781e41813b81589004a405175a44433ee8ddd31f",
         "f1e51298d789aefd48624683ee76ec6e15e64f9d9a3702cbafab5ab5cf63530f",
+        "f32032496ab738861624ee79dc10e8a898530ab479dc7206a3c43d8aa3995867",
         "f40e63645e6a4a220e0ec216afd1b5dbce62a64337fe84e983da842b3b09aa97",
         "f4f76b0d507102c4b89bcf634d8bcffe9aabe211487b2b03ce0c4cfa8bb9108c",
         "f578c38f68dd27190d2fb3071c1bdd122005398971e16261922a978f9d274e95",
@@ -3338,6 +3358,7 @@
         "7adc3e6c160e299b43bfb4cecc5fbb2f8c0c93a7c9527d5da12dbf2b9b6ac6d4",
         "7aefa734c77d3a62bb3b9721bed16e9eaf62f954a520e442d95e4f907dff0eed",
         "7b70596241c06450e32a4b70548d42edda23ef6269c7185218cf3c3ef1ed4abd",
+        "7bd9f2b6f1fb69f8a04440fe282ae11ce9868c1bdaf95733c159c9a8be77db60",
         "7bfba1318acde3b3a3882a2726a0d68247f6ce685eb408ccf063b69d03ff19a0",
         "7c2283a89998cba166957f55fb4962ec530608e1f379cecf48f27df638a08aaf",
         "7ded6da76e2ee9830cfb8fc61a6c201314c8a5a6bc9e4c4b25fed9c22d746866",
@@ -3470,6 +3491,7 @@
         "f0224534b1e5bee5f9242d31781e41813b81589004a405175a44433ee8ddd31f",
         "f1d6ca7c3711dd53b46dae0a291fec28961b6fe235b7a74ec086c8bbe47d115b",
         "f1e51298d789aefd48624683ee76ec6e15e64f9d9a3702cbafab5ab5cf63530f",
+        "f32032496ab738861624ee79dc10e8a898530ab479dc7206a3c43d8aa3995867",
         "f40e63645e6a4a220e0ec216afd1b5dbce62a64337fe84e983da842b3b09aa97",
         "f4f76b0d507102c4b89bcf634d8bcffe9aabe211487b2b03ce0c4cfa8bb9108c",
         "f578c38f68dd27190d2fb3071c1bdd122005398971e16261922a978f9d274e95",
@@ -3682,6 +3704,7 @@
         "ee012a221709d5f9de90ac25ec0cfb4dc4098216de0a83e4d9a9f74dc9c08514",
         "f0224534b1e5bee5f9242d31781e41813b81589004a405175a44433ee8ddd31f",
         "f1e51298d789aefd48624683ee76ec6e15e64f9d9a3702cbafab5ab5cf63530f",
+        "f32032496ab738861624ee79dc10e8a898530ab479dc7206a3c43d8aa3995867",
         "f40e63645e6a4a220e0ec216afd1b5dbce62a64337fe84e983da842b3b09aa97",
         "f4f76b0d507102c4b89bcf634d8bcffe9aabe211487b2b03ce0c4cfa8bb9108c",
         "f578c38f68dd27190d2fb3071c1bdd122005398971e16261922a978f9d274e95",
@@ -3889,6 +3912,7 @@
         "ee012a221709d5f9de90ac25ec0cfb4dc4098216de0a83e4d9a9f74dc9c08514",
         "f0224534b1e5bee5f9242d31781e41813b81589004a405175a44433ee8ddd31f",
         "f1e51298d789aefd48624683ee76ec6e15e64f9d9a3702cbafab5ab5cf63530f",
+        "f32032496ab738861624ee79dc10e8a898530ab479dc7206a3c43d8aa3995867",
         "f40e63645e6a4a220e0ec216afd1b5dbce62a64337fe84e983da842b3b09aa97",
         "f4f76b0d507102c4b89bcf634d8bcffe9aabe211487b2b03ce0c4cfa8bb9108c",
         "f578c38f68dd27190d2fb3071c1bdd122005398971e16261922a978f9d274e95",
