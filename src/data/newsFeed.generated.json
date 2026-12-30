@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T07:00:14.608Z",
+  "checkedAt": "2026-12-30T19:32:30.140Z",
   "sources": [
     {
       "id": "openai",
@@ -132,8 +132,7 @@
       "company": "Moonshot AI (Kimi)",
       "name": "Kimi News",
       "url": "https://www.kimi.ai/news/",
-      "ok": false,
-      "error": "No dated entries found; the listing layout may have changed"
+      "ok": true
     },
     {
       "id": "zai",
@@ -172,6 +171,66 @@
     }
   ],
   "items": [
+    {
+      "title": "Qwen-Image-3.5: From Generation to the 100th Edit",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "date": "2026-12-30",
+      "dateType": "published",
+      "company": "Alibaba (Qwen)",
+      "source": "Qwen Blog",
+      "sourceId": "qwen",
+      "topic": "Product",
+      "summary": "Alibaba introduces Qwen-Image-3.5, a new model for generating and editing images, alongside a launch film.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "Open Models for Science: How Researchers Use Kimi",
+      "url": "https://www.kimi.ai/news/open-model-for-science",
+      "date": "2026-12-30",
+      "dateType": "updated",
+      "company": "Moonshot AI (Kimi)",
+      "source": "Kimi News",
+      "sourceId": "kimi-news",
+      "topic": "Company",
+      "summary": "Moonshot AI covers how researchers use Kimi, including open weights for custom post-training and a life science plugin with 20 skills and more than 10 biomedical databases.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "World Model SeedWorld Launch",
+      "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+      "date": "2026-12-29",
+      "dateType": "published",
+      "company": "ByteDance (Seed)",
+      "source": "ByteDance Seed",
+      "sourceId": "bytedance-seed",
+      "topic": "Company",
+      "summary": "ByteDance launches SeedWorld, a world model that it says offers state-of-the-art simulation with control over space, motion and events.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "date": "2026-12-29",
+      "dateType": "published",
+      "company": "Google",
+      "source": "Google AI Blog",
+      "sourceId": "google-ai",
+      "topic": "Product",
+      "summary": "Google looks back at 60 of its top AI launches of 2026 month by month, including Gemini 4, Gemini Omni and Pixel 11.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "date": "2026-12-29",
+      "dateType": "published",
+      "company": "Google",
+      "source": "Google AI Blog",
+      "sourceId": "google-ai",
+      "topic": "Product",
+      "summary": "Google recaps its December 2026 AI news, including the Gemini Helium model, Gemini Titanium for cyber defense, and Nano Banana 3.",
+      "summaryBy": "editor"
+    },
     {
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
