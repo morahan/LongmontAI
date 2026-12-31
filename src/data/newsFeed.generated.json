@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T19:32:30.140Z",
+  "checkedAt": "2026-12-31T07:00:03.251Z",
   "sources": [
     {
       "id": "openai",
@@ -181,6 +181,18 @@
       "sourceId": "qwen",
       "topic": "Product",
       "summary": "Alibaba introduces Qwen-Image-3.5, a new model for generating and editing images, alongside a launch film.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "Frontier intelligence, without the frontier price tag",
+      "url": "https://microsoft.ai/news/mai-2026-year-in-review/",
+      "date": "2026-12-30",
+      "dateType": "published",
+      "company": "Microsoft",
+      "source": "Microsoft AI",
+      "sourceId": "microsoft-ai",
+      "topic": "Product",
+      "summary": "Microsoft's MAI year-in-review says its models got cheaper: it reports 10¢ per hour of audio transcription, and a coding model at 98% of a rival's benchmark score for about 40% of the price.",
       "summaryBy": "editor"
     },
     {
