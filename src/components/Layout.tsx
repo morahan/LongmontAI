@@ -351,6 +351,14 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                         >
                             Designed by Michael Morahan.
                         </a>
+                        <a
+                            href="https://1023.digital/"
+                            target="_blank"
+                            rel="noopener"
+                            className="site-footer-credit"
+                        >
+                            Built by 1023Digital.
+                        </a>
                     </div>
                 </div>
             </footer>
