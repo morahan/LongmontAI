@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T07:00:03.251Z",
+  "checkedAt": "2027-01-01T07:00:05.453Z",
   "sources": [
     {
       "id": "openai",
@@ -171,6 +171,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "date": "2026-12-31",
+      "dateType": "published",
+      "company": "xAI (SpaceXSI)",
+      "source": "SpaceXSI News",
+      "sourceId": "xai",
+      "topic": "Product",
+      "summary": "xAI launched Grok 5 in beta, a model for coding, engineering and knowledge work. It claims Grok 5 beats all public models on SpaceX and Tesla engineering benchmarks; API pricing is 50% off in beta.",
+      "summaryBy": "editor"
+    },
     {
       "title": "Qwen-Image-3.5: From Generation to the 100th Edit",
       "url": "https://qwen.ai/blog?id=qwen-image-3.5",
@@ -2161,6 +2173,18 @@
       "sourceId": "qwen",
       "topic": "Product",
       "summary": "Alibaba's driving model combines 3D perception, questions about the scene and route planning, built on a small Qwen model.",
+      "summaryBy": "editor"
+    },
+    {
+      "title": "Biosecurity at the frontier",
+      "url": "https://spacexsi.com/news/biosafety-at-the-frontier",
+      "date": "2026-09-01",
+      "dateType": "published",
+      "company": "xAI (SpaceXSI)",
+      "source": "SpaceXSI News",
+      "sourceId": "xai",
+      "topic": "Safety & policy",
+      "summary": "LatchBio's independent evaluation found Grok 4.6 the strongest tested model at refusing disguised hazardous biology tasks while still completing routine ones.",
       "summaryBy": "editor"
     },
     {
